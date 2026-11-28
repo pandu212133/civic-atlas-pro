@@ -113,7 +113,9 @@ async function fetchNvidiaWithFallback(
   const prefs = await getPreferences();
   const headers = new Headers(init.headers);
   headers.set('Authorization', `Bearer ${apiKey}`);
-  headers.set('Accept', 'application/json');
+  if (!headers.has('Accept')) {
+    headers.set('Accept', 'application/json');
+  }
 
   const requestInit: RequestInit = { ...init, headers };
   const directUrl = buildTargetUrl(path, prefs.relayUrl, true);
@@ -241,7 +243,10 @@ export async function callNvidiaChatCompletion(options: {
       '/chat/completions',
       {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: options.stream ? 'text/event-stream, application/json' : 'application/json',
+        },
         body: JSON.stringify(bodyPayload),
         signal: options.signal,
       },
@@ -277,11 +282,36 @@ export async function callNvidiaChatCompletion(options: {
       continue;
     }
 
-    if (options.stream && resp.body) {
+    const contentType = resp.headers.get('content-type') ?? '';
+    if (options.stream && resp.body && contentType.includes('text/event-stream')) {
       const reader = resp.body.getReader();
       const decoder = new TextDecoder();
       let fullText = '';
+      let reasoningText = '';
       let buffer = '';
+
+      const processLine = (line: string) => {
+        const trimmed = line.trim();
+        if (!trimmed.startsWith('data:')) return;
+        const payloadStr = trimmed.slice(5).trim();
+        if (!payloadStr || payloadStr === '[DONE]') return;
+        try {
+          const parsed = JSON.parse(payloadStr) as {
+            choices?: Array<{
+              delta?: { content?: string; reasoning_content?: string };
+            }>;
+          };
+          const delta = parsed.choices?.[0]?.delta?.content ?? '';
+          const rDelta = parsed.choices?.[0]?.delta?.reasoning_content ?? '';
+          if (rDelta) reasoningText += rDelta;
+          if (delta) {
+            fullText += delta;
+            options.onToken?.(delta);
+          }
+        } catch {
+          // Skip malformed SSE partial frame
+        }
+      };
 
       while (true) {
         const { done, value } = await reader.read();
@@ -289,25 +319,15 @@ export async function callNvidiaChatCompletion(options: {
         buffer += decoder.decode(value, { stream: true });
         const lines = buffer.split('\n');
         buffer = lines.pop() ?? '';
-
         for (const line of lines) {
-          const trimmed = line.trim();
-          if (!trimmed.startsWith('data:')) continue;
-          const payloadStr = trimmed.slice(5).trim();
-          if (payloadStr === '[DONE]') continue;
-          try {
-            const parsed = JSON.parse(payloadStr) as {
-              choices?: Array<{ delta?: { content?: string } }>;
-            };
-            const delta = parsed.choices?.[0]?.delta?.content ?? '';
-            if (delta) {
-              fullText += delta;
-              options.onToken?.(delta);
-            }
-          } catch {
-            // Skip malformed SSE partial frame
-          }
+          processLine(line);
         }
+      }
+      if (buffer.trim()) {
+        processLine(buffer);
+      }
+      if (!fullText && reasoningText) {
+        fullText = reasoningText;
       }
 
       const estPrompt = Math.ceil(
@@ -335,11 +355,14 @@ export async function callNvidiaChatCompletion(options: {
 
     const json = (await resp.json()) as {
       model?: string;
-      choices?: Array<{ message?: { content?: string } }>;
+      choices?: Array<{ message?: { content?: string; reasoning_content?: string } }>;
       usage?: { prompt_tokens?: number; completion_tokens?: number; total_tokens?: number };
     };
 
-    const content = json.choices?.[0]?.message?.content ?? '';
+    const content =
+      json.choices?.[0]?.message?.content ||
+      json.choices?.[0]?.message?.reasoning_content ||
+      '';
     const promptTokens = json.usage?.prompt_tokens ?? 0;
     const completionTokens = json.usage?.completion_tokens ?? 0;
 

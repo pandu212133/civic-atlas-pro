@@ -119,5 +119,12 @@ describe('NVIDIA API Error Handling & Citation Guard', () => {
 
     expect(() => extractJsonFromModelOutput('Sorry I cannot do that without JSON')).toThrow();
     expect(extractJsonFromModelOutput('```json\n{"ok":true}\n```')).toEqual({ ok: true });
+    expect(
+      extractJsonFromModelOutput('<think>Analyzing UPSC relevance {note}</think>\n{"ok":true,"items":[1,2]}')
+    ).toEqual({ ok: true, items: [1, 2] });
+    expect(extractJsonFromModelOutput('{"title":"Polavaram","prelimsFacts":["Fact 1"')).toEqual({
+      title: 'Polavaram',
+      prelimsFacts: ['Fact 1'],
+    });
   });
 });

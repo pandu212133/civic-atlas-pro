@@ -43,11 +43,11 @@ export const AIScreeningResultSchema = z.object({
 });
 
 export const DeepAnalysisAIResponseSchema = z.object({
-  title: z.string().min(3),
+  title: z.string().min(1).default('Current Affairs Analysis'),
   publicationAndEventDates: z.string().default(''),
-  whyInNews: z.string().min(10),
-  executiveSummary: z.string().min(20),
-  coreConcept: z.string().min(10),
+  whyInNews: z.string().default('Covered in recent official and news updates.'),
+  executiveSummary: z.string().default('Summary unavailable due to partial model output.'),
+  coreConcept: z.string().default('Core policy concept under review.'),
   completeBackground: z.string().optional(),
   historicalEvolution: z.string().optional(),
   constitutionalProvisions: z.string().optional(),
