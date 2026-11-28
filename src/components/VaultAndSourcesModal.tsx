@@ -442,7 +442,7 @@ export const VaultAndSourcesModal: React.FC<VaultAndSourcesModalProps> = ({
                     type="text"
                     value={manualModelInput}
                     onChange={(e) => setManualModelInput(e.target.value)}
-                    placeholder="Manual NVIDIA model ID (e.g. meta/llama-3.3-70b-instruct)"
+                    placeholder="Manual NVIDIA model ID (e.g. nvidia/nemotron-3.5-lightning-30b-a3b)"
                     className="flex-1 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-primary)] px-3 py-2 text-xs"
                   />
                   <button

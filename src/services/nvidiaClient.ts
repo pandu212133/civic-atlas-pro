@@ -96,6 +96,9 @@ function diagnoseHttpError(status: number, bodyText: string): NvidiaApiError {
   if (status === 404) {
     return new NvidiaApiError(`404 Not Found: Model identifier or endpoint not supported. ${snippet}`, 404);
   }
+  if (status === 410) {
+    return new NvidiaApiError(`410 Gone: Model retired by NVIDIA. Click "Discover Models" in AI Vault to select an active model. ${snippet}`, 410);
+  }
   if (status === 429) {
     return new NvidiaApiError('429 Rate Limit / Quota Exhausted: NVIDIA free-tier limit reached. Processing paused.', 429);
   }

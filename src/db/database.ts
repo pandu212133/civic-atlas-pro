@@ -139,10 +139,10 @@ export const DEFAULT_PREFERENCES: PreferencesRecord = {
     currentSignificance: 10,
   },
   aiModels: {
-    defaultModel: 'meta/llama-3.1-70b-instruct',
-    fastModel: 'meta/llama-3.1-8b-instruct',
-    reasoningModel: 'deepseek-ai/deepseek-r1',
-    multilingualModel: 'qwen/qwen2.5-72b-instruct',
+    defaultModel: 'nvidia/nemotron-3.5-lightning-30b-a3b',
+    fastModel: 'google/gemma-3-4b-it',
+    reasoningModel: 'mistralai/mistral-large-4-1t-a52b',
+    multilingualModel: 'google/gemma-3-12b-it',
     manualModels: [],
     discoveredModels: [],
     temperature: 0.2,
@@ -151,17 +151,43 @@ export const DEFAULT_PREFERENCES: PreferencesRecord = {
   appleShortcutName: 'Civic Atlas Save to Notes',
 };
 
+const RETIRED_MODELS = new Set([
+  'meta/llama-3.1-70b-instruct',
+  'meta/llama-3.1-8b-instruct',
+  'deepseek-ai/deepseek-r1',
+  'qwen/qwen2.5-72b-instruct',
+]);
+
 export async function getPreferences(): Promise<PreferencesRecord> {
   const existing = await db.preferences.get('user_preferences');
   if (existing) {
-    if (!existing.relayUrl && existing.directNvidiaMode) {
-      const upgraded: PreferencesRecord = {
-        ...existing,
-        relayUrl: DEFAULT_PREFERENCES.relayUrl,
-        directNvidiaMode: false,
-      };
-      await db.preferences.put(upgraded);
-      return upgraded;
+    let dirty = false;
+    const patched: PreferencesRecord = { ...existing, aiModels: { ...existing.aiModels } };
+
+    if (!patched.relayUrl && patched.directNvidiaMode) {
+      patched.relayUrl = DEFAULT_PREFERENCES.relayUrl;
+      patched.directNvidiaMode = false;
+      dirty = true;
+    }
+    if (RETIRED_MODELS.has(patched.aiModels.defaultModel)) {
+      patched.aiModels.defaultModel = DEFAULT_PREFERENCES.aiModels.defaultModel;
+      dirty = true;
+    }
+    if (RETIRED_MODELS.has(patched.aiModels.fastModel)) {
+      patched.aiModels.fastModel = DEFAULT_PREFERENCES.aiModels.fastModel;
+      dirty = true;
+    }
+    if (RETIRED_MODELS.has(patched.aiModels.reasoningModel)) {
+      patched.aiModels.reasoningModel = DEFAULT_PREFERENCES.aiModels.reasoningModel;
+      dirty = true;
+    }
+    if (RETIRED_MODELS.has(patched.aiModels.multilingualModel)) {
+      patched.aiModels.multilingualModel = DEFAULT_PREFERENCES.aiModels.multilingualModel;
+      dirty = true;
+    }
+    if (dirty) {
+      await db.preferences.put(patched);
+      return patched;
     }
     return existing;
   }
