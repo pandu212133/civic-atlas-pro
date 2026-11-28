@@ -140,10 +140,15 @@ export const DEFAULT_PREFERENCES: PreferencesRecord = {
   },
   aiModels: {
     defaultModel: 'nvidia/nemotron-3.5-lightning-30b-a3b',
-    fastModel: 'google/gemma-3-4b-it',
-    reasoningModel: 'mistralai/mistral-large-4-1t-a52b',
-    multilingualModel: 'google/gemma-3-12b-it',
-    manualModels: [],
+    fastModel: 'nvidia/nemotron-3.5-lightning-30b-a3b',
+    reasoningModel: 'nvidia/nemotron-3.5-lightning-30b-a3b',
+    multilingualModel: 'nvidia/nemotron-3.5-lightning-30b-a3b',
+    manualModels: [
+      'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning',
+      'nvidia/nemotron-3-ultra-550b-a55b',
+      'google/gemma-3-12b-it',
+      'mistralai/mistral-large-4-1t-a52b',
+    ],
     discoveredModels: [],
     temperature: 0.2,
     topP: 0.9,
@@ -156,6 +161,9 @@ const RETIRED_MODELS = new Set([
   'meta/llama-3.1-8b-instruct',
   'deepseek-ai/deepseek-r1',
   'qwen/qwen2.5-72b-instruct',
+  'google/gemma-3-4b-it',
+  'mistralai/mistral-large-4-1t-a52b',
+  'google/gemma-3-12b-it',
 ]);
 
 export async function getPreferences(): Promise<PreferencesRecord> {

@@ -99,11 +99,15 @@ export function validateRelayTarget(rawUrl: string, allowNvidia = false): URL {
 const MAX_RESPONSE_BYTES = 2 * 1024 * 1024;
 const MAX_REDIRECTS = 3;
 
-async function safeFetchWithValidatedRedirects(initialUrl: URL, init: RequestInit): Promise<Response> {
+async function safeFetchWithValidatedRedirects(
+  initialUrl: URL,
+  init: RequestInit,
+  timeoutMs = 12_000
+): Promise<Response> {
   let currentUrl = initialUrl;
   for (let hop = 0; hop <= MAX_REDIRECTS; hop++) {
     const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 10_000);
+    const timer = setTimeout(() => controller.abort(), timeoutMs);
     try {
       const resp = await fetch(currentUrl.toString(), {
         ...init,
@@ -183,11 +187,15 @@ export default {
         forwardHeaders.set('Content-Type', 'application/json');
         forwardHeaders.set('Accept', 'application/json');
 
-        const upstream = await safeFetchWithValidatedRedirects(target, {
-          method: request.method,
-          headers: forwardHeaders,
-          body: request.method === 'POST' ? await request.text() : undefined,
-        });
+        const upstream = await safeFetchWithValidatedRedirects(
+          target,
+          {
+            method: request.method,
+            headers: forwardHeaders,
+            body: request.method === 'POST' ? await request.text() : undefined,
+          },
+          90_000
+        );
 
         const respHeaders = new Headers(corsHeaders);
         respHeaders.set('Content-Type', upstream.headers.get('Content-Type') ?? 'application/json');
