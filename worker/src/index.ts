@@ -164,9 +164,10 @@ export default {
 
     const reqUrl = new URL(request.url);
 
-    // 1. NVIDIA API pass-through (/nvidia/v1/models or /nvidia/v1/chat/completions)
+    // 1. NVIDIA API pass-through (/nvidia/v1/models, /nvidia/models, /nvidia/v1/chat/completions, /nvidia/chat/completions)
     if (reqUrl.pathname.startsWith('/nvidia/')) {
-      const nvidiaPath = reqUrl.pathname.replace(/^\/nvidia/, '');
+      const rawPath = reqUrl.pathname.replace(/^\/nvidia/, '');
+      const nvidiaPath = rawPath.startsWith('/v1/') ? rawPath : `/v1${rawPath}`;
       if (nvidiaPath !== '/v1/models' && nvidiaPath !== '/v1/chat/completions') {
         return new Response(JSON.stringify({ error: 'Unsupported NVIDIA endpoint path.' }), {
           status: 403,

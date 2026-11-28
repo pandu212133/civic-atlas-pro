@@ -78,7 +78,7 @@ function buildTargetUrl(path: string, relayUrl?: string, directMode = true): str
   const directUrl = `${NVIDIA_BASE_URL}${path}`;
   if (directMode || !relayUrl) return directUrl;
   const relay = new URL(relayUrl);
-  relay.pathname = `${relay.pathname.replace(/\/$/, '')}/nvidia${path}`;
+  relay.pathname = `${relay.pathname.replace(/\/$/, '')}/nvidia/v1${path}`;
   return relay.toString();
 }
 
