@@ -119,8 +119,8 @@ export const DEFAULT_PREFERENCES: PreferencesRecord = {
   reducedMotion: false,
   readingMode: 'standard',
   activeExamFocus: 'Both',
-  relayUrl: '',
-  directNvidiaMode: true,
+  relayUrl: 'https://civic-atlas-pro-relay.pandu-harry.workers.dev',
+  directNvidiaMode: false,
   autoProcessWhenUnlocked: true,
   autoLockMinutes: 20,
   maxArticlesPerCycle: 150,
@@ -153,7 +153,18 @@ export const DEFAULT_PREFERENCES: PreferencesRecord = {
 
 export async function getPreferences(): Promise<PreferencesRecord> {
   const existing = await db.preferences.get('user_preferences');
-  if (existing) return existing;
+  if (existing) {
+    if (!existing.relayUrl && existing.directNvidiaMode) {
+      const upgraded: PreferencesRecord = {
+        ...existing,
+        relayUrl: DEFAULT_PREFERENCES.relayUrl,
+        directNvidiaMode: false,
+      };
+      await db.preferences.put(upgraded);
+      return upgraded;
+    }
+    return existing;
+  }
   await db.preferences.put(DEFAULT_PREFERENCES);
   return DEFAULT_PREFERENCES;
 }

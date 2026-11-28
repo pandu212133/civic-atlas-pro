@@ -3,5 +3,4 @@ main = "src/index.ts"
 compatibility_date = "2026-01-01"
 
 [vars]
-# Restrict to your GitHub Pages or Cloudflare Pages origin in production:
-ALLOWED_ORIGINS = "*"
+ALLOWED_ORIGINS = "https://pandu212133.github.io,http://127.0.0.1:4173,http://localhost:5173"

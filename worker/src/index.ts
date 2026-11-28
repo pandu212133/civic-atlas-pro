@@ -148,6 +148,7 @@ function buildCorsHeaders(origin: string | null, env: Env): Record<string, strin
     'Access-Control-Allow-Origin': allowOrigin,
     'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
     'Access-Control-Allow-Headers': 'Content-Type, Authorization, If-None-Match, If-Modified-Since',
+    'Access-Control-Max-Age': '86400',
     Vary: 'Origin',
   };
 }
@@ -173,22 +174,32 @@ export default {
         });
       }
 
-      const target = validateRelayTarget(`https://integrate.api.nvidia.com${nvidiaPath}`, true);
-      const forwardHeaders = new Headers();
-      const auth = request.headers.get('Authorization');
-      if (auth) forwardHeaders.set('Authorization', auth);
-      forwardHeaders.set('Content-Type', 'application/json');
-      forwardHeaders.set('Accept', 'application/json');
+      try {
+        const target = validateRelayTarget(`https://integrate.api.nvidia.com${nvidiaPath}`, true);
+        const forwardHeaders = new Headers();
+        const auth = request.headers.get('Authorization');
+        if (auth) forwardHeaders.set('Authorization', auth);
+        forwardHeaders.set('Content-Type', 'application/json');
+        forwardHeaders.set('Accept', 'application/json');
 
-      const upstream = await safeFetchWithValidatedRedirects(target, {
-        method: request.method,
-        headers: forwardHeaders,
-        body: request.method === 'POST' ? await request.text() : undefined,
-      });
+        const upstream = await safeFetchWithValidatedRedirects(target, {
+          method: request.method,
+          headers: forwardHeaders,
+          body: request.method === 'POST' ? await request.text() : undefined,
+        });
 
-      const respHeaders = new Headers(corsHeaders);
-      respHeaders.set('Content-Type', upstream.headers.get('Content-Type') ?? 'application/json');
-      return new Response(upstream.body, { status: upstream.status, headers: respHeaders });
+        const respHeaders = new Headers(corsHeaders);
+        respHeaders.set('Content-Type', upstream.headers.get('Content-Type') ?? 'application/json');
+        return new Response(upstream.body, { status: upstream.status, headers: respHeaders });
+      } catch (err) {
+        return new Response(
+          JSON.stringify({ error: err instanceof Error ? err.message : 'NVIDIA relay error' }),
+          {
+            status: 502,
+            headers: { ...corsHeaders, 'Content-Type': 'application/json' },
+          }
+        );
+      }
     }
 
     // 2. Allowlisted RSS / Public Feed Proxy (/proxy?url=...)
