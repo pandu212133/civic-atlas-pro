@@ -1,0 +1,7 @@
+name = "civic-atlas-pro-relay"
+main = "src/index.ts"
+compatibility_date = "2026-01-01"
+
+[vars]
+# Restrict to your GitHub Pages or Cloudflare Pages origin in production:
+ALLOWED_ORIGINS = "*"

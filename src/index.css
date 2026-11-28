@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-primary: #f5f6f8;
+    --bg-card: #ffffff;
+    --bg-elevated: #eef1f5;
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --border-subtle: #e2e8f0;
+    --accent: #0f4c81;
+    --accent-soft: #e0eef9;
+    --ap-accent: #b45309;
+    --ap-soft: #fef3c7;
+    --success: #047857;
+    --warning: #b45309;
+    --danger: #be123c;
+    --reader-font-size: 16px;
+  }
+
+  [data-theme="dark"] {
+    --bg-primary: #0b111a;
+    --bg-card: #131c2a;
+    --bg-elevated: #1b2638;
+    --text-primary: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --border-subtle: #243247;
+    --accent: #38bdf8;
+    --accent-soft: #0c2d48;
+    --ap-accent: #fbbf24;
+    --ap-soft: #3b2706;
+    --success: #34d399;
+    --warning: #fbbf24;
+    --danger: #fb7185;
+  }
+
+  [data-theme="oled"] {
+    --bg-primary: #000000;
+    --bg-card: #090b0f;
+    --bg-elevated: #11151d;
+    --text-primary: #f8fafc;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --border-subtle: #1e293b;
+    --accent: #38bdf8;
+    --accent-soft: #082032;
+    --ap-accent: #f59e0b;
+    --ap-soft: #2c1c04;
+    --success: #34d399;
+    --warning: #fbbf24;
+    --danger: #fb7185;
+  }
+
+  html,
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, "Noto Sans Telugu", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overscroll-behavior-y: contain;
+    touch-action: manipulation;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+.safe-top {
+  padding-top: max(env(safe-area-inset-top, 0px), 8px);
+}
+
+.safe-bottom {
+  padding-bottom: max(env(safe-area-inset-bottom, 0px), 10px);
+}
+
+.pb-tab-bar {
+  padding-bottom: calc(74px + env(safe-area-inset-bottom, 0px));
+}
+
+.reader-prose {
+  font-size: var(--reader-font-size);
+  line-height: 1.7;
+}
