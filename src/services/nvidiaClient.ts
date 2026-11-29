@@ -217,6 +217,7 @@ export async function callNvidiaChatCompletion(options: {
   stream?: boolean;
   onToken?: (chunk: string) => void;
   maxRetries?: number;
+  disableThinking?: boolean;
 }): Promise<ChatCompletionResult> {
   const apiKey = options.apiKey ?? vaultSession.getUnlockedKey();
   if (!apiKey) {
@@ -228,9 +229,11 @@ export async function callNvidiaChatCompletion(options: {
 
   const maxRetries = options.maxRetries ?? 2;
   let attempt = 0;
+  let includeThinkingToggle =
+    Boolean(options.disableThinking) && options.model.toLowerCase().includes('nemotron');
 
   while (true) {
-    const bodyPayload = {
+    const bodyPayload: Record<string, unknown> = {
       model: options.model,
       messages: options.messages,
       temperature: options.temperature ?? prefs.aiModels.temperature,
@@ -238,6 +241,9 @@ export async function callNvidiaChatCompletion(options: {
       max_tokens: options.maxTokens ?? prefs.maxOutputTokens,
       stream: Boolean(options.stream),
     };
+    if (includeThinkingToggle) {
+      bodyPayload.chat_template_kwargs = { enable_thinking: false };
+    }
 
     const resp = await fetchNvidiaWithFallback(
       '/chat/completions',
@@ -266,6 +272,12 @@ export async function callNvidiaChatCompletion(options: {
         completionTokens: 0,
       });
 
+      // If a model rejects chat_template_kwargs with 400, retry once cleanly without it
+      if (resp.status === 400 && includeThinkingToggle) {
+        includeThinkingToggle = false;
+        continue;
+      }
+
       // Never repeatedly retry invalid credentials (401/403) or 400/404
       if (!apiErr.retryable || attempt >= maxRetries) {
         if (resp.status === 429) {
@@ -287,7 +299,6 @@ export async function callNvidiaChatCompletion(options: {
       const reader = resp.body.getReader();
       const decoder = new TextDecoder();
       let fullText = '';
-      let reasoningText = '';
       let buffer = '';
 
       const processLine = (line: string) => {
@@ -298,12 +309,10 @@ export async function callNvidiaChatCompletion(options: {
         try {
           const parsed = JSON.parse(payloadStr) as {
             choices?: Array<{
-              delta?: { content?: string; reasoning_content?: string };
+              delta?: { content?: string };
             }>;
           };
           const delta = parsed.choices?.[0]?.delta?.content ?? '';
-          const rDelta = parsed.choices?.[0]?.delta?.reasoning_content ?? '';
-          if (rDelta) reasoningText += rDelta;
           if (delta) {
             fullText += delta;
             options.onToken?.(delta);
@@ -325,9 +334,6 @@ export async function callNvidiaChatCompletion(options: {
       }
       if (buffer.trim()) {
         processLine(buffer);
-      }
-      if (!fullText && reasoningText) {
-        fullText = reasoningText;
       }
 
       const estPrompt = Math.ceil(
@@ -359,10 +365,7 @@ export async function callNvidiaChatCompletion(options: {
       usage?: { prompt_tokens?: number; completion_tokens?: number; total_tokens?: number };
     };
 
-    const content =
-      json.choices?.[0]?.message?.content ||
-      json.choices?.[0]?.message?.reasoning_content ||
-      '';
+    const content = json.choices?.[0]?.message?.content ?? '';
     const promptTokens = json.usage?.prompt_tokens ?? 0;
     const completionTokens = json.usage?.completion_tokens ?? 0;
 

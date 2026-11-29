@@ -25,7 +25,7 @@ import {
   getTodayQuotaRecord,
 } from './nvidiaClient';
 
-export const PROMPT_VERSION = 'cap-editorial-v1.0';
+export const PROMPT_VERSION = 'cap-editorial-v1.1';
 
 const EXTREME_WORDS = ['only', 'always', 'never', 'exclusively', 'all', 'none', 'solely', 'every'];
 
@@ -77,9 +77,10 @@ function repairTruncatedJson(candidate: string): unknown | null {
 }
 
 export function extractJsonFromModelOutput(rawOutput: string): unknown {
-  // Strip <think>...</think> reasoning blocks emitted by reasoning models
+  // Strip both closed <think>...</think> and any unclosed <think>... scratchpad blocks
   const withoutThink = rawOutput
     .replace(/<think>[\s\S]*?<\/think>/gi, '')
+    .replace(/<think>[\s\S]*$/gi, '')
     .trim();
   const fencedMatch = withoutThink.match(/```(?:json)?\s*([\s\S]*?)```/i);
   const candidate = (fencedMatch ? fencedMatch[1] : withoutThink).trim();
@@ -388,6 +389,7 @@ Return a single JSON object with these keys:
       maxTokens: Math.max(prefs.maxOutputTokens, 5500),
       purpose: 'deep_analysis',
       stream: true,
+      disableThinking: true,
       signal: options.signal,
     },
     prefs.aiModels.defaultModel
@@ -413,6 +415,7 @@ Return a single JSON object with these keys:
         temperature: 0.1,
         purpose: 'deep_analysis',
         stream: false,
+        disableThinking: true,
         signal: options.signal,
       },
       prefs.aiModels.defaultModel
@@ -474,6 +477,7 @@ Return a single JSON object with these keys:
         ],
         maxTokens: 1200,
         purpose: 'telugu',
+        disableThinking: true,
         signal: options.signal,
         maxRetries: 1,
       });
@@ -702,6 +706,7 @@ export async function runAlwaysOnProcessingCycle(options?: {
         ],
         maxTokens: 2000,
         purpose: 'screening',
+        disableThinking: true,
         signal: options?.signal,
       },
       prefs.aiModels.defaultModel
