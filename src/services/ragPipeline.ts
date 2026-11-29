@@ -16,8 +16,8 @@ import type {
   ResearchChatRecord,
   SourceEvidenceRecord,
 } from '../types/domain';
-import { classifyPriorityTier } from './clusteringEngine';
-import { sha256Hex } from './feedParser';
+import { classifyPriorityTier, tokenizeSignificant } from './clusteringEngine';
+import { parseFeedDocument, sha256Hex } from './feedParser';
 import { extractArticleContent } from './newsIngestion';
 import {
   NvidiaApiError,
@@ -190,7 +190,106 @@ async function updateArticleAndEventState(
   }
 }
 
+async function fetchExternalCorroboration(
+  queryTerms: string[],
+  eventId: string,
+  relayUrl?: string,
+  existingUrls = new Set<string>()
+): Promise<SourceEvidenceRecord[]> {
+  if (typeof navigator !== 'undefined' && navigator.onLine === false) return [];
+  if (queryTerms.length === 0) return [];
+
+  const q = queryTerms.slice(0, 5).join(' ');
+  const results: SourceEvidenceRecord[] = [];
+  const targets = [
+    {
+      url: `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=en-IN&gl=IN&ceid=IN:en`,
+      labelPrefix: 'Google News Multi-Source',
+      isOfficial: false,
+      type: 'rss' as const,
+    },
+    {
+      url: `https://news.google.com/rss/search?q=${encodeURIComponent(
+        `(${q}) (site:pib.gov.in OR site:rbi.org.in OR site:prsindia.org OR site:ap.gov.in)`
+      )}&hl=en-IN&gl=IN&ceid=IN:en`,
+      labelPrefix: 'Official Govt Search',
+      isOfficial: true,
+      type: 'rss' as const,
+    },
+    {
+      url: `https://api.crossref.org/works?query=${encodeURIComponent(q)}&rows=2`,
+      labelPrefix: 'Crossref Research',
+      isOfficial: false,
+      type: 'crossref' as const,
+    },
+  ];
+
+  await Promise.all(
+    targets.map(async (target) => {
+      try {
+        const fetchUrl =
+          target.type === 'rss' && relayUrl
+            ? `${relayUrl.replace(/\/$/, '')}/proxy?url=${encodeURIComponent(target.url)}`
+            : target.url;
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 7000);
+        const resp = await fetch(fetchUrl, { signal: controller.signal });
+        clearTimeout(timer);
+        if (!resp.ok) return;
+
+        if (target.type === 'crossref') {
+          const json = (await resp.json()) as {
+            message?: { items?: Array<Record<string, unknown>> };
+          };
+          for (const item of (json.message?.items ?? []).slice(0, 2)) {
+            const url = String(item.URL ?? '');
+            const title = Array.isArray(item.title) ? String(item.title[0] ?? '') : '';
+            if (!url || !title || existingUrls.has(url)) continue;
+            existingUrls.add(url);
+            results.push({
+              id: `ev_${eventId}_cr_${results.length + 1}`,
+              eventId,
+              sourceLabel: `[${target.labelPrefix}] ${title.slice(0, 50)}`,
+              publisher: String(item['container-title'] ?? 'Academic Journal'),
+              url,
+              authority: 'research_academic',
+              snippet: `${title}. DOI: ${String(item.DOI ?? '')}`,
+              retrievedAt: new Date().toISOString(),
+              isPrimaryOfficial: false,
+            });
+          }
+        } else {
+          const xml = await resp.text();
+          const parsed = parseFeedDocument(xml, target.url);
+          for (const item of parsed.items.slice(0, 3)) {
+            if (existingUrls.has(item.canonicalUrl)) continue;
+            existingUrls.add(item.canonicalUrl);
+            results.push({
+              id: `ev_${eventId}_gn_${results.length + 1}`,
+              eventId,
+              sourceLabel: `[${target.labelPrefix}] ${item.title.slice(0, 45)}`,
+              publisher: target.isOfficial ? 'Official Portal Discovery' : 'News Discovery',
+              url: item.canonicalUrl,
+              authority: target.isOfficial ? 'primary_govt' : 'discovery_aggregator',
+              snippet: `${item.title}. ${item.summarySnippet}`.slice(0, 1200),
+              publishedAt: item.publishedAt,
+              retrievedAt: new Date().toISOString(),
+              isPrimaryOfficial: target.isOfficial,
+            });
+          }
+        }
+      } catch {
+        // Non-fatal: continue with other evidence adapters
+      }
+    })
+  );
+
+  return results;
+}
+
 export async function retrieveEvidenceForEvent(eventId: string): Promise<SourceEvidenceRecord[]> {
+  const prefs = await getPreferences();
+  const event = await db.newsEvents.get(eventId);
   const cluster = await db.articleClusters.get(eventId);
   const articles = cluster
     ? (await db.rawArticles.bulkGet(cluster.articleIds)).filter(
@@ -199,6 +298,7 @@ export async function retrieveEvidenceForEvent(eventId: string): Promise<SourceE
     : await db.rawArticles.where('clusterId').equals(eventId).toArray();
 
   const evidenceList: SourceEvidenceRecord[] = [];
+  const seenUrls = new Set<string>();
   const allSources = await db.sources.toArray();
   const sourceMap = new Map(allSources.map((s) => [s.id, s]));
 
@@ -211,7 +311,8 @@ export async function retrieveEvidenceForEvent(eventId: string): Promise<SourceE
     const isPrimaryOfficial =
       authority === 'primary_govt' || authority === 'regulator_judiciary';
 
-    const snippetText = (extracted?.plainText || art.summarySnippet).slice(0, 1800);
+    seenUrls.add(art.canonicalUrl);
+    const snippetText = (extracted?.plainText || art.summarySnippet).slice(0, 2200);
     evidenceList.push({
       id: `ev_${eventId}_${idx++}`,
       eventId,
@@ -226,12 +327,55 @@ export async function retrieveEvidenceForEvent(eventId: string): Promise<SourceE
     });
   }
 
-  // Sort official primary government & regulator sources first, then by recency
+  // Cross-source corroboration across all local rawArticles by headline keywords
+  const queryTerms = Array.from(tokenizeSignificant(event?.title ?? articles[0]?.title ?? ''));
+  if (queryTerms.length >= 2) {
+    const allLocal = await db.rawArticles.toArray();
+    const relatedLocal = allLocal
+      .filter((candidate) => !seenUrls.has(candidate.canonicalUrl))
+      .map((candidate) => {
+        const candTokens = tokenizeSignificant(candidate.title);
+        const overlap = queryTerms.filter((t) => candTokens.has(t)).length;
+        return { candidate, overlap };
+      })
+      .filter((x) => x.overlap >= 2)
+      .sort((a, b) => b.overlap - a.overlap)
+      .slice(0, 3);
+
+    for (const { candidate } of relatedLocal) {
+      seenUrls.add(candidate.canonicalUrl);
+      const src = sourceMap.get(candidate.sourceId);
+      const authority = src?.authority ?? 'national_credible';
+      evidenceList.push({
+        id: `ev_${eventId}_loc_${idx++}`,
+        eventId,
+        sourceLabel: `[Related Local] ${candidate.publisherName}`,
+        publisher: candidate.publisherName,
+        url: candidate.canonicalUrl,
+        authority,
+        snippet: `${candidate.title}. ${candidate.summarySnippet}`.slice(0, 1400),
+        publishedAt: candidate.publishedAt,
+        retrievedAt: new Date().toISOString(),
+        isPrimaryOfficial: authority === 'primary_govt' || authority === 'regulator_judiciary',
+      });
+    }
+
+    // Live multi-source search via Google News RSS, Official Govt site: query & Crossref
+    const external = await fetchExternalCorroboration(
+      queryTerms,
+      eventId,
+      prefs.relayUrl || undefined,
+      seenUrls
+    );
+    evidenceList.push(...external);
+  }
+
+  // Sort official primary government & regulator sources first, then by snippet richness/recency
   evidenceList.sort((a, b) => {
     if (a.isPrimaryOfficial !== b.isPrimaryOfficial) {
       return a.isPrimaryOfficial ? -1 : 1;
     }
-    return (b.publishedAt ?? '').localeCompare(a.publishedAt ?? '');
+    return b.snippet.length - a.snippet.length;
   });
 
   if (evidenceList.length > 0) {

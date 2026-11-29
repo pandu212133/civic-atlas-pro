@@ -157,6 +157,7 @@ function extractRssItems(xml) {
     const block = m[1];
     const titleMatch = block.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i);
     const linkMatch = block.match(/<link\b[^>]*>([\s\S]*?)<\/link>/i);
+    const contentMatch = block.match(/<content:encoded\b[^>]*>([\s\S]*?)<\/content:encoded>/i);
     const descMatch = block.match(/<description\b[^>]*>([\s\S]*?)<\/description>/i);
     const dateMatch = block.match(/<pubDate\b[^>]*>([\s\S]*?)<\/pubDate>/i);
 
@@ -170,11 +171,13 @@ function extractRssItems(xml) {
       ? new Date().toISOString()
       : new Date(parsedDate).toISOString();
 
+    const richBody = decodeEntities(contentMatch?.[1] ?? '') || decodeEntities(descMatch?.[1] ?? '');
+
     items.push({
       title,
       link,
       canonicalUrl,
-      summarySnippet: decodeEntities(descMatch?.[1] ?? '').slice(0, 420),
+      summarySnippet: richBody.slice(0, 2400),
       publishedAt,
     });
   }
