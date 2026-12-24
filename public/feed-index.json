@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-24T06:33:02.367Z",
-  "cycleLabel": "12:00 IST Cycle",
+  "generatedAt": "2026-12-24T19:04:43.898Z",
+  "cycleLabel": "00:00 IST Cycle",
   "totalSourcesChecked": 12,
   "successfulSources": 11,
   "articles": [
     {
-      "id": "art_69f37071e70db4ac",
+      "id": "art_50ee3aab63b459f1",
       "sourceId": "pib-en-national",
       "publisherName": "Press Information Bureau (PIB) — English",
-      "title": "श्री तोखन साहू ने पांच केंद्रशासित प्रदेशों में प्रमुख शहरी मिशनों की प्रगति की समीक्षा की; योजनाओं का शत-प्रतिशत लाभ सुनिश्चित करने तथा परियोजनाओं को समय पर पूरा करने का आह्वान किया",
-      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354409",
-      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354409",
-      "publishedAt": "2026-12-24T06:32:57.136Z",
+      "title": "मत्स्यपालन, पशुपालन और डेयरी मंत्रालय, भारत सरकार की संयुक्त हिंदी सलाहकार समिति की चतुर्थ बैठक का आयोजन",
+      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355098",
+      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355098",
+      "publishedAt": "2026-12-24T19:04:36.646Z",
       "language": "en",
       "summarySnippet": "",
       "categories": [
@@ -24,13 +24,13 @@
       "isOfficialDocument": true
     },
     {
-      "id": "art_d0904d129de79c64",
+      "id": "art_25e4b968a3530fc3",
       "sourceId": "pib-en-national",
       "publisherName": "Press Information Bureau (PIB) — English",
-      "title": "प्रधानमंत्री ने सामाजिक कल्याण के लिए सत्य, सरलता और धर्मपरायणता की प्रेरणा देने वाला एक संस्कृत सुभाषितम् साझा किया",
-      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354379",
-      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354379",
-      "publishedAt": "2026-12-24T06:32:57.137Z",
+      "title": "भारत की राष्ट्रपति की क्रिसमस की पूर्व संध्या पर शुभकामनाएं",
+      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354958",
+      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354958",
+      "publishedAt": "2026-12-24T19:04:36.646Z",
       "language": "en",
       "summarySnippet": "",
       "categories": [
@@ -43,13 +43,13 @@
       "isOfficialDocument": true
     },
     {
-      "id": "art_d5cdafb02afdf9e5",
+      "id": "art_2faddf7420cdd5d0",
       "sourceId": "pib-en-national",
       "publisherName": "Press Information Bureau (PIB) — English",
-      "title": "विद्युत क्षेत्र को कोयले की आपूर्ति 512 रेक प्रतिदिन तक पहुँचने से ताप विद्युत संयंत्रों में कोयले का भंडार बढ़कर 25.87 मिलियन टन हुआ",
-      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354381",
-      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354381",
-      "publishedAt": "2026-12-24T06:32:57.137Z",
+      "title": "पूरे भारत में घरेलू एलपीजी की निर्बाध आपूर्ति सुनिश्चित करने के लिए पेट्रोलियम एवं प्राकृतिक गैस मंत्रालय द्वारा किए गए व्यापक उपाय",
+      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354963",
+      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354963",
+      "publishedAt": "2026-12-24T19:04:36.647Z",
       "language": "en",
       "summarySnippet": "",
       "categories": [
@@ -62,13 +62,13 @@
       "isOfficialDocument": true
     },
     {
-      "id": "art_68427a1a8ca868ba",
+      "id": "art_4a242976e76260c2",
       "sourceId": "pib-en-national",
       "publisherName": "Press Information Bureau (PIB) — English",
-      "title": "भारत ने राष्ट्रीय सुपरकंप्यूटिंग मिशन के तहत 100 पेटाफ्लॉप्स की कंप्यूटिंग क्षमता वाले 43 स्वदेशी सुपरकंप्यूटर स्थापित किए",
-      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354376",
-      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354376",
-      "publishedAt": "2026-12-24T06:32:57.137Z",
+      "title": "स्मारक डाक टिकट जारी करने और पेसा ऐप के शुभारंभ के साथ पेसा अधिनियम के 30 वर्ष पूरे होने पर समारोह आयोजित",
+      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354993",
+      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354993",
+      "publishedAt": "2026-12-24T19:04:36.647Z",
       "language": "en",
       "summarySnippet": "",
       "categories": [
@@ -81,13 +81,13 @@
       "isOfficialDocument": true
     },
     {
-      "id": "art_4624bc98f21f134e",
+      "id": "art_fcb7a6f2d5f5d2bb",
       "sourceId": "pib-en-national",
       "publisherName": "Press Information Bureau (PIB) — English",
-      "title": "डीपीडीपी अधिनियम, 2023 के तहत बच्चों के व्यक्तिगत डेटा को प्रोसेस करने से पहले माता-पिता की सत्यापन योग्य सहमति लेना अनिवार्य",
-      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354369",
-      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354369",
-      "publishedAt": "2026-12-24T06:32:57.137Z",
+      "title": "उर्वरक विभाग की राजभाषा हिंदी के क्षेत्र में उल्लेखनीय प्रगति एवं उपलब्धियां",
+      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354914",
+      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354914",
+      "publishedAt": "2026-12-24T19:04:36.647Z",
       "language": "en",
       "summarySnippet": "",
       "categories": [
@@ -100,13 +100,13 @@
       "isOfficialDocument": true
     },
     {
-      "id": "art_b858ee9b455030d2",
+      "id": "art_be04178ce4a64deb",
       "sourceId": "pib-en-national",
       "publisherName": "Press Information Bureau (PIB) — English",
-      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी से आज कैप्टन स्मित मच्छार ने भेंट की, श्री मोदी ने कैप्टन स्मित के साहस की प्रशंसा की",
-      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354313",
-      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354313",
-      "publishedAt": "2026-12-24T06:32:57.137Z",
+      "title": "कोलकाता में प्रथम विश्व गिरमिटिया खेलों के शुभारंभ पर पश्चिम बंगाल के मुख्यमंत्री शुभेंदु अधिकारी ने कहा ‘भारतीय विरासत को प्रमुखता से सामने लाने का एक बड़ा प्रयास’",
+      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355014",
+      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355014",
+      "publishedAt": "2026-12-24T19:04:36.647Z",
       "language": "en",
       "summarySnippet": "",
       "categories": [
@@ -119,13 +119,13 @@
       "isOfficialDocument": true
     },
     {
-      "id": "art_a923d640f11614d7",
+      "id": "art_0309ab9cdd812967",
       "sourceId": "pib-en-national",
       "publisherName": "Press Information Bureau (PIB) — English",
-      "title": "राष्ट्रीय मानवाधिकार आयोग-एनएचआरसी, ने पश्चिम बंगाल के बर्धमान जिले में एक खदान में 42 कोयला खदान श्रमिकों की मौत के परिणामस्वरूप ईसीएल और डीजीएमएस द्वारा लापरवाही के आरोपों की शिकायत पर संज्ञान लिया है",
-      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354314",
-      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354314",
-      "publishedAt": "2026-12-24T06:32:57.137Z",
+      "title": "संसद में प्रश्न: सार्वजनिक वित्तपोषण से किए गए अनुसंधान को व्यावसायिक उपयोगों में बदलना",
+      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354981",
+      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354981",
+      "publishedAt": "2026-12-24T19:04:36.647Z",
       "language": "en",
       "summarySnippet": "",
       "categories": [
@@ -138,13 +138,13 @@
       "isOfficialDocument": true
     },
     {
-      "id": "art_1590f94c8af2cb4c",
+      "id": "art_5e1fc1738b076071",
       "sourceId": "pib-en-national",
       "publisherName": "Press Information Bureau (PIB) — English",
-      "title": "एमओएसजेई वेंचर कैपिटल फंड के माध्यम से अनुसूचित जातियों में उद्यमिता व आर्थिक सशक्तिकरण को कर रहा मजबूत",
-      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354303",
-      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354303",
-      "publishedAt": "2026-12-24T06:32:57.137Z",
+      "title": "ट्राई ने अक्टूबर 2026 के दौरान तिरुपति शहर और आस-पास के इलाकों में किए गए ‘इंडिपेंडेंट ड्राइव टेस्ट’ (आईडीटी) के निष्कर्षों को जारी किया",
+      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355001",
+      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355001",
+      "publishedAt": "2026-12-24T19:04:36.647Z",
       "language": "en",
       "summarySnippet": "",
       "categories": [
@@ -157,13 +157,13 @@
       "isOfficialDocument": true
     },
     {
-      "id": "art_6aba094a2047723c",
+      "id": "art_e0b3ed317711c2bd",
       "sourceId": "pib-en-national",
       "publisherName": "Press Information Bureau (PIB) — English",
-      "title": "सामाजिक न्याय और अधिकारिता मंत्रालय(एमओएसजेई) ने अन्य पिछड़ा वर्ग के कल्याण और सामाजिक-आर्थिक सशक्तीकरण के प्रति अपनी प्रतिबद्धता दोहराई",
-      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354247",
-      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354247",
-      "publishedAt": "2026-12-24T06:32:57.137Z",
+      "title": "संसदीय प्रश्न: राष्ट्रीय क्वांटम मिशन के तहत हुई प्रगति की स्थिति",
+      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354956",
+      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354956",
+      "publishedAt": "2026-12-24T19:04:36.647Z",
       "language": "en",
       "summarySnippet": "",
       "categories": [
@@ -176,13 +176,13 @@
       "isOfficialDocument": true
     },
     {
-      "id": "art_d83bf103e992ba92",
+      "id": "art_2a04e49856377eef",
       "sourceId": "pib-en-national",
       "publisherName": "Press Information Bureau (PIB) — English",
-      "title": "वाइस एडमिरल अनिल जग्गी ने पश्चिमी नौसेना कमान के चीफ ऑफ स्टाफ के रूप में पदभार संभाला",
-      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354196",
-      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354196",
-      "publishedAt": "2026-12-24T06:32:57.138Z",
+      "title": "संसदीय प्रश्न: सार्वजनिक धन से वित्तपोषित अनुसंधान परियोजनाओं के लिए जारी अनुदान के उपयोगिता प्रमाण-पत्र प्रस्तुत न किए जाने का मामला",
+      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355017",
+      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355017",
+      "publishedAt": "2026-12-24T19:04:36.647Z",
       "language": "en",
       "summarySnippet": "",
       "categories": [
@@ -195,13 +195,13 @@
       "isOfficialDocument": true
     },
     {
-      "id": "art_3d8a6dc6099e950a",
+      "id": "art_8b89c6f2987c594b",
       "sourceId": "pib-en-national",
       "publisherName": "Press Information Bureau (PIB) — English",
-      "title": "व्यापक कल्याणकारी योजनाओं के माध्यम से अनुसूचित जातियों और अन्य पिछड़े वर्गों के शैक्षिक एवं आर्थिक सशक्तिकरण को मजबूती",
-      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354208",
-      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354208",
-      "publishedAt": "2026-12-24T06:32:57.138Z",
+      "title": "गुजरात ने ECOFIX® तकनीक पर त्रिपक्षीय समझौते के माध्यम से टिकाऊ सड़क अवसंरचना को आगे बढ़ाया",
+      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354972",
+      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354972",
+      "publishedAt": "2026-12-24T19:04:36.647Z",
       "language": "en",
       "summarySnippet": "",
       "categories": [
@@ -214,13 +214,13 @@
       "isOfficialDocument": true
     },
     {
-      "id": "art_4223900c569694e5",
+      "id": "art_91920d1f0bf41ac7",
       "sourceId": "pib-en-national",
       "publisherName": "Press Information Bureau (PIB) — English",
-      "title": "सामाजिक न्याय और अधिकारिता मंत्रालय ने पोस्ट-मैट्रिक छात्रवृत्ति योजना के माध्यम से अनुसूचित जाति के विद्यार्थियों के शैक्षिक सशक्तीकरण को और मजबूत किया",
-      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354205",
-      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354205",
-      "publishedAt": "2026-12-24T06:32:57.138Z",
+      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज मध्य प्रदेश के ग्वालियर में देश के पहले टेलीकॉम मैन्युफैक्चरिंग जोन (TMZ) का भूमिपूजन किया",
+      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354891",
+      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354891",
+      "publishedAt": "2026-12-24T19:04:36.647Z",
       "language": "en",
       "summarySnippet": "",
       "categories": [
@@ -233,13 +233,13 @@
       "isOfficialDocument": true
     },
     {
-      "id": "art_7b78074081fd89b4",
+      "id": "art_38dc54049ff0432c",
       "sourceId": "pib-en-national",
       "publisherName": "Press Information Bureau (PIB) — English",
-      "title": "लद्दाख की कृषि, बागवानी और ग्रामीण विकास को नई गति देने के लिए केंद्र सरकार मिशन मोड में करेगी काम: शिवराज सिंह चौहान",
-      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354068",
-      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354068",
-      "publishedAt": "2026-12-24T06:32:57.138Z",
+      "title": "पत्तन, पोत परिवहन और जलमार्ग राज्य मंत्री ने पांच केंद्र शासित प्रदेशों में नौवहन अवसंरचना विकास पर समीक्षा बैठक की अध्यक्षता की",
+      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354964",
+      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354964",
+      "publishedAt": "2026-12-24T19:04:36.647Z",
       "language": "en",
       "summarySnippet": "",
       "categories": [
@@ -252,13 +252,13 @@
       "isOfficialDocument": true
     },
     {
-      "id": "art_9212f5a47ebaa2f5",
+      "id": "art_87c408196b6a52b8",
       "sourceId": "pib-en-national",
       "publisherName": "Press Information Bureau (PIB) — English",
-      "title": "जनगणना 2027 में दिव्यांगता की गणना",
-      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354308",
-      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354308",
-      "publishedAt": "2026-12-24T06:32:57.138Z",
+      "title": "“ऑनलाइन नुकसानों के खिलाफ लोगों को आवाज़ उठानी चाहिए”: इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्री श्री अश्विनी वैष्णव",
+      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354959",
+      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354959",
+      "publishedAt": "2026-12-24T19:04:36.647Z",
       "language": "en",
       "summarySnippet": "",
       "categories": [
@@ -271,19 +271,126 @@
       "isOfficialDocument": true
     },
     {
-      "id": "art_7fbc548c62775d0d",
-      "sourceId": "pib-en-national",
-      "publisherName": "Press Information Bureau (PIB) — English",
-      "title": "यात्रियों के लिए त्वरित आप्रवासन",
-      "canonicalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354307",
-      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354307",
-      "publishedAt": "2026-12-24T06:32:57.138Z",
+      "id": "art_4cdd025a7b507163",
+      "sourceId": "rbi-press-releases",
+      "publisherName": "Reserve Bank of India — Press Releases",
+      "title": "Auction of State Government Securities",
+      "canonicalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255",
+      "originalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255",
+      "publishedAt": "2026-12-24T18:45:00.000Z",
       "language": "en",
-      "summarySnippet": "",
+      "summarySnippet": "The following State Governments have offered to sell stock by way of auction, for an aggregate amount of &#8377;24,800 Crore (Face Value). Sr No State/UT Amount to be raised (&#8377; Crore) Additional Borrowing (Greenshoe) Option (&#8377; Crore) Tenor (Year) Type of Auction 1. Delhi 500 - Re-issue of 7.95% Delhi SGS 2035, issued on December 02, 2026 Price 1000 - Re-issue of 8.12% Delhi SGS 2041, issued on November 04, 2026 Price 2. Goa 100 - Re-issue of 7.63% Goa SGS 2036, issued on September 09, 2026 Price 3. Karnataka 2000 - 14 Yield 4. Madhya Pradesh 1000 - Re-issue of 7.91% Madhya Pradesh SGS 2036, issued on October 07, 2026 Price 1000 - 19 Yield 1000 - 30 Yield 5. Maharashtra 1000 - Re-issue of 7.09% Maharashtra SGS 2031, issued on August 27, 2026 Price 2000 - Re-issue of 7.63% Maharashtra SGS 2039, issued on August 27, 2026 Price 2000 - Re-issue of 8.01% Maharashtra SGS 2043, issued on October 07, 2026 Price 2200 - Re-issue of 7.70% Maharashtra SGS 2049, issued on August 27, 2026 Price 6. Punjab 500 500 Re-issue of 7.54% Punjab SGS 2031, issued on September 23, 2026 Price 1500 500 15 Yield 7. Rajasthan 1000 - Re-issue of 8.04% Rajasthan SGS 2037, issued on November 04, 2026 Price 8. West Bengal 2000 - 09 Yield 3000 - Re-issue of 7.99% West Bengal SGS 2041, issued on October 07, 2026 Price 3000 - 21 Yield &nbsp; Total 24800 &nbsp; &nbsp; &nbsp; The auction will be conducted on the Reserve Bank of India Core Banking Solution (E-Kuber) system on December 29, 2026 (Tuesday) . The Government Stock up to ten per cent of the notified amount of the sale of each stock will be allotted to eligible individuals and institutions, subject to a maximum limit of one per cent of its notified amount for a single bid per stock as per the &lsquo; Scheme for Non-competitive Bidding Facility &rsquo;. Individual investors can also place bids as per the non-competitive scheme through the Retail Direct portal ( https://rbiretaildirect.org.in ). Both competitive and non-competitive bids for the auction should be submitted in electronic format on the Reserve Bank of India Core Banking Solution (E-Kuber) system on December 29, 2026 (Tuesday). The competitive bids should be submitted between 10:30 A.M. and 11:30 A.M. and non-competitive bids should be submitted between 10:30 A.M. and 11:00 A.M. In case of technical difficulties, Core Banking Operations Team may be contacted ( emai",
       "categories": [
-        "Government Schemes",
-        "Polity",
-        "Economy"
+        "Economy",
+        "RBI Monetary Policy"
+      ],
+      "isAndhraPradesh": false,
+      "apTopics": [],
+      "isOfficialDocument": true
+    },
+    {
+      "id": "art_49e7eaf90df747aa",
+      "sourceId": "rbi-press-releases",
+      "publisherName": "Reserve Bank of India — Press Releases",
+      "title": "RBI Bulletin – December 2026",
+      "canonicalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
+      "originalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
+      "publishedAt": "2026-12-24T18:20:00.000Z",
+      "language": "en",
+      "summarySnippet": "Today, the Reserve Bank released the December 2026 issue of its monthly Bulletin. The Bulletin includes three speeches, four articles and current statistics. The four articles are: I. State of the Economy; II. Monetary Indicators and Their Information Content for Policy: Evidence from Pre- and Post-FIT Regimes; III. Government Finances 2026-27: A Half-Yearly Review; and IV. Complaint Typologies: Insights from the RBI Ombudsman Scheme. I. State of the Economy The global economy sustained its expansion in a challenging macroeconomic environment. The global conditions have since improved with a decline in oil prices and favourable geopolitical developments. However, there are emerging sources of risks. Broad-based inflationary pressures have prompted major central banks to tighten monetary policy in November and December. Global liquidity is tightening, leading to higher borrowing costs, while public debt remains elevated. Investor sentiments are impacted by the uncertainties over the prospects of artificial intelligence related investments. The Indian economy continues to be resilient, witnessing strong growth in Q2:2026-27. The high frequency indicators for Q3 suggest continuing momentum. However, inflationary pressures are becoming more entrenched and broad-based. With inflation exceeding the upper tolerance level, the Monetary Policy Committee raised the policy rate by 50 basis points while maintaining the calibrated tightening stance. India&rsquo;s external sector is gaining strength with high growth in merchandise exports, moderate current account deficit and revival in foreign portfolio inflows. II. Monetary Indicators and Their Information Content for Policy: Evidence from Pre- and Post-FIT Regimes By Sanjay Kumar Hansda, Saurabh Ghosh, Madhuresh Kumar and Sai Dheeraj Vayugundla Chenchu With the implementation of Flexible Inflation Targeting (FIT) framework, monetary aggregates have remained relatively out of focus in the conduct of monetary policy over the past decade. However, the recent buoyant growth in monetary aggregates in India has reignited the debate on the inflationary impact of money. Against this background, this article examines a central policy question, has the relationship between money growth and inflation remained stable, or has changed across monetary policy regimes? Highlights: The findings of the study suggest that the relationship",
+      "categories": [
+        "Economy",
+        "RBI Monetary Policy"
+      ],
+      "isAndhraPradesh": false,
+      "apTopics": [],
+      "isOfficialDocument": true
+    },
+    {
+      "id": "art_3cbd947eb8e39207",
+      "sourceId": "rbi-press-releases",
+      "publisherName": "Reserve Bank of India — Press Releases",
+      "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+      "canonicalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253",
+      "originalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253",
+      "publishedAt": "2026-12-24T17:15:00.000Z",
+      "language": "en",
+      "summarySnippet": "Reserve Bank of India announces the auction of Government of India Treasury Bills as per the following details: Sr. No. Treasury Bill Notified Amount (&#8377; crore) Auction Date Settlement Date 1 91-Day 8,000 December 30, 2026 (Wednesday) December 31, 2026 (Thursday) 2 182-Day 8,000 3 364-Day 7,000 &nbsp; Total 23,000 &nbsp; &nbsp; The sale will be subject to the terms and conditions specified in the General Notification F.No.4(2)-B(W&M)/2018 dated March 26, 2025 , issued by Government of India, as amended from time to time. State Governments, Union Territories with legislature, eligible Provident Funds in India, designated Foreign Central Banks and any person or institution specified by the Bank in this regard can participate on non-competitive basis, the allocation for which will be outside the notified amount. Individuals can also participate on non-competitive basis, as retail investors. For retail investors, the allocation will be restricted to a maximum of 5 percent of the notified amount. Individual investors can also place bids as per the non-competitive scheme through the Retail Direct portal ( https://rbiretaildirect.org.in ). The auction will be Price based using multiple price method. Bids for the auction should be submitted in electronic format on the Reserve Bank of India&rsquo;s Core Banking Solution (E-Kuber system) on Wednesday, December 30, 2026 , during the below given timings: Category of Bids Timing Competitive 10:30 am - 11:30 am Non-Competitive 10:30 am - 11:00 am Results will be announced on the day of the auction. Payment by successful bidders will have to be made on Thursday, December 31, 2026. Only in the event of system failure, physical bids would be accepted. Such physical bids should be submitted to the Public Debt Office ( email ; Phone no: 022-22603456, 022-22603457, 022-22603190), before the auction timing ends, in the prescribed form. The form can be downloaded from RBI website ( https://www.rbi.org.in/Scripts/BS_ViewForms.aspx ). In case of technical difficulties, Core Banking Operations Team should be contacted at email ; Phone no: 022-69870466, 022-69870415. For other auction related difficulties, IDMD auction team can be contacted ( email ; Phone no: 022-22702431, 022-22705125). Ajit Prasad &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Deputy General Manager (Communications)&nbsp;&nbsp;&nbsp;&nbsp; Press",
+      "categories": [
+        "Economy",
+        "RBI Monetary Policy"
+      ],
+      "isAndhraPradesh": false,
+      "apTopics": [],
+      "isOfficialDocument": true
+    },
+    {
+      "id": "art_1c8497f351597f19",
+      "sourceId": "rbi-press-releases",
+      "publisherName": "Reserve Bank of India — Press Releases",
+      "title": "Reserve Money and Money Supply for the fortnight ended on December 15, 2026",
+      "canonicalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64252",
+      "originalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64252",
+      "publishedAt": "2026-12-24T17:05:00.000Z",
+      "language": "en",
+      "summarySnippet": "The Reserve Bank has today released data on Reserve Money and Money Supply for the fortnight ended on December 15, 2026. Ajit Prasad &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Deputy General Manager (Communications)&nbsp;&nbsp;&nbsp;&nbsp; Press Release: 2026-2027/1774",
+      "categories": [
+        "Economy",
+        "RBI Monetary Policy"
+      ],
+      "isAndhraPradesh": false,
+      "apTopics": [],
+      "isOfficialDocument": true
+    },
+    {
+      "id": "art_40d230610f40da06",
+      "sourceId": "rbi-press-releases",
+      "publisherName": "Reserve Bank of India — Press Releases",
+      "title": "Scheme for writing books originally in Hindi on Economics/Banking/Financial subjects - Year 2025-26 - Declaration of Result",
+      "canonicalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64251",
+      "originalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64251",
+      "publishedAt": "2026-12-24T16:25:00.000Z",
+      "language": "en",
+      "summarySnippet": "Reserve Bank of India had invited entries under the captioned scheme vide Press Release dated August 04, 2026 . On evaluation of the entries received, it has been decided to award the book &lsquo;&#2354;&#2379;&#2325; &#2357;&#2367;&#2340;&#2381;&#2340; (&#2360;&#2367;&#2342;&#2381;&#2343;&#2366;&#2306;&#2340;, &#2357;&#2381;&#2351;&#2357;&#2361;&#2366;&#2352; &#2324;&#2352; &#2360;&#2350;&#2325;&#2366;&#2354;&#2368;&#2344; &#2346;&#2352;&#2367;&#2346;&#2381;&#2352;&#2375;&#2325;&#2381;&#2359;&#2381;&#2351;)&rsquo;, co-authored by Dr. Sagar Sanwariya, Dr. Kanhaiya Lal and Dr. Priyanka Chaudhary, under the scheme for year 2025-26. (Brij Raj) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Chief General Manager Press Release: 2026-2027/1773",
+      "categories": [
+        "Economy",
+        "RBI Monetary Policy"
+      ],
+      "isAndhraPradesh": false,
+      "apTopics": [],
+      "isOfficialDocument": true
+    },
+    {
+      "id": "art_613cc45fbbfb5ed8",
+      "sourceId": "rbi-press-releases",
+      "publisherName": "Reserve Bank of India — Press Releases",
+      "title": "Government Stock - Full Auction Results",
+      "canonicalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64250",
+      "originalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64250",
+      "publishedAt": "2026-12-24T15:25:00.000Z",
+      "language": "en",
+      "summarySnippet": "(Amount in &#8377; Crore) Auction Results 6.20% GS 2029* 6.57% GS 2033 7.63% GS 2056 7.50% GOI SGrB 2056 I. Notified Amount 9,000 12,000 9,000 3,000 II. Competitive Bids Received &nbsp; &nbsp; &nbsp; &nbsp; (i) Number 78 163 235 68 (ii) Amount 14,298.000 22,276.000 22,500.000 7,916.605 III. Cut-off price (&#8377;) / Yield 98.23 96.59 98.86 97.69 (YTM: 6.9419%) (YTM: 7.2236%) (YTM: 7.7269%) (YTM: 7.6982%) IV. Competitive Bids Accepted &nbsp; &nbsp; &nbsp; &nbsp; (i) Number 17 89 106 21 (ii) Amount 2,618.000 11,993.680 8,968.193 2,999.233 V. Partial Allotment Percentage of Competitive Bids - 75.6242% 97.2911% 28.9788% - (7 bids) (10 bids) (4 bids) VI. Weighted Average Price (&#8377;) / Yield 98.25 96.63 98.94 97.81 (WAY: 6.9334%) (WAY: 7.2158%) (WAY: 7.7199%) (WAY: 7.6877%) VII. Non-Competitive Bids Received &nbsp; &nbsp; &nbsp; &nbsp; (i) Number 3 4 4 2 (ii) Amount 1.957 6.320 31.807 0.767 VIII. Non-Competitive Bids Accepted &nbsp; &nbsp; &nbsp; &nbsp; (i) Number 3 4 4 2 (ii) Amount 1.957 6.320 31.807 0.767 (iii) Partial Allotment Percentage &nbsp; &nbsp; &nbsp; &nbsp; IX. Underwriting Notified Amount 9,000 12,000 9,000 3,000 X. Amount of Underwriting accepted from primary dealers 9,000 12,000 9,000 3,000 XI. Devolvement on Primary Dealers NIL NIL NIL NIL * Partial amount of &#8377;2,619.957 crore has been accepted Ajit Prasad &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Deputy General Manager (Communications)&nbsp;&nbsp;&nbsp;&nbsp; Press Release: 2026-2027/1772",
+      "categories": [
+        "Economy",
+        "RBI Monetary Policy"
+      ],
+      "isAndhraPradesh": false,
+      "apTopics": [],
+      "isOfficialDocument": true
+    },
+    {
+      "id": "art_4df2349f11231838",
+      "sourceId": "rbi-press-releases",
+      "publisherName": "Reserve Bank of India — Press Releases",
+      "title": "Government Stock - Auction Results: Cut-off",
+      "canonicalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64249",
+      "originalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64249",
+      "publishedAt": "2026-12-24T14:15:00.000Z",
+      "language": "en",
+      "summarySnippet": "&nbsp; &nbsp; 6.20% GS 2029* 6.57% GS 2033 7.63% GS 2056 7.50% GOI SGrB 2056 I. Notified Amount &#8377;9,000 crore &#8377;12,000 crore &#8377;9,000 crore &#8377;3,000 crore II. Cut off Price (&#8377;) / Implicit Yield at cut-off 98.23/6.9419% 96.59/7.2236% 98.86/7.7269% 97.69/7.6982% III. Amount accepted in the auction &#8377;2,619.957 crore &#8377;12,000 crore &#8377;9,000 crore &#8377;3,000 crore IV. Devolvement on Primary Dealers NIL NIL NIL NIL * Partial amount of &#8377;2,619.957 crore has been accepted Ajit Prasad &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Deputy General Manager (Communications)&nbsp;&nbsp;&nbsp;&nbsp; Press Release: 2026-2027/1771",
+      "categories": [
+        "Economy",
+        "RBI Monetary Policy"
       ],
       "isAndhraPradesh": false,
       "apTopics": [],
@@ -335,132 +442,6 @@
       "publishedAt": "2026-12-23T15:40:00.000Z",
       "language": "en",
       "summarySnippet": "(Amount in &#8377; crore) Auction Results 91-Day* 182-Day 364-Day I. Notified Amount 8,000 8,000 7,000 II. Competitive Bids Received &nbsp; &nbsp; &nbsp; (i) Number 140 120 119 (ii) Amount 53,366.550 27,247.590 22,149.000 III. Cut-off price (&#8377;) / Yield 98.5001 - - (YTM: 6.1077%) - - IV. Competitive Bids Accepted &nbsp; &nbsp; &nbsp; (i) Number 8 - - (ii) Amount 3,225.000 - - V. Partial Allotment Percentage of Competitive Bids - - - - - - VI. Weighted Average Price (&#8377;)/Yield 98.5019 - - (WAY: 6.1003%) - - VII. Non-Competitive Bids Received &nbsp; &nbsp; &nbsp; (i) Number 11 4 4 (ii) Amount 12,432.137 1,224.300 1,171.728 VIII. Non-Competitive Bids Accepted &nbsp; &nbsp; &nbsp; (i) Number 11 - - (ii) Amount 12,400.000 - - (iii) Partial Allotment Percentage 92.5632 - - * Partial amount of &#8377;3,625 crore has been accepted Ajit Prasad &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Deputy General Manager (Communications)&nbsp;&nbsp;&nbsp;&nbsp; Press Release: 2026-2027/1768",
-      "categories": [
-        "Economy",
-        "RBI Monetary Policy"
-      ],
-      "isAndhraPradesh": false,
-      "apTopics": [],
-      "isOfficialDocument": true
-    },
-    {
-      "id": "art_d0c99940f4693441",
-      "sourceId": "rbi-press-releases",
-      "publisherName": "Reserve Bank of India — Press Releases",
-      "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
-      "canonicalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64245",
-      "originalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64245",
-      "publishedAt": "2026-12-23T13:55:00.000Z",
-      "language": "en",
-      "summarySnippet": "&nbsp; T-Bill 91-Day* 182-Day 364-Day I. Total Face Value Notified &#8377;8,000 Crore &#8377;8,000 Crore &#8377;7,000 Crore II. Cut-off Price (&#8377;) and Implicit Yield at Cut-Off Price 98.5001 (YTM: 6.1077%) NA NA III. Total Face Value Accepted &#8377;3,625 Crore NIL NIL * Partial amount of &#8377;3,625 crore has been accepted Ajit Prasad&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Deputy General Manager (Communications)&nbsp;&nbsp;&nbsp;&nbsp; Press Release: 2026-2027/1767",
-      "categories": [
-        "Economy",
-        "RBI Monetary Policy"
-      ],
-      "isAndhraPradesh": false,
-      "apTopics": [],
-      "isOfficialDocument": true
-    },
-    {
-      "id": "art_17961e33cbfedbbd",
-      "sourceId": "rbi-press-releases",
-      "publisherName": "Reserve Bank of India — Press Releases",
-      "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 23, 2026",
-      "canonicalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64244",
-      "originalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64244",
-      "publishedAt": "2026-12-23T12:00:00.000Z",
-      "language": "en",
-      "summarySnippet": "Tenor 1-day Notified Amount (in &#8377; crore) 50,000 Total amount of bids received (in &#8377; crore) 14,615 Amount allotted (in &#8377; crore) 14,615 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.01 Partial Allotment Percentage of bids received at cut off rate (%) NA Ajit Prasad &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Deputy General Manager (Communications)&nbsp;&nbsp;&nbsp;&nbsp; Press Release: 2026-2027/1766",
-      "categories": [
-        "Economy",
-        "RBI Monetary Policy"
-      ],
-      "isAndhraPradesh": false,
-      "apTopics": [],
-      "isOfficialDocument": true
-    },
-    {
-      "id": "art_7fbf468d1534206a",
-      "sourceId": "rbi-press-releases",
-      "publisherName": "Reserve Bank of India — Press Releases",
-      "title": "Underwriting Auction for sale of Government Securities for &#8377;33,000 crore on December 24, 2026",
-      "canonicalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64243",
-      "originalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64243",
-      "publishedAt": "2026-12-23T11:25:00.000Z",
-      "language": "en",
-      "summarySnippet": "Government of India has announced the sale (re-issue) of Government Securities, as detailed below, through auction to be held on December 24, 2026 (Thursday) . As per the extant scheme of underwriting commitment notified on November 14, 2007, the amounts of Minimum Underwriting Commitment (MUC) and the minimum bidding commitment under Additional Competitive Underwriting (ACU) auction, applicable to each Primary Dealer (PD), are as under: (&#8377; crore) Security Notified Amount MUC amount per PD Minimum bidding commitment per PD under ACU auction 6.20% GS 2029 9,000 215 215 6.57% GS 2033 12,000 286 286 7.63% GS 2056 9,000 215 215 7.50% GOI SGrB 2056 3,000 72 72 The underwriting auction will be conducted through multiple price-based method on December 24, 2026 (Thursday) . PDs may submit their bids for ACU auction electronically through Reserve Bank of India&rsquo;s Core Banking Solution (e-Kuber system) between 09:00 A.M. and 09:30 A.M. on the day of underwriting auction. The underwriting commission will be credited to the current account of the respective PDs with RBI on the day of issue of securities. Ajit Prasad &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Deputy General Manager (Communications)&nbsp;&nbsp;&nbsp;&nbsp; Press Release: 2026-2027/1765",
-      "categories": [
-        "Economy",
-        "RBI Monetary Policy"
-      ],
-      "isAndhraPradesh": false,
-      "apTopics": [],
-      "isOfficialDocument": true
-    },
-    {
-      "id": "art_c13375514f8812c9",
-      "sourceId": "rbi-press-releases",
-      "publisherName": "Reserve Bank of India — Press Releases",
-      "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 23, 2026",
-      "canonicalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64242",
-      "originalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64242",
-      "publishedAt": "2026-12-23T11:05:00.000Z",
-      "language": "en",
-      "summarySnippet": "On a review of current and evolving liquidity conditions, it has been decided to conduct a second Variable Rate Repo (VRR) auction on Wednesday, December 23, 2026, as under: Sl. No. Notified Amount (&#8377; crore) Tenor (day) Window Timing Date of Reversal 1 50,000 1 11:15 AM to 11:45 AM December 24, 2026 (Thursday) 2. The operational guidelines for the auction will be same as given in Reserve Bank&rsquo;s Press Release 2021-2022/1572 dated January 20, 2022 . Ajit Prasad &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Deputy General Manager (Communications)&nbsp;&nbsp;&nbsp;&nbsp; Press Release: 2026-2027/1764",
-      "categories": [
-        "Economy",
-        "RBI Monetary Policy"
-      ],
-      "isAndhraPradesh": false,
-      "apTopics": [],
-      "isOfficialDocument": true
-    },
-    {
-      "id": "art_5a3df8d91173a50f",
-      "sourceId": "rbi-press-releases",
-      "publisherName": "Reserve Bank of India — Press Releases",
-      "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 23, 2026",
-      "canonicalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64241",
-      "originalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64241",
-      "publishedAt": "2026-12-23T10:20:00.000Z",
-      "language": "en",
-      "summarySnippet": "Tenor 14-day Notified Amount (in &#8377; crore) 50,000 Total amount of bids received (in &#8377; crore) 45,590 Amount allotted (in &#8377; crore) 45,590 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.01 Partial Allotment Percentage of bids received at cut off rate (%) NA Ajit Prasad &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Deputy General Manager (Communications)&nbsp;&nbsp;&nbsp;&nbsp; Press Release: 2026-2027/1763",
-      "categories": [
-        "Economy",
-        "RBI Monetary Policy"
-      ],
-      "isAndhraPradesh": false,
-      "apTopics": [],
-      "isOfficialDocument": true
-    },
-    {
-      "id": "art_a78551b485e7e521",
-      "sourceId": "rbi-press-releases",
-      "publisherName": "Reserve Bank of India — Press Releases",
-      "title": "Money Market Operations as on December 22, 2026",
-      "canonicalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64240",
-      "originalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64240",
-      "publishedAt": "2026-12-23T09:00:00.000Z",
-      "language": "en",
-      "summarySnippet": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,05,688.50 6.03 1.00-8.25 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I. Call Money 14,545.18 6.07 4.80-6.35 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II. Triparty Repo 4,92,595.25 6.02 5.89-6.30 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III. Market Repo 1,88,306.27 6.03 1.00-6.30 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV. Repo in Corporate Bond 10,241.80 6.27 6.54-8.25 B. Term Segment &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I. Notice Money ** 314.50 5.97 5.40-6.10 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II. Term Money @@ 1,104.00 - 6.60-9.20 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III. Triparty Repo 739.00 6.14 6.00-6.20 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV. Market Repo 1,155.57 6.10 6.00-6.35 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;V. Repo in Corporate Bond 150.00 8.25 8.25-8.25 RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off Rate C. Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF) & Standing Deposit Facility (SDF) I. Today's Operations 1. Fixed Rate &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 2. Variable Rate & &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(a) Repo Operation Tue, 22/12/2026 28 Tue, 19/01/2027 51,335.00 6.01 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(b) Reverse Repo Operation &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 3. MSF # Tue, 22/12/2026 1 Wed, 23/12/2026 4,951.00 6.25 4. SDF Δ# Tue, 22/12/2026 1 Wed, 23/12/2026 1,04,823.00 5.75 5.&nbsp;Net liquidity injected from today's operations [injection (+)/absorption (-)]* &nbsp; &nbsp; &nbsp; -48,537.00 &nbsp; II. Outstanding Operations 1. Fixed Rate &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 2. Variable Rate & &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(a) Repo Operation Mon, 14/12/2026 14 Mon, 28/12/2026 47,797.00 6.01 Wed, 16/12/2026 14 Wed, 30/12/2026 1,83,708.00 6.01 Thu, 17/12/2026 14 Thu, 31/12/2026 75,004.00 6.01 Mon, 21/12/2026 28 Mon, 18/01/2027 81,949.00 6.01 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(b) Reverse Repo Operation &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 3. MSF # &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 4. SDF Δ# &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; D. Standing Liquidity Facility (SLF) Availed from RBI $ &nbsp; &nbsp; &nbsp; 12,488.71 &nbsp; E. Net liquidity injected from outstanding operations [injection (",
-      "categories": [
-        "Economy",
-        "RBI Monetary Policy"
-      ],
-      "isAndhraPradesh": false,
-      "apTopics": [],
-      "isOfficialDocument": true
-    },
-    {
-      "id": "art_e83d391e7fd18a88",
-      "sourceId": "rbi-press-releases",
-      "publisherName": "Reserve Bank of India — Press Releases",
-      "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 23, 2026",
-      "canonicalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64239",
-      "originalUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64239",
-      "publishedAt": "2026-12-22T19:10:00.000Z",
-      "language": "en",
-      "summarySnippet": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Wednesday, December 23, 2026, as under: Sl. No. Notified Amount (&#8377; crore) Tenor (day) Window Timing Date of Reversal 1 50,000 14 09:30 AM to 10:00 AM January 06, 2027 (Wednesday) 2. The operational guidelines for the auction will be same as given in Reserve Bank's Press Release 2021-2022/1572 dated January 20, 2022 . Ajit Prasad &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Deputy General Manager (Communications)&nbsp;&nbsp;&nbsp;&nbsp; Press Release: 2026-2027/1761",
       "categories": [
         "Economy",
         "RBI Monetary Policy"
@@ -650,13 +631,85 @@
       "isOfficialDocument": true
     },
     {
+      "id": "art_95cb5813434465ab",
+      "sourceId": "sebi-rss",
+      "publisherName": "SEBI — Circulars & Orders",
+      "title": "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited",
+      "canonicalUrl": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-mr-jyotiranjan-panda-in-the-matter-of-magnox-infraprojects-limited_106490.html",
+      "originalUrl": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-mr-jyotiranjan-panda-in-the-matter-of-magnox-infraprojects-limited_106490.html",
+      "publishedAt": "2026-12-24T19:04:41.957Z",
+      "language": "en",
+      "summarySnippet": "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited",
+      "categories": [
+        "Economy",
+        "Regulation"
+      ],
+      "isAndhraPradesh": false,
+      "apTopics": [],
+      "isOfficialDocument": true
+    },
+    {
+      "id": "art_518ea75a3b53fa43",
+      "sourceId": "sebi-rss",
+      "publisherName": "SEBI — Circulars & Orders",
+      "title": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Hemanchal Singh (PAN: FPBPS3962E), Ravindra Singh (PAN: FOIPS5131B) and Ashutosh Sharma (PAN: CBVPS2287K), jointly & severally, [Defaulters], in the matter of Fingravy Wealth Creation Services Private Limited: under Recovery Certificate No. 9299 of 2026.",
+      "canonicalUrl": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-fingravy-wealth-creation-services-private-limited-pan-aadcf2427q-sumit-kumar-pan-csipk7343g-hemanchal-singh-pan-fpbps3962e-ravindra-singh-pan-foips5131-_106489.html",
+      "originalUrl": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-fingravy-wealth-creation-services-private-limited-pan-aadcf2427q-sumit-kumar-pan-csipk7343g-hemanchal-singh-pan-fpbps3962e-ravindra-singh-pan-foips5131-_106489.html",
+      "publishedAt": "2026-12-24T19:04:41.957Z",
+      "language": "en",
+      "summarySnippet": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Hemanchal Singh (PAN: FPBPS3962E), Ravindra Singh (PAN: FOIPS5131B) and Ashutosh Sharma (PAN: CBVPS2287K), jointly & severally, [Defaulters], in the matter of Fingravy Wealth Creation Services Private Limited: under Recovery Certificate No. 9299 of 2026.",
+      "categories": [
+        "Economy",
+        "Regulation"
+      ],
+      "isAndhraPradesh": false,
+      "apTopics": [],
+      "isOfficialDocument": true
+    },
+    {
+      "id": "art_b5b7cf4d9447175b",
+      "sourceId": "sebi-rss",
+      "publisherName": "SEBI — Circulars & Orders",
+      "title": "Completion of Recovery Certificate No. RC9331 of 2026 in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK Share & Stock Broking Services Ltd.",
+      "canonicalUrl": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-rc9331-of-2026-in-respect-of-vck-share-and-stock-broking-services-ltd-pan-aaacv8988p-in-the-matter-of-vck-share-and-stock-broking-services-ltd-_106484.html",
+      "originalUrl": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-rc9331-of-2026-in-respect-of-vck-share-and-stock-broking-services-ltd-pan-aaacv8988p-in-the-matter-of-vck-share-and-stock-broking-services-ltd-_106484.html",
+      "publishedAt": "2026-12-24T19:04:41.958Z",
+      "language": "en",
+      "summarySnippet": "Completion of Recovery Certificate No. RC9331 of 2026 in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK Share & Stock Broking Services Ltd.",
+      "categories": [
+        "Economy",
+        "Regulation"
+      ],
+      "isAndhraPradesh": false,
+      "apTopics": [],
+      "isOfficialDocument": true
+    },
+    {
+      "id": "art_e879319eaa1fdeb3",
+      "sourceId": "sebi-rss",
+      "publisherName": "SEBI — Circulars & Orders",
+      "title": "Notice of Attachment of Bank Accounts and Demat Accounts with AP No. 15939 & 15940 of 2026 dated December 23, 2026 against Saket Jalan (PAN: ABSPJ5836A) [Defaulter] In the matter of Orange Rich Financials and its proprietor Mr. Saket Jalan. under Recovery Certificate No. 9329 of 2026",
+      "canonicalUrl": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-and-demat-accounts-with-ap-no-15939-and-15940-of-2026-dated-december-23-2026-against-saket-jalan-pan-abspj5836a-defaulter-in-the-matter-of-orange-rich-finan-_106486.html",
+      "originalUrl": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-and-demat-accounts-with-ap-no-15939-and-15940-of-2026-dated-december-23-2026-against-saket-jalan-pan-abspj5836a-defaulter-in-the-matter-of-orange-rich-finan-_106486.html",
+      "publishedAt": "2026-12-24T19:04:41.958Z",
+      "language": "en",
+      "summarySnippet": "Notice of Attachment of Bank Accounts and Demat Accounts with AP No. 15939 & 15940 of 2026 dated December 23, 2026 against Saket Jalan (PAN: ABSPJ5836A) [Defaulter] In the matter of Orange Rich Financials and its proprietor Mr. Saket Jalan. under Recovery Certificate No. 9329 of 2026",
+      "categories": [
+        "Economy",
+        "Regulation"
+      ],
+      "isAndhraPradesh": false,
+      "apTopics": [],
+      "isOfficialDocument": true
+    },
+    {
       "id": "art_26673426a7ad000f",
       "sourceId": "sebi-rss",
       "publisherName": "SEBI — Circulars & Orders",
       "title": "Exemption Order in the matter of Naga Dhunseri Group Limited",
       "canonicalUrl": "https://www.sebi.gov.in/enforcement/orders/dec-2026/exemption-order-in-the-matter-of-naga-dhunseri-group-limited_106458.html",
       "originalUrl": "https://www.sebi.gov.in/enforcement/orders/dec-2026/exemption-order-in-the-matter-of-naga-dhunseri-group-limited_106458.html",
-      "publishedAt": "2026-12-24T06:33:01.343Z",
+      "publishedAt": "2026-12-24T19:04:41.958Z",
       "language": "en",
       "summarySnippet": "Exemption Order in the matter of Naga Dhunseri Group Limited",
       "categories": [
@@ -674,7 +727,7 @@
       "title": "Framework for deployment of funds by Clearing Corporations",
       "canonicalUrl": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
       "originalUrl": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
-      "publishedAt": "2026-12-24T06:33:01.343Z",
+      "publishedAt": "2026-12-24T19:04:41.958Z",
       "language": "en",
       "summarySnippet": "Framework for deployment of funds by Clearing Corporations",
       "categories": [
@@ -692,7 +745,7 @@
       "title": "Order in the matter of certain Investment Advisers and Research Analysts",
       "canonicalUrl": "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-the-matter-of-certain-investment-advisers-and-research-analysts_106451.html",
       "originalUrl": "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-the-matter-of-certain-investment-advisers-and-research-analysts_106451.html",
-      "publishedAt": "2026-12-24T06:33:01.343Z",
+      "publishedAt": "2026-12-24T19:04:41.958Z",
       "language": "en",
       "summarySnippet": "Order in the matter of certain Investment Advisers and Research Analysts",
       "categories": [
@@ -710,7 +763,7 @@
       "title": "Ex-Parte Interim Order in the matter of Infinity Software Solution and others",
       "canonicalUrl": "https://www.sebi.gov.in/enforcement/orders/dec-2026/ex-parte-interim-order-in-the-matter-of-infinity-software-solution-and-others_106449.html",
       "originalUrl": "https://www.sebi.gov.in/enforcement/orders/dec-2026/ex-parte-interim-order-in-the-matter-of-infinity-software-solution-and-others_106449.html",
-      "publishedAt": "2026-12-24T06:33:01.343Z",
+      "publishedAt": "2026-12-24T19:04:41.958Z",
       "language": "en",
       "summarySnippet": "Ex-Parte Interim Order in the matter of Infinity Software Solution and others",
       "categories": [
@@ -728,7 +781,7 @@
       "title": "Release Order dated 22.12.2026 issued in RC No. 9324 of 2026 against Rushabh Shroff (PAN: ATZPS8741C)",
       "canonicalUrl": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-22-12-2026-issued-in-rc-no-9324-of-2026-against-rushabh-shroff-pan-atzps8741c-_106444.html",
       "originalUrl": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-22-12-2026-issued-in-rc-no-9324-of-2026-against-rushabh-shroff-pan-atzps8741c-_106444.html",
-      "publishedAt": "2026-12-24T06:33:01.343Z",
+      "publishedAt": "2026-12-24T19:04:41.958Z",
       "language": "en",
       "summarySnippet": "Release Order dated 22.12.2026 issued in RC No. 9324 of 2026 against Rushabh Shroff (PAN: ATZPS8741C)",
       "categories": [
@@ -746,7 +799,7 @@
       "title": "Notice of Completion of Recovery Certificate dated 22.12.2026 issued in RC No. 9324 of 2026 against Rushabh Shroff (PAN: ATZPS8741C)",
       "canonicalUrl": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-completion-of-recovery-certificate-dated-22-12-2026-issued-in-rc-no-9324-of-2026-against-rushabh-shroff-pan-atzps8741c-_106442.html",
       "originalUrl": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-completion-of-recovery-certificate-dated-22-12-2026-issued-in-rc-no-9324-of-2026-against-rushabh-shroff-pan-atzps8741c-_106442.html",
-      "publishedAt": "2026-12-24T06:33:01.344Z",
+      "publishedAt": "2026-12-24T19:04:41.958Z",
       "language": "en",
       "summarySnippet": "Notice of Completion of Recovery Certificate dated 22.12.2026 issued in RC No. 9324 of 2026 against Rushabh Shroff (PAN: ATZPS8741C)",
       "categories": [
@@ -764,7 +817,7 @@
       "title": "SEBI order for compliance - Release Order dated December 22, 2026 issued under RC No. 4048 of 2021 drawn against Shankeshwar Metals Private Limited in the matter of Presha Metallurgical Limited",
       "canonicalUrl": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-22-2026-issued-under-rc-no-4048-of-2021-drawn-against-shankeshwar-metals-private-limited-in-the-matter-of-presha-metallurgical-limited_106427.html",
       "originalUrl": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-22-2026-issued-under-rc-no-4048-of-2021-drawn-against-shankeshwar-metals-private-limited-in-the-matter-of-presha-metallurgical-limited_106427.html",
-      "publishedAt": "2026-12-24T06:33:01.344Z",
+      "publishedAt": "2026-12-24T19:04:41.958Z",
       "language": "en",
       "summarySnippet": "SEBI order for compliance - Release Order dated December 22, 2026 issued under RC No. 4048 of 2021 drawn against Shankeshwar Metals Private Limited in the matter of Presha Metallurgical Limited",
       "categories": [
@@ -782,7 +835,7 @@
       "title": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
       "canonicalUrl": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7752-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106425.html",
       "originalUrl": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7752-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106425.html",
-      "publishedAt": "2026-12-24T06:33:01.344Z",
+      "publishedAt": "2026-12-24T19:04:41.958Z",
       "language": "en",
       "summarySnippet": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
       "categories": [
@@ -800,7 +853,7 @@
       "title": "SEBI Order for Compliance – Completion Order for Recovery Certificate No. 4048 of 2021 against Shankeshwar Metals Pvt. Ltd.in the matter of Presha Metallurgical Limited.",
       "canonicalUrl": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-4048-of-2021-against-shankeshwar-metals-pvt-ltd-in-the-matter-of-presha-metallurgical-limited-_106423.html",
       "originalUrl": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-4048-of-2021-against-shankeshwar-metals-pvt-ltd-in-the-matter-of-presha-metallurgical-limited-_106423.html",
-      "publishedAt": "2026-12-24T06:33:01.344Z",
+      "publishedAt": "2026-12-24T19:04:41.958Z",
       "language": "en",
       "summarySnippet": "SEBI Order for Compliance – Completion Order for Recovery Certificate No. 4048 of 2021 against Shankeshwar Metals Pvt. Ltd.in the matter of Presha Metallurgical Limited.",
       "categories": [
@@ -818,7 +871,7 @@
       "title": "Key decisions taken in the SEBI Board Meeting dated 22nd December, 2026",
       "canonicalUrl": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/key-decisions-taken-in-the-sebi-board-meeting-dated-22nd-december-2026_106422.html",
       "originalUrl": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/key-decisions-taken-in-the-sebi-board-meeting-dated-22nd-december-2026_106422.html",
-      "publishedAt": "2026-12-24T06:33:01.344Z",
+      "publishedAt": "2026-12-24T19:04:41.958Z",
       "language": "en",
       "summarySnippet": "Key decisions taken in the SEBI Board Meeting dated 22nd December, 2026",
       "categories": [
@@ -836,7 +889,7 @@
       "title": "SEBI order for compliance - Release Order dated December 22, 2026 issued under RC No. 7752 of 2024 drawn against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
       "canonicalUrl": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-22-2026-issued-under-rc-no-7752-of-2024-drawn-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106420.html",
       "originalUrl": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-22-2026-issued-under-rc-no-7752-of-2024-drawn-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106420.html",
-      "publishedAt": "2026-12-24T06:33:01.344Z",
+      "publishedAt": "2026-12-24T19:04:41.958Z",
       "language": "en",
       "summarySnippet": "SEBI order for compliance - Release Order dated December 22, 2026 issued under RC No. 7752 of 2024 drawn against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
       "categories": [
@@ -848,87 +901,15 @@
       "isOfficialDocument": true
     },
     {
-      "id": "art_19c14ee613e1c2d4",
-      "sourceId": "sebi-rss",
-      "publisherName": "SEBI — Circulars & Orders",
-      "title": "Adjudication Order in the matter of inspection of SMC Global Securities Limited",
-      "canonicalUrl": "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-inspection-of-smc-global-securities-limited_106417.html",
-      "originalUrl": "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-inspection-of-smc-global-securities-limited_106417.html",
-      "publishedAt": "2026-12-24T06:33:01.344Z",
-      "language": "en",
-      "summarySnippet": "Adjudication Order in the matter of inspection of SMC Global Securities Limited",
-      "categories": [
-        "Economy",
-        "Regulation"
-      ],
-      "isAndhraPradesh": false,
-      "apTopics": [],
-      "isOfficialDocument": true
-    },
-    {
-      "id": "art_9510b2235df4be98",
-      "sourceId": "sebi-rss",
-      "publisherName": "SEBI — Circulars & Orders",
-      "title": "Notice of Attachment of Bank Accounts and Demat Accounts with AP No. 15937 & 15938 of 2026 dated December 21, 2026 against Tirumala Lakshmi Venkata Ramesh (PAN: ADMPT9962D) [Defaulter] In the matter of Shares Bazaar Pvt Ltd.- Research Analyst. under Recovery Certificate No. 9330 of 2026",
-      "canonicalUrl": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-and-demat-accounts-with-ap-no-15937-and-15938-of-2026-dated-december-21-2026-against-tirumala-lakshmi-venkata-ramesh-pan-admpt9962d-defaulter-in-the-matter-_106453.html",
-      "originalUrl": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-and-demat-accounts-with-ap-no-15937-and-15938-of-2026-dated-december-21-2026-against-tirumala-lakshmi-venkata-ramesh-pan-admpt9962d-defaulter-in-the-matter-_106453.html",
-      "publishedAt": "2026-12-24T06:33:01.344Z",
-      "language": "en",
-      "summarySnippet": "Notice of Attachment of Bank Accounts and Demat Accounts with AP No. 15937 & 15938 of 2026 dated December 21, 2026 against Tirumala Lakshmi Venkata Ramesh (PAN: ADMPT9962D) [Defaulter] In the matter of Shares Bazaar Pvt Ltd.- Research Analyst. under Recovery Certificate No. 9330 of 2026",
-      "categories": [
-        "Economy",
-        "Regulation"
-      ],
-      "isAndhraPradesh": false,
-      "apTopics": [],
-      "isOfficialDocument": true
-    },
-    {
-      "id": "art_1d29412af071d069",
-      "sourceId": "sebi-rss",
-      "publisherName": "SEBI — Circulars & Orders",
-      "title": "Appeal No. 7205 of 2026 filed by Nitin Goel",
-      "canonicalUrl": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7205-of-2026-filed-by-nitin-goel_106401.html",
-      "originalUrl": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7205-of-2026-filed-by-nitin-goel_106401.html",
-      "publishedAt": "2026-12-24T06:33:01.344Z",
-      "language": "en",
-      "summarySnippet": "Appeal No. 7205 of 2026 filed by Nitin Goel",
-      "categories": [
-        "Economy",
-        "Regulation"
-      ],
-      "isAndhraPradesh": false,
-      "apTopics": [],
-      "isOfficialDocument": true
-    },
-    {
-      "id": "art_8f61fb48a1d05635",
-      "sourceId": "sebi-rss",
-      "publisherName": "SEBI — Circulars & Orders",
-      "title": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
-      "canonicalUrl": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7204-of-2026-filed-by-dharmesh-mukesh-sarwan_106399.html",
-      "originalUrl": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7204-of-2026-filed-by-dharmesh-mukesh-sarwan_106399.html",
-      "publishedAt": "2026-12-24T06:33:01.344Z",
-      "language": "en",
-      "summarySnippet": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
-      "categories": [
-        "Economy",
-        "Regulation"
-      ],
-      "isAndhraPradesh": false,
-      "apTopics": [],
-      "isOfficialDocument": true
-    },
-    {
-      "id": "art_f721c538c170254e",
+      "id": "art_3892c1f9c400566f",
       "sourceId": "hindu-national",
       "publisherName": "The Hindu — National",
-      "title": "‘Save CET’ campaign gathers momentum against move to make college a KTU constituent",
-      "canonicalUrl": "https://www.thehindu.com/news/national/kerala/save-cet-campaign-gathers-momentum-against-move-to-make-college-a-ktu-constituent/article71851752.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/kerala/save-cet-campaign-gathers-momentum-against-move-to-make-college-a-ktu-constituent/article71851752.ece",
-      "publishedAt": "2026-12-24T06:27:49.000Z",
+      "title": "Home Minister directs police to frame SOP for operation of condiment shops",
+      "canonicalUrl": "https://www.thehindu.com/news/cities/bangalore/home-minister-directs-police-to-frame-sop-for-operation-of-condiment-shops/article71853919.ece",
+      "originalUrl": "https://www.thehindu.com/news/cities/bangalore/home-minister-directs-police-to-frame-sop-for-operation-of-condiment-shops/article71853919.ece",
+      "publishedAt": "2026-12-24T19:01:48.000Z",
       "language": "en",
-      "summarySnippet": "Campaign by alumni comes against backdrop of controversy surrounding Higher Education Principal Secretary B. Ashok’s recents on CET’s campus environment and placement prospects, which drew criticism",
+      "summarySnippet": "Priyank Kharge issues directions after representatives of Karnataka State Labour Council raise concerns over the problems faced by owners of nearly 68,000 condiment shops and other small businesses, including bakeries, in Bengaluru",
       "categories": [
         "Polity",
         "National"
@@ -938,15 +919,15 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_0884bdc404799298",
+      "id": "art_6e1ff8b89bf8517a",
       "sourceId": "hindu-national",
       "publisherName": "The Hindu — National",
-      "title": "Winter Session of Parliament Day 4 LIVE updates: Lok Sabha adjourned till noon amid Opposition protests; Question Hour disrupted",
-      "canonicalUrl": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
-      "publishedAt": "2026-12-24T06:27:49.000Z",
+      "title": "YSRCP must accept poll defeat with grace in Rajam, says municipal chairperson",
+      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/ysrcp-must-accept-poll-defeat-with-grace-in-rajam-says-municipal-chairperson/article71852477.ece",
+      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/ysrcp-must-accept-poll-defeat-with-grace-in-rajam-says-municipal-chairperson/article71852477.ece",
+      "publishedAt": "2026-12-24T18:57:08.000Z",
       "language": "en",
-      "summarySnippet": "Opposition MPs protest over Rahul Gandhi being stopped from visiting blast-hit coal mine in West Bengal",
+      "summarySnippet": "Unable to accept the defeat in local body polls, the YSRCP leaders are resorting to mudslinging on NDA leaders",
       "categories": [
         "Polity",
         "National"
@@ -956,141 +937,15 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_d9431bf9ebf00b0b",
+      "id": "art_5e5f769b3b3cc748",
       "sourceId": "hindu-national",
       "publisherName": "The Hindu — National",
-      "title": "Bharat Taxi launch in Karnataka: No consultations held with State government, BMTC or BMRCL, says Centre",
-      "canonicalUrl": "https://www.thehindu.com/news/national/karnataka/bharat-taxi-launch-in-karnataka-no-consultations-held-with-state-government-bmtc-or-bmrcl-says-centre/article71849109.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/karnataka/bharat-taxi-launch-in-karnataka-no-consultations-held-with-state-government-bmtc-or-bmrcl-says-centre/article71849109.ece",
-      "publishedAt": "2026-12-24T06:17:03.000Z",
+      "title": "BJP MP Purandeswari seeks crop-specific restoration assistance from Centre for cyclone-hit ryots in Andhra Pradesh",
+      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/bjp-mp-purandeswari-seeks-crop-specific-restoration-assistance-from-centre-for-cyclone-hit-ryots-in-andhra-pradesh/article71852887.ece",
+      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/bjp-mp-purandeswari-seeks-crop-specific-restoration-assistance-from-centre-for-cyclone-hit-ryots-in-andhra-pradesh/article71852887.ece",
+      "publishedAt": "2026-12-24T18:54:23.000Z",
       "language": "en",
-      "summarySnippet": "Platform records ₹196.69 crore in cumulative driver earnings across the country; Union Minister for Cooperation Amit Shah said that the expansion of Bharat Taxi into Karnataka would depend on operational feasibility, statutory approvals, infrastructure readiness and the onboarding of members.",
-      "categories": [
-        "Polity",
-        "National"
-      ],
-      "isAndhraPradesh": false,
-      "apTopics": [],
-      "isOfficialDocument": false
-    },
-    {
-      "id": "art_f65c0568d92fbf55",
-      "sourceId": "hindu-national",
-      "publisherName": "The Hindu — National",
-      "title": "Balaji Telefilms firing case accused injured in police firing, likely to face fresh FIR",
-      "canonicalUrl": "https://www.thehindu.com/news/national/maharashtra/balaji-telefilms-firing-accused-tushar-attacks-police-van-driver-injured-in-encounter/article71851375.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/maharashtra/balaji-telefilms-firing-accused-tushar-attacks-police-van-driver-injured-in-encounter/article71851375.ece",
-      "publishedAt": "2026-12-24T06:16:19.000Z",
-      "language": "en",
-      "summarySnippet": "Preliminary inputs shared by the Rajasthan Police indicated that the December 15 firing was allegedly carried out at the behest of Rithik Boxer of the Bishnoi gang",
-      "categories": [
-        "Polity",
-        "National"
-      ],
-      "isAndhraPradesh": false,
-      "apTopics": [],
-      "isOfficialDocument": false
-    },
-    {
-      "id": "art_94520f9f07d541a7",
-      "sourceId": "hindu-national",
-      "publisherName": "The Hindu — National",
-      "title": "Sabarimala: Food safety checks stepped up; pilgrims with heart ailments cautioned",
-      "canonicalUrl": "https://www.thehindu.com/news/national/kerala/sabarimala-food-safety-checks-stepped-up-pilgrims-with-heart-ailments-cautioned/article71851675.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/kerala/sabarimala-food-safety-checks-stepped-up-pilgrims-with-heart-ailments-cautioned/article71851675.ece",
-      "publishedAt": "2026-12-24T05:48:29.000Z",
-      "language": "en",
-      "summarySnippet": "Inspections, conducted since the beginning of the pilgrimage season, covered food establishments at Pampa, Sabarimala, Sannidhanam and adjoining areas",
-      "categories": [
-        "Polity",
-        "National"
-      ],
-      "isAndhraPradesh": false,
-      "apTopics": [],
-      "isOfficialDocument": false
-    },
-    {
-      "id": "art_cdac17228d892230",
-      "sourceId": "hindu-national",
-      "publisherName": "The Hindu — National",
-      "title": "NC moves HC against Lieutenant Governor’s nomination of five MLAs, calls it ‘colourable exercise of power’",
-      "canonicalUrl": "https://www.thehindu.com/news/national/jammu-and-kashmir/nc-moves-hc-against-lieutenant-governors-nomination-of-five-mlas-calls-it-colourable-exercise-of-power/article71851650.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/jammu-and-kashmir/nc-moves-hc-against-lieutenant-governors-nomination-of-five-mlas-calls-it-colourable-exercise-of-power/article71851650.ece",
-      "publishedAt": "2026-12-24T05:47:37.000Z",
-      "language": "en",
-      "summarySnippet": "The nominated members, also made as respondents in the plea, are Neelam Devi (Rajouri), Chiter Rekha Katoch (Doda), Rechata Tikko (Jammu), Rajinder Kaul Premi (Anantnag), and Sham Lal Choudhary (Jammu)",
-      "categories": [
-        "Polity",
-        "National"
-      ],
-      "isAndhraPradesh": false,
-      "apTopics": [],
-      "isOfficialDocument": false
-    },
-    {
-      "id": "art_082a106b7130dfc8",
-      "sourceId": "hindu-national",
-      "publisherName": "The Hindu — National",
-      "title": "Faster trains in Keralam hinge on overcoming infra hurdles; Centre moots three pronged strategy",
-      "canonicalUrl": "https://www.thehindu.com/news/national/kerala/faster-trains-in-keralam-hinge-on-overcoming-infra-hurdles-centre-moots-three-pronged-strategy/article71849623.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/kerala/faster-trains-in-keralam-hinge-on-overcoming-infra-hurdles-centre-moots-three-pronged-strategy/article71849623.ece",
-      "publishedAt": "2026-12-24T05:45:45.000Z",
-      "language": "en",
-      "summarySnippet": "Railway Minister Ashwini Vaishnaw said the railway network in Keralam was designed with sharp curves and steep gradients, making train operations at higher speeds a major challenge",
-      "categories": [
-        "Polity",
-        "National"
-      ],
-      "isAndhraPradesh": false,
-      "apTopics": [],
-      "isOfficialDocument": false
-    },
-    {
-      "id": "art_7022927a7e863aa0",
-      "sourceId": "hindu-national",
-      "publisherName": "The Hindu — National",
-      "title": "Media & entertainment sector projected to generate 29.5 lakh direct employment opportunities in FY 2027: Government",
-      "canonicalUrl": "https://www.thehindu.com/news/national/media-entertainment-sector-projected-to-generate-295-lakh-direct-employment-opportunities-in-fy-2027-government/article71849458.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/media-entertainment-sector-projected-to-generate-295-lakh-direct-employment-opportunities-in-fy-2027-government/article71849458.ece",
-      "publishedAt": "2026-12-24T05:45:01.000Z",
-      "language": "en",
-      "summarySnippet": "From 2021 to 2025, digital media recorded the strongest growth from ₹439 billion to ₹1,110 billion",
-      "categories": [
-        "Polity",
-        "National"
-      ],
-      "isAndhraPradesh": false,
-      "apTopics": [],
-      "isOfficialDocument": false
-    },
-    {
-      "id": "art_9c80cbb1a442b947",
-      "sourceId": "hindu-national",
-      "publisherName": "The Hindu — National",
-      "title": "T.N. to challenge HC order on Christian reservation: Minister",
-      "canonicalUrl": "https://www.thehindu.com/news/national/tamil-nadu/stalin-accuses-tvk-govt-of-forfeiting-christians-reservation-rights-dmk-to-appeal-against-madras-hc-verdict/article71848522.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/tamil-nadu/stalin-accuses-tvk-govt-of-forfeiting-christians-reservation-rights-dmk-to-appeal-against-madras-hc-verdict/article71848522.ece",
-      "publishedAt": "2026-12-24T05:44:33.000Z",
-      "language": "en",
-      "summarySnippet": "“It was deeply distressing that the court had declared illegal, after so many years, the reports submitted by the Backward Classes Commissions constituted by the State, particularly those of the Ambasankar Commission and the K.M. Natarajan Commission,” he said",
-      "categories": [
-        "Polity",
-        "National"
-      ],
-      "isAndhraPradesh": false,
-      "apTopics": [],
-      "isOfficialDocument": false
-    },
-    {
-      "id": "art_e2f25cdf024ff138",
-      "sourceId": "hindu-national",
-      "publisherName": "The Hindu — National",
-      "title": "Andhra Pradesh ranks second in India in implementing NQAS at government hospitals",
-      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-ranks-second-in-india-in-implementing-nqas-at-government-hospitals/article71849567.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-ranks-second-in-india-in-implementing-nqas-at-government-hospitals/article71849567.ece",
-      "publishedAt": "2026-12-24T05:43:34.000Z",
-      "language": "en",
-      "summarySnippet": "6,319 government healthcare facilities in the State have received the NQAS certification",
+      "summarySnippet": "Purandeswari appeals to the Centre to consider changes in the existing norms for the SRDF and NDRF aid for input subsidy for the damaged horticultural crops",
       "categories": [
         "Polity",
         "National"
@@ -1100,15 +955,15 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_c3472cd2d65e1a3d",
+      "id": "art_031f13dad38aa251",
       "sourceId": "hindu-national",
       "publisherName": "The Hindu — National",
-      "title": "Bombay High Court permits BMC to process 185 lakh tonnes of waste at Deonar",
-      "canonicalUrl": "https://www.thehindu.com/news/national/maharashtra/bombay-high-court-permits-bmc-to-process-185-lakh-tonnes-of-waste-at-deonar/article71849650.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/maharashtra/bombay-high-court-permits-bmc-to-process-185-lakh-tonnes-of-waste-at-deonar/article71849650.ece",
-      "publishedAt": "2026-12-24T05:39:25.000Z",
+      "title": "Delhi SIR: Only 857 forms submitted by ASDD electors in a week after deadline extension",
+      "canonicalUrl": "https://www.thehindu.com/news/cities/Delhi/delhi-sir-only-857-forms-submitted-by-asdd-electors-in-a-week-after-deadline-extension/article71854378.ece",
+      "originalUrl": "https://www.thehindu.com/news/cities/Delhi/delhi-sir-only-857-forms-submitted-by-asdd-electors-in-a-week-after-deadline-extension/article71854378.ece",
+      "publishedAt": "2026-12-24T18:50:46.000Z",
       "language": "en",
-      "summarySnippet": "The Bench noted in the order that the work would reduce hazards from fire, reclaim land, and improve environmental conditions in and around the area of the work to provide a healthy environment for residents of Mumbai",
+      "summarySnippet": "The extension came after a special verification exercise, which ended on December 7, saw more than 46.6 lakh enumeration forms marked as \"uncollectable\"",
       "categories": [
         "Polity",
         "National"
@@ -1118,13 +973,13 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_07bf274b34cd203b",
+      "id": "art_8d24e89bebbfc2cd",
       "sourceId": "hindu-national",
       "publisherName": "The Hindu — National",
-      "title": "ICICI Bank faces ₹17.16 crore tax demand from West Bengal revenue department",
-      "canonicalUrl": "https://www.thehindu.com/business/icici-bank-faces-1716crore-tax-demand-from-west-bengal-revenue-department/article71849673.ece",
-      "originalUrl": "https://www.thehindu.com/business/icici-bank-faces-1716crore-tax-demand-from-west-bengal-revenue-department/article71849673.ece",
-      "publishedAt": "2026-12-24T05:34:04.000Z",
+      "title": "T.N. govt. reshuffles IAS officers",
+      "canonicalUrl": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-reshuffles-ias-officers/article71854324.ece",
+      "originalUrl": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-reshuffles-ias-officers/article71854324.ece",
+      "publishedAt": "2026-12-24T18:48:37.000Z",
       "language": "en",
       "summarySnippet": "",
       "categories": [
@@ -1136,15 +991,15 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_f5cc1954cb6013a8",
+      "id": "art_e3555df998dfd076",
       "sourceId": "hindu-national",
       "publisherName": "The Hindu — National",
-      "title": "Andhra Pradesh police personnel get annual Rolling Awards 2026 for crime investigation",
-      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-police-personnel-get-annual-rolling-awards-2026-for-crime-investigation/article71849551.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-police-personnel-get-annual-rolling-awards-2026-for-crime-investigation/article71849551.ece",
-      "publishedAt": "2026-12-24T05:32:44.000Z",
+      "title": "PM Modi hails Cabinet's approval of railway projects in Odisha, highways expansion in Andhra Pradesh, Telangana",
+      "canonicalUrl": "https://www.thehindu.com/news/national/pm-modi-hails-cabinets-approval-of-railway-projects-in-odisha-highways-expansion-in-andhra-pradesh-telangana/article71854359.ece",
+      "originalUrl": "https://www.thehindu.com/news/national/pm-modi-hails-cabinets-approval-of-railway-projects-in-odisha-highways-expansion-in-andhra-pradesh-telangana/article71854359.ece",
+      "publishedAt": "2026-12-24T18:41:12.000Z",
       "language": "en",
-      "summarySnippet": "Awards given in areas of crime investigation, inquiry, effective handling of cases in courts, and use of technology",
+      "summarySnippet": "He also lauded the approval of the six-laning of a highway between Hyderabad and Vijayawada, and said it will facilitate faster and more convenient travel between the two cities",
       "categories": [
         "Polity",
         "National"
@@ -1154,15 +1009,15 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_f92a8d9ec3130ada",
+      "id": "art_cc9ccbca5c731fd7",
       "sourceId": "hindu-national",
       "publisherName": "The Hindu — National",
-      "title": "Assam Bishop’s House clarifies pre-Christmas ‘dress code’",
-      "canonicalUrl": "https://www.thehindu.com/news/national/assam/assam-bishops-house-clarifies-pre-christmas-dress-code/article71849341.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/assam/assam-bishops-house-clarifies-pre-christmas-dress-code/article71849341.ece",
-      "publishedAt": "2026-12-24T05:28:19.000Z",
+      "title": "Absurdist, archival and retrospective: Three art exhibitions to visit in Kochi",
+      "canonicalUrl": "https://www.thehindu.com/entertainment/art/absurdist-archival-and-retrospective-three-art-exhibitions-to-visit-in-kochi/article71852733.ece",
+      "originalUrl": "https://www.thehindu.com/entertainment/art/absurdist-archival-and-retrospective-three-art-exhibitions-to-visit-in-kochi/article71852733.ece",
+      "publishedAt": "2026-12-24T18:37:11.000Z",
       "language": "en",
-      "summarySnippet": "The Diocese of Dibrugarh says the notice was put up over three years ago “to gently guide and educate the faithful and visitors on dressing modestly when entering a house of prayer”",
+      "summarySnippet": "From an interactive, Dadaist-inspired show to a brush with history and an artist’s retrospective, here are three exhibitions in Kochi that deserve a spot on your must-see list",
       "categories": [
         "Polity",
         "National"
@@ -1172,18 +1027,198 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_28977bc5e2f58af6",
+      "id": "art_90586203b0461ca4",
       "sourceId": "hindu-national",
       "publisherName": "The Hindu — National",
-      "title": "Five members of family from Chincholi killed in road accident during trip to Ayodhya",
-      "canonicalUrl": "https://www.thehindu.com/news/national/karnataka/five-members-of-family-from-chincholi-karnataka-killed-in-road-accident-during-trip-to-ayodhya-in-uttar-pradesh/article71851564.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/karnataka/five-members-of-family-from-chincholi-karnataka-killed-in-road-accident-during-trip-to-ayodhya-in-uttar-pradesh/article71851564.ece",
-      "publishedAt": "2026-12-24T05:26:59.000Z",
+      "title": "Paris Viswanadhan passes away",
+      "canonicalUrl": "https://www.thehindu.com/news/national/kerala/paris-viswanadhan-passes-away/article71854028.ece",
+      "originalUrl": "https://www.thehindu.com/news/national/kerala/paris-viswanadhan-passes-away/article71854028.ece",
+      "publishedAt": "2026-12-24T18:29:27.000Z",
       "language": "en",
-      "summarySnippet": "The family members were on a religious tour of northern India",
+      "summarySnippet": "",
       "categories": [
         "Polity",
         "National"
+      ],
+      "isAndhraPradesh": false,
+      "apTopics": [],
+      "isOfficialDocument": false
+    },
+    {
+      "id": "art_99fb8aa406656222",
+      "sourceId": "hindu-national",
+      "publisherName": "The Hindu — National",
+      "title": "Haryana Cong. MPs introduce Bill seeking legal guarantee for MSP",
+      "canonicalUrl": "https://www.thehindu.com/news/national/haryana/haryana-cong-mps-introduce-bill-seeking-legal-guarantee-for-msp/article71854327.ece",
+      "originalUrl": "https://www.thehindu.com/news/national/haryana/haryana-cong-mps-introduce-bill-seeking-legal-guarantee-for-msp/article71854327.ece",
+      "publishedAt": "2026-12-24T17:56:16.000Z",
+      "language": "en",
+      "summarySnippet": "",
+      "categories": [
+        "Polity",
+        "National"
+      ],
+      "isAndhraPradesh": false,
+      "apTopics": [],
+      "isOfficialDocument": false
+    },
+    {
+      "id": "art_a3196cef024c0299",
+      "sourceId": "hindu-national",
+      "publisherName": "The Hindu — National",
+      "title": "IT Ministry puts out AI regulation consultation paper",
+      "canonicalUrl": "https://www.thehindu.com/news/national/it-ministry-puts-out-ai-regulation-consultation-paper/article71853903.ece",
+      "originalUrl": "https://www.thehindu.com/news/national/it-ministry-puts-out-ai-regulation-consultation-paper/article71853903.ece",
+      "publishedAt": "2026-12-24T17:55:19.000Z",
+      "language": "en",
+      "summarySnippet": "The paper, long promised by IT Minister Ashwini Vaishnaw, seeks inputs on some open-ended issues of risks posed by large language models",
+      "categories": [
+        "Polity",
+        "National"
+      ],
+      "isAndhraPradesh": false,
+      "apTopics": [],
+      "isOfficialDocument": false
+    },
+    {
+      "id": "art_d363e794ded95169",
+      "sourceId": "hindu-national",
+      "publisherName": "The Hindu — National",
+      "title": "Sugarcane growers warned against diverting cane meant for crushing in co-op mill",
+      "canonicalUrl": "https://www.thehindu.com/news/national/tamil-nadu/cane-growers-warned-against-diverting-cane-registered-for-cooperative-sugar-mill-in-sethiyathope/article71848628.ece",
+      "originalUrl": "https://www.thehindu.com/news/national/tamil-nadu/cane-growers-warned-against-diverting-cane-registered-for-cooperative-sugar-mill-in-sethiyathope/article71848628.ece",
+      "publishedAt": "2026-12-24T17:51:56.000Z",
+      "language": "en",
+      "summarySnippet": "The Collector said that the administration has received complaints of registered and unregistered sugarcane being illegally cut, and diverted through middlemen to private sugar mills outside the mill’s jurisdiction.",
+      "categories": [
+        "Polity",
+        "National"
+      ],
+      "isAndhraPradesh": false,
+      "apTopics": [],
+      "isOfficialDocument": false
+    },
+    {
+      "id": "art_a5309eb706774121",
+      "sourceId": "hindu-national",
+      "publisherName": "The Hindu — National",
+      "title": "Food street at Puducherry’s Gandhi Thidal to be modernised at ₹6.17 cr.",
+      "canonicalUrl": "https://www.thehindu.com/news/cities/puducherry/food-street-at-gandhi-thidal-to-get-a-swanky-makeover-at-617-cr/article71851966.ece",
+      "originalUrl": "https://www.thehindu.com/news/cities/puducherry/food-street-at-gandhi-thidal-to-get-a-swanky-makeover-at-617-cr/article71851966.ece",
+      "publishedAt": "2026-12-24T17:51:22.000Z",
+      "language": "en",
+      "summarySnippet": "The modernised food street aims to bring hygiene of shops up to international standards, with Food Safety and Standards Authority of India (FSSAI) certification to be introduced",
+      "categories": [
+        "Polity",
+        "National"
+      ],
+      "isAndhraPradesh": false,
+      "apTopics": [],
+      "isOfficialDocument": false
+    },
+    {
+      "id": "art_483c8dc66d984852",
+      "sourceId": "hindu-national",
+      "publisherName": "The Hindu — National",
+      "title": "Book on Sri Thyagarajaswami Temple in Tiruvarur released",
+      "canonicalUrl": "https://www.thehindu.com/news/cities/chennai/book-on-sri-thyagarajaswami-temple-in-tiruvarur-released/article71853797.ece",
+      "originalUrl": "https://www.thehindu.com/news/cities/chennai/book-on-sri-thyagarajaswami-temple-in-tiruvarur-released/article71853797.ece",
+      "publishedAt": "2026-12-24T17:45:37.000Z",
+      "language": "en",
+      "summarySnippet": "",
+      "categories": [
+        "Polity",
+        "National"
+      ],
+      "isAndhraPradesh": false,
+      "apTopics": [],
+      "isOfficialDocument": false
+    },
+    {
+      "id": "art_24012aefa078ffc4",
+      "sourceId": "hindu-national",
+      "publisherName": "The Hindu — National",
+      "title": "Ahom General Lachit’s statue to be unveiled at CRPF centre in Madhya Pradesh",
+      "canonicalUrl": "https://www.thehindu.com/news/national/madhya-pradesh/ahom-general-lachit-barphukans-statue-to-be-unveiled-by-amit-shah-in-madhya-pradesh-assam-cm/article71852933.ece",
+      "originalUrl": "https://www.thehindu.com/news/national/madhya-pradesh/ahom-general-lachit-barphukans-statue-to-be-unveiled-by-amit-shah-in-madhya-pradesh-assam-cm/article71852933.ece",
+      "publishedAt": "2026-12-24T17:44:58.000Z",
+      "language": "en",
+      "summarySnippet": "The paramilitary force was established as the Crown Representative’s Police at Neemuch in 1939",
+      "categories": [
+        "Polity",
+        "National"
+      ],
+      "isAndhraPradesh": false,
+      "apTopics": [],
+      "isOfficialDocument": false
+    },
+    {
+      "id": "art_9f394b68867bc93f",
+      "sourceId": "hindu-national",
+      "publisherName": "The Hindu — National",
+      "title": "Women’s organisations condemn removal of Womens’ Commission chairperson",
+      "canonicalUrl": "https://www.thehindu.com/news/national/karnataka/womens-organisations-condemn-removal-of-womens-commission-chairperson/article71853738.ece",
+      "originalUrl": "https://www.thehindu.com/news/national/karnataka/womens-organisations-condemn-removal-of-womens-commission-chairperson/article71853738.ece",
+      "publishedAt": "2026-12-24T17:42:08.000Z",
+      "language": "en",
+      "summarySnippet": "Women’s organisations have argued that the KSCW should not be treated in the same manner as other government corporations or boards",
+      "categories": [
+        "Polity",
+        "National"
+      ],
+      "isAndhraPradesh": false,
+      "apTopics": [],
+      "isOfficialDocument": false
+    },
+    {
+      "id": "art_c5c01fd3f97468dd",
+      "sourceId": "hindu-editorial",
+      "publisherName": "The Hindu — Editorial",
+      "title": "Lebanon on the brink: on the protests by Hezbollah",
+      "canonicalUrl": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece",
+      "originalUrl": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece",
+      "publishedAt": "2026-12-24T17:33:09.000Z",
+      "language": "en",
+      "summarySnippet": "Hezbollah is unlikely to give up arms if the Israeli occupation continues",
+      "categories": [
+        "Editorial",
+        "Mains"
+      ],
+      "isAndhraPradesh": false,
+      "apTopics": [],
+      "isOfficialDocument": false
+    },
+    {
+      "id": "art_8ce7e039fa361673",
+      "sourceId": "hindu-editorial",
+      "publisherName": "The Hindu — Editorial",
+      "title": "Silent killer: on the Odisha asphyxiation deaths",
+      "canonicalUrl": "https://www.thehindu.com/opinion/editorial/silent-killer-on-the-odisha-asphyxiation-deaths/article71853150.ece",
+      "originalUrl": "https://www.thehindu.com/opinion/editorial/silent-killer-on-the-odisha-asphyxiation-deaths/article71853150.ece",
+      "publishedAt": "2026-12-24T17:28:20.000Z",
+      "language": "en",
+      "summarySnippet": "Odisha asphyxiation deaths are a reminder that ignorance can be fatal",
+      "categories": [
+        "Editorial",
+        "Mains"
+      ],
+      "isAndhraPradesh": false,
+      "apTopics": [],
+      "isOfficialDocument": false
+    },
+    {
+      "id": "art_52ed36cbfc07571a",
+      "sourceId": "hindu-editorial",
+      "publisherName": "The Hindu — Editorial",
+      "title": "Competent care: On the High Court and the Maharashtra homoeopathic (Amendment) Act",
+      "canonicalUrl": "https://www.thehindu.com/opinion/editorial/competent-care-on-the-striking-down-of-the-maharashtra-homoeopathic-amendment-act/article71849141.ece",
+      "originalUrl": "https://www.thehindu.com/opinion/editorial/competent-care-on-the-striking-down-of-the-maharashtra-homoeopathic-amendment-act/article71849141.ece",
+      "publishedAt": "2026-12-23T19:19:56.000Z",
+      "language": "en",
+      "summarySnippet": "Qualifications to practise evidence-based medicine must not be diluted",
+      "categories": [
+        "Editorial",
+        "Mains"
       ],
       "isAndhraPradesh": false,
       "apTopics": [],
@@ -1199,24 +1234,6 @@
       "publishedAt": "2026-12-23T19:10:37.000Z",
       "language": "en",
       "summarySnippet": "India’s growth and inflation issues are likely a result of supply-side bottlenecks",
-      "categories": [
-        "Editorial",
-        "Mains"
-      ],
-      "isAndhraPradesh": false,
-      "apTopics": [],
-      "isOfficialDocument": false
-    },
-    {
-      "id": "art_52ed36cbfc07571a",
-      "sourceId": "hindu-editorial",
-      "publisherName": "The Hindu — Editorial",
-      "title": "Competent care: on the High Court and the Maharashtra homoeopathic (Amendment) Act",
-      "canonicalUrl": "https://www.thehindu.com/opinion/editorial/competent-care-on-the-striking-down-of-the-maharashtra-homoeopathic-amendment-act/article71849141.ece",
-      "originalUrl": "https://www.thehindu.com/opinion/editorial/competent-care-on-the-striking-down-of-the-maharashtra-homoeopathic-amendment-act/article71849141.ece",
-      "publishedAt": "2026-12-23T17:41:56.000Z",
-      "language": "en",
-      "summarySnippet": "Qualifications to practise evidence-based medicine must not be diluted",
       "categories": [
         "Editorial",
         "Mains"
@@ -1424,51 +1441,15 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_a0086dc5a01235a3",
-      "sourceId": "hindu-editorial",
-      "publisherName": "The Hindu — Editorial",
-      "title": "Collective failure: on the Donald Trump-hosted G-20 summit",
-      "canonicalUrl": "https://www.thehindu.com/opinion/editorial/collective-failure-on-the-donald-trump-hosted-g-20-summit/article71823383.ece",
-      "originalUrl": "https://www.thehindu.com/opinion/editorial/collective-failure-on-the-donald-trump-hosted-g-20-summit/article71823383.ece",
-      "publishedAt": "2026-12-16T17:44:48.000Z",
-      "language": "en",
-      "summarySnippet": "The United States turned the G-20 summit into a show of unilateral, brute force",
-      "categories": [
-        "Editorial",
-        "Mains"
-      ],
-      "isAndhraPradesh": false,
-      "apTopics": [],
-      "isOfficialDocument": false
-    },
-    {
-      "id": "art_ef25737dafccaeec",
-      "sourceId": "hindu-editorial",
-      "publisherName": "The Hindu — Editorial",
-      "title": "Stress test: on India and the Azure outage",
-      "canonicalUrl": "https://www.thehindu.com/opinion/editorial/stress-test-on-india-and-the-azure-outage/article71818491.ece",
-      "originalUrl": "https://www.thehindu.com/opinion/editorial/stress-test-on-india-and-the-azure-outage/article71818491.ece",
-      "publishedAt": "2026-12-16T03:54:07.000Z",
-      "language": "en",
-      "summarySnippet": "India must adopt a mixed-ownership computing economy",
-      "categories": [
-        "Editorial",
-        "Mains"
-      ],
-      "isAndhraPradesh": false,
-      "apTopics": [],
-      "isOfficialDocument": false
-    },
-    {
-      "id": "art_12510d5b2a3d504f",
+      "id": "art_137978b748a74311",
       "sourceId": "hindu-ap",
       "publisherName": "The Hindu — Andhra Pradesh",
-      "title": "Over 50 students injured as bat scare triggers bus accident near Madanapalle",
-      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/over-50-students-injured-as-bat-scare-triggers-bus-accident-near-madanapalle/article71851366.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/over-50-students-injured-as-bat-scare-triggers-bus-accident-near-madanapalle/article71851366.ece",
-      "publishedAt": "2026-12-24T03:39:11.000Z",
+      "title": "Naidu urges new AEEs to boost A.P.’s power sector efficiency",
+      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-urges-new-aees-to-boost-ap-power-sector-efficiency/article71854085.ece",
+      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-urges-new-aees-to-boost-ap-power-sector-efficiency/article71854085.ece",
+      "publishedAt": "2026-12-24T17:40:23.000Z",
       "language": "en",
-      "summarySnippet": "The students of Devireddypalli AP Model School in Nallacheruvu mandal of Sri Sathya Sai district were travelling to Chennai in a convoy of three buses when the accident occurred",
+      "summarySnippet": "Distributing appointment letters to 631 new Assistant Executive Engineers, the Chief Minister says he wishes to bring the Aggregate Technical and Commercial losses in the power sector from 9.1% to less than 4%",
       "categories": [
         "Andhra Pradesh",
         "AP Governance"
@@ -1478,15 +1459,15 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_4526e49c9979c1d5",
+      "id": "art_76c32b522c37dbcb",
       "sourceId": "hindu-ap",
       "publisherName": "The Hindu — Andhra Pradesh",
-      "title": "A year when Andhra Pradesh battled drought and flooding in the same agricultural hydrological year",
-      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/a-year-when-andhra-pradesh-battled-both-drought-and-flooding-in-the-same-agricultural-hydrological-year/article71848996.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/a-year-when-andhra-pradesh-battled-both-drought-and-flooding-in-the-same-agricultural-hydrological-year/article71848996.ece",
-      "publishedAt": "2026-12-24T02:26:33.000Z",
+      "title": "‘Veer Baal Diwas’ to be observed across A.P. schools on December 26",
+      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/veer-baal-diwas-to-be-observed-across-ap-schools-on-december-26/article71853777.ece",
+      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/veer-baal-diwas-to-be-observed-across-ap-schools-on-december-26/article71853777.ece",
+      "publishedAt": "2026-12-24T17:19:21.000Z",
       "language": "en",
-      "summarySnippet": "In 2026, the State witnessed one of the driest spells in the recent El Nino years, due to unequal distribution of rainfall, resulting in abundance for some regions and prolonged dry spells for others",
+      "summarySnippet": "vijaThe celebrations are designed to instil courage, a spirit of sacrifice and patriotism among children, alongside the vision of Viksit Bharat @2047, says Samagra Shiksha State Project Director",
       "categories": [
         "Andhra Pradesh",
         "AP Governance"
@@ -1496,15 +1477,15 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_3d78e7c38e6b5dae",
+      "id": "art_2d0348b2ea8606ae",
       "sourceId": "hindu-ap",
       "publisherName": "The Hindu — Andhra Pradesh",
-      "title": "KIMS Visakhapatnam surgeon gets specialised training in Hip Arthroscopy",
-      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/kims-visakhapatnam-surgeon-gets-specialised-training-in-hip-arthroscopy/article71848911.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/kims-visakhapatnam-surgeon-gets-specialised-training-in-hip-arthroscopy/article71848911.ece",
-      "publishedAt": "2026-12-23T17:11:33.000Z",
+      "title": "Govt. aid to sportspersons through P4 scheme yielding positive results, says NTR Collector",
+      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/govt-aid-to-sportspersons-through-p4-scheme-yielding-positive-results-says-ntr-collector/article71853490.ece",
+      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/govt-aid-to-sportspersons-through-p4-scheme-yielding-positive-results-says-ntr-collector/article71853490.ece",
+      "publishedAt": "2026-12-24T17:09:16.000Z",
       "language": "en",
-      "summarySnippet": "",
+      "summarySnippet": "Felicitating gold medal winning archer Cherukuri Dolly Shivani and her coaches, Lakshmisha recalls that around two years ago, the State government had suggested extending government and P4 programme support to the players undergoing training at Volga Archery Academy",
       "categories": [
         "Andhra Pradesh",
         "AP Governance"
@@ -1514,15 +1495,15 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_1dd7d0edeb84346a",
+      "id": "art_fecd4254cfd2561f",
       "sourceId": "hindu-ap",
       "publisherName": "The Hindu — Andhra Pradesh",
-      "title": "Bitter times for Chittoorsugarcane growers as fields shrink, mills close down",
-      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/sugarcane-fields-shrink-as-mills-close-farmers-switch-crops-in-chittoor-district/article71848690.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/sugarcane-fields-shrink-as-mills-close-farmers-switch-crops-in-chittoor-district/article71848690.ece",
-      "publishedAt": "2026-12-23T17:02:11.000Z",
+      "title": "Chief Minister Chandrababu Naidu to lay stone for two space manufacturing facilities in Tirupati district on December 25",
+      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/chief-minister-chandrababu-naidu-to-lay-stone-for-two-space-manufacturing-facilities-in-tirupati-district-on-december-25/article71853742.ece",
+      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/chief-minister-chandrababu-naidu-to-lay-stone-for-two-space-manufacturing-facilities-in-tirupati-district-on-december-25/article71853742.ece",
+      "publishedAt": "2026-12-24T15:39:40.000Z",
       "language": "en",
-      "summarySnippet": "Acreage which stood at 28,400 hectares in 2011 has fallen down to 4,500 hectares by August 2026 — a decline of more than 96%; thousands of growers shift to alternative crops for livelihood",
+      "summarySnippet": "Hyderabad-based Skyroot Aerospace and Bengaluru-based EtherealX will be making a formal beginning to give shape to Space City",
       "categories": [
         "Andhra Pradesh",
         "AP Governance"
@@ -1532,15 +1513,15 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_d6836c775dbf04ff",
+      "id": "art_cb071b25dc110926",
       "sourceId": "hindu-ap",
       "publisherName": "The Hindu — Andhra Pradesh",
-      "title": "SFI criticises PPP model for government medical colleges",
-      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/sfi-criticises-ppp-model-for-government-medical-colleges/article71849845.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/sfi-criticises-ppp-model-for-government-medical-colleges/article71849845.ece",
-      "publishedAt": "2026-12-23T16:56:13.000Z",
+      "title": "Major fire breaks out in furniture godown at Rajampeta",
+      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/major-fire-breaks-out-in-furniture-godown-at-rajampeta/article71853484.ece",
+      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/major-fire-breaks-out-in-furniture-godown-at-rajampeta/article71853484.ece",
+      "publishedAt": "2026-12-24T15:38:55.000Z",
       "language": "en",
-      "summarySnippet": "Student body demands completion of all 11 colleges with government funding to expand affordable medical education",
+      "summarySnippet": "Property damage has been estimated at ₹50 lakh; officials suspect flame from the traditional lamp lit in the godown before it was shut down could have triggered the fire",
       "categories": [
         "Andhra Pradesh",
         "AP Governance"
@@ -1550,15 +1531,15 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_3d6abd08006e9939",
+      "id": "art_fed83aa96ad97736",
       "sourceId": "hindu-ap",
       "publisherName": "The Hindu — Andhra Pradesh",
-      "title": "Leaders call for united agitation against Amaravati ORR land acquisition",
-      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/leaders-call-for-united-agitation-against-amaravati-orr-land-acquisition/article71849401.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/leaders-call-for-united-agitation-against-amaravati-orr-land-acquisition/article71849401.ece",
-      "publishedAt": "2026-12-23T15:54:38.000Z",
+      "title": "Nadendla Manohar stresses need for awareness about protection of consumer rights",
+      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/nadendla-manohar-stresses-need-for-awareness-about-protection-of-consumer-rights/article71853589.ece",
+      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/nadendla-manohar-stresses-need-for-awareness-about-protection-of-consumer-rights/article71853589.ece",
+      "publishedAt": "2026-12-24T15:32:07.000Z",
       "language": "en",
-      "summarySnippet": "Political parties, farmers’ organisations seek consultations with affected farmers and fair compensation",
+      "summarySnippet": "The Consumer Affairs Minister advises people to remain more vigilant against online fraud and cybercrimes involving digital transactions",
       "categories": [
         "Andhra Pradesh",
         "AP Governance"
@@ -1568,15 +1549,15 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_9e31572d53c184f4",
+      "id": "art_47756ec9e0af8de3",
       "sourceId": "hindu-ap",
       "publisherName": "The Hindu — Andhra Pradesh",
-      "title": "ANU to host South Zone Inter-University Women’s Cricket Tournament from Dec. 27",
-      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/anu-to-host-south-zone-inter-university-womens-cricket-tournament-from-dec-27/article71849002.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/anu-to-host-south-zone-inter-university-womens-cricket-tournament-from-dec-27/article71849002.ece",
-      "publishedAt": "2026-12-23T15:50:35.000Z",
+      "title": "APSRTC to operate 7,554 special buses for Sankranti",
+      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/apsrtc-to-operate-7554-special-buses-for-sankranti/article71853467.ece",
+      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/apsrtc-to-operate-7554-special-buses-for-sankranti/article71853467.ece",
+      "publishedAt": "2026-12-24T15:28:15.000Z",
       "language": "en",
-      "summarySnippet": "",
+      "summarySnippet": "Addressing a press conference, corporation’s Joint Managing Director says no additional fares will be charged for the special services; 4,157 buses to operate before and 3,397 after festival",
       "categories": [
         "Andhra Pradesh",
         "AP Governance"
@@ -1586,15 +1567,15 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_0adc33fbdf000838",
+      "id": "art_40fc0175b019b3bd",
       "sourceId": "hindu-ap",
       "publisherName": "The Hindu — Andhra Pradesh",
-      "title": "APSCHE announces financial assistance for university seminars and student hackathons",
-      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/apsche-announces-financial-assistance-for-university-seminars-and-student-hackathons/article71849772.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/apsche-announces-financial-assistance-for-university-seminars-and-student-hackathons/article71849772.ece",
-      "publishedAt": "2026-12-23T15:38:50.000Z",
+      "title": "Andhra Pradesh Cabinet clears ₹19,100-crore government guarantee for PFC loans to DISCOMs",
+      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cabinet-clears-19100-crore-government-guarantee-for-pfc-loans-to-discoms/article71853012.ece",
+      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cabinet-clears-19100-crore-government-guarantee-for-pfc-loans-to-discoms/article71853012.ece",
+      "publishedAt": "2026-12-24T15:10:52.000Z",
       "language": "en",
-      "summarySnippet": "The scheme is designed to promote research, entrepreneurship, interdisciplinary collaboration and student-led innovation, in accordance with the objectives of NEP-2020",
+      "summarySnippet": "Two hyperscale data centre campuses, with a combined capacity of 1,800 MW, at Rambilli and Tootipala in Anakapalli district among the major industrial proposals cleared",
       "categories": [
         "Andhra Pradesh",
         "AP Governance"
@@ -1604,15 +1585,15 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_871cb216c13d441c",
+      "id": "art_fb3596cadc38231a",
       "sourceId": "hindu-ap",
       "publisherName": "The Hindu — Andhra Pradesh",
-      "title": "CPI(M) seeks price control measures, financial relief for farmers hit by drought, cyclones",
-      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/cpim-seeks-price-control-measures-financial-relief-for-farmers-hit-by-drought-cyclones/article71849392.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/cpim-seeks-price-control-measures-financial-relief-for-farmers-hit-by-drought-cyclones/article71849392.ece",
-      "publishedAt": "2026-12-23T15:32:20.000Z",
+      "title": "Chief Minister Chandrababu Naidu moots 100-bed multi-speciality hospital in every Assembly constituency",
+      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/chief-minister-chandrababu-naidu-moots-100-bed-multi-speciality-hospital-in-every-assembly-constituency/article71852895.ece",
+      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/chief-minister-chandrababu-naidu-moots-100-bed-multi-speciality-hospital-in-every-assembly-constituency/article71852895.ece",
+      "publishedAt": "2026-12-24T14:19:21.000Z",
       "language": "en",
-      "summarySnippet": "It calls for strict action against hoarding and black marketing, suspension of futures trading in essential commodities",
+      "summarySnippet": "He stresses the need to expand medical infrastructure and improve access to healthcare services without placing an additional financial burden on the State exchequer",
       "categories": [
         "Andhra Pradesh",
         "AP Governance"
@@ -1622,15 +1603,15 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_06d9d4ebdbfdedd5",
+      "id": "art_d78e2cec4554cead",
       "sourceId": "hindu-ap",
       "publisherName": "The Hindu — Andhra Pradesh",
-      "title": "NGO donates educational materials, essentials to 500 children in Vijayawada",
-      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/ngo-donates-educational-materials-essentials-to-500-children-in-vijayawada/article71849728.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/ngo-donates-educational-materials-essentials-to-500-children-in-vijayawada/article71849728.ece",
-      "publishedAt": "2026-12-23T15:16:15.000Z",
+      "title": "Andhra Pradesh sets up Rare Earth Development Corporation to tap State’s coastal mineral resources",
+      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-sets-up-rare-earth-development-corporation-to-tap-states-coastal-mineral-resources/article71852906.ece",
+      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-sets-up-rare-earth-development-corporation-to-tap-states-coastal-mineral-resources/article71852906.ece",
+      "publishedAt": "2026-12-24T14:11:53.000Z",
       "language": "en",
-      "summarySnippet": "",
+      "summarySnippet": "A wholly owned subsidiary of the APMDC, the new entity is tasked with developing an integrated rare earth industry, covering the entire value chain, from beach sand mining to manufacturing high-value permanent magnets, and reduce India’s dependence on imports, particularly from China",
       "categories": [
         "Andhra Pradesh",
         "AP Governance"
@@ -1640,15 +1621,15 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_7c152ea9bc5663d0",
+      "id": "art_a4aa744012038946",
       "sourceId": "hindu-ap",
       "publisherName": "The Hindu — Andhra Pradesh",
-      "title": "₹450-crore drinking water project nearing completion in Nellore, says Mayor",
-      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/450-crore-drinking-water-project-nearing-completion-in-nellore-says-mayor/article71849438.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/450-crore-drinking-water-project-nearing-completion-in-nellore-says-mayor/article71849438.ece",
-      "publishedAt": "2026-12-23T15:15:49.000Z",
+      "title": "Death of Hyderabad-returned teenager sparks fears of Nipah transmission in A.P.",
+      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/death-of-hyderabad-returned-teenager-sparks-fears-of-nipah-transmission-in-ap/article71853205.ece",
+      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/death-of-hyderabad-returned-teenager-sparks-fears-of-nipah-transmission-in-ap/article71853205.ece",
+      "publishedAt": "2026-12-24T14:11:36.000Z",
       "language": "en",
-      "summarySnippet": "Interacting with the washerman at Dhobi ghat in Santhapeta Bujjammarevu, Roop Kumar Yadav asks them about the facilities available there and their requirements in line with the growing demand",
+      "summarySnippet": "Department of Health, Medical and Family Welfare, however, issue a statement that Nipah had not been confirmed in any of the tests conducted so far in connection with the case; urge the public not to believe unverified news or rumours and to rely only on official information",
       "categories": [
         "Andhra Pradesh",
         "AP Governance"
@@ -1658,15 +1639,15 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_5a77ee27070ae3ee",
+      "id": "art_834acfb3f0ad9c20",
       "sourceId": "hindu-ap",
       "publisherName": "The Hindu — Andhra Pradesh",
-      "title": "Andhra Pradesh to pilot KHOJ talent hunt for 2036 Olympics",
-      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-to-pilot-khoj-talent-hunt-for-2036-olympics/article71849677.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-to-pilot-khoj-talent-hunt-for-2036-olympics/article71849677.ece",
-      "publishedAt": "2026-12-23T15:13:05.000Z",
+      "title": "Parents body cautions Bodhan AI Tutor should supplement, not replace, teachers",
+      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/parents-body-in-andhra-pradesh-says-bodhan-ai-tutor-should-not-replace-teachers/article71851493.ece",
+      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/parents-body-in-andhra-pradesh-says-bodhan-ai-tutor-should-not-replace-teachers/article71851493.ece",
+      "publishedAt": "2026-12-24T13:58:42.000Z",
       "language": "en",
-      "summarySnippet": "Up to 5,000 PETs to participate in initiative to identify promising sportspersons aged 12 to 18, says SAAP Chairman",
+      "summarySnippet": "Citing UDISE+ 2024-25 data, Parents Association of Andhra Pradesh say only 17.8% of the State’s government schools have functional computers or digital devices",
       "categories": [
         "Andhra Pradesh",
         "AP Governance"
@@ -1676,15 +1657,15 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_67675d8b6769dfee",
+      "id": "art_baa366d0786bb6e9",
       "sourceId": "hindu-ap",
       "publisherName": "The Hindu — Andhra Pradesh",
-      "title": "JNTU-K to develop mobile app to detect cyber fraud during pushkarams",
-      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/jntu-k-to-develop-mobile-app-to-detect-cyber-fraud-during-pushkarams/article71848942.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/jntu-k-to-develop-mobile-app-to-detect-cyber-fraud-during-pushkarams/article71848942.ece",
-      "publishedAt": "2026-12-23T15:11:23.000Z",
+      "title": "Delays in resolving revenue-related grievances irk Chief Minister",
+      "canonicalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/delays-in-resolving-revenue-related-grievances-irk-chief-minister/article71852875.ece",
+      "originalUrl": "https://www.thehindu.com/news/national/andhra-pradesh/delays-in-resolving-revenue-related-grievances-irk-chief-minister/article71852875.ece",
+      "publishedAt": "2026-12-24T13:52:19.000Z",
       "language": "en",
-      "summarySnippet": "",
+      "summarySnippet": "Chandrababu Naidu directs the Revenue Minister, the Chief Secretary and the CCLA to jointly address the complaints and provide him regular feedback",
       "categories": [
         "Andhra Pradesh",
         "AP Governance"
@@ -1694,31 +1675,13 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_4ed5e0ac1923bdca",
-      "sourceId": "dte-stories",
-      "publisherName": "Down To Earth",
-      "title": "Daily weather tracker: Dense fog grips northern India, Christmas snowfall looms over Himalayas",
-      "canonicalUrl": "https://www.downtoearth.org.in/climate-change/daily-weather-tracker-dense-fog-grips-northern-india-christmas-snowfall-looms-over-himalayas",
-      "originalUrl": "https://www.downtoearth.org.in/climate-change/daily-weather-tracker-dense-fog-grips-northern-india-christmas-snowfall-looms-over-himalayas",
-      "publishedAt": "2026-12-24T04:58:48.000Z",
-      "language": "en",
-      "summarySnippet": "Three western disturbances are expected to bring rain and snowfall across northern India during Christmas week. Jammu and Kashmir could receive heavy to very heavy rain or snowfall on December 25 and 26. Himachal Pradesh and Uttarakhand are likely to experience rain, snowfall and isolated hailstorms. Dense fog could disrupt road, rail and air travel across Delhi, Punjab, Haryana, Uttar Pradesh and Bihar. Dense fog across the northern plains and fresh snowfall in the Himalayas are expected to affect parts of India over Christmas, with three western disturbances bringing unsettled weather between December 25 and 28. According to the India Meteorological Department (IMD) forecast issued on December 24, the weather systems, accompanied by cyclonic circulations, could bring rain and snowfall to the western Himalayan region, while fog continues to reduce visibility across the plains. Fog grips Delhi and northern plains Delhi and the National Capital Region (NCR) face dense morning fog, which could disrupt road, rail and air travel. The capital is expected to record a maximum temperature of around 23°C and a minimum of 13°C. Rain is possible after December 25, potentially bringing cooler conditions. Punjab, Haryana and Chandigarh are also likely to experience dense fog, with light rain possible in some areas. In Uttar Pradesh, dense fog is forecast across western districts until December 26 and eastern districts until December 30. Bihar and parts of northeastern India are also expected to experience foggy mornings, reducing visibility. Heavy snowfall forecast in Kashmir The western disturbances are expected to have their strongest impact over the western Himalayas. The IMD has forecast heavy to very heavy rain or snowfall in isolated parts of Jammu and Kashmir on December 25 and 26. Hailstorms are also possible in Jammu and Kashmir and Ladakh on December 25. Himachal Pradesh and Uttarakhand could receive rain and snowfall between December 25 and 28, particularly at higher altitudes. Isolated hailstorms are forecast in Uttarakhand on December 27. Snow and icy conditions could disrupt travel through mountainous areas. Rain likely in Rajasthan as temperatures fluctuate Rajasthan could receive rain and isolated hailstorms on December 25 and 26, while parts of Punjab and Haryana may also experience light showers. Minimum temperatures across much of northwestern India, e",
-      "categories": [
-        "Environment",
-        "Biodiversity"
-      ],
-      "isAndhraPradesh": false,
-      "apTopics": [],
-      "isOfficialDocument": false
-    },
-    {
-      "id": "art_06cefbe8f0b38e49",
+      "id": "art_b29310a363c19bf2",
       "sourceId": "livelaw-all",
       "publisherName": "LiveLaw — Supreme Court & Courts",
-      "title": "J&K&L High Court Dismisses Plea For Rs 1 Crore Over Arm Lost To 1992 Electric Shock, Citing 34-Year Delay",
-      "canonicalUrl": "https://www.livelaw.in/high-court/jammu-kashmir/jkl-high-court-dismisses-plea-for-rs-1-crore-over-arm-lost-to-1992-electric-shock-citing-34-year-delay-563920",
-      "originalUrl": "https://www.livelaw.in/high-court/jammu-kashmir/jkl-high-court-dismisses-plea-for-rs-1-crore-over-arm-lost-to-1992-electric-shock-citing-34-year-delay-563920",
-      "publishedAt": "2026-12-24T06:00:30.000Z",
+      "title": "LiveLaw High Courts Daily Highlights: December 24, 2026",
+      "canonicalUrl": "https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-24-2026-564016",
+      "originalUrl": "https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-24-2026-564016",
+      "publishedAt": "2026-12-24T19:00:00.000Z",
       "language": "en",
       "summarySnippet": "",
       "categories": [
@@ -1730,13 +1693,13 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_0a332520c43ffa0a",
+      "id": "art_d65a07293e321e72",
       "sourceId": "livelaw-all",
       "publisherName": "LiveLaw — Supreme Court & Courts",
-      "title": "'Absence Of Reasons Or Prior Hearing Does Not Invalidate Removal': Patna High Court Dismisses Expelled JD(U) Leader's Plea",
-      "canonicalUrl": "https://www.livelaw.in/high-court/patna-high-court/patna-high-court-dismisses-jd-expelled-leader-plea-removal-bihar-rajya-nagrik-parishad-563782",
-      "originalUrl": "https://www.livelaw.in/high-court/patna-high-court/patna-high-court-dismisses-jd-expelled-leader-plea-removal-bihar-rajya-nagrik-parishad-563782",
-      "publishedAt": "2026-12-24T05:56:00.000Z",
+      "title": "Kerala High Court Stays Direction Granting Reporter TV One Month's Breathing Time If Centre Refuses To Renew Its Licence",
+      "canonicalUrl": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-reporter-tv-mib-show-cause-notice-564013",
+      "originalUrl": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-reporter-tv-mib-show-cause-notice-564013",
+      "publishedAt": "2026-12-24T15:49:58.000Z",
       "language": "en",
       "summarySnippet": "",
       "categories": [
@@ -1748,13 +1711,13 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_d9917f2d09800b39",
+      "id": "art_a808d4e8554c0e1c",
       "sourceId": "livelaw-all",
       "publisherName": "LiveLaw — Supreme Court & Courts",
-      "title": "Can The Supreme Court Transfer Writ Petitions Challenging CLAT UG 2027 To Itself? Explained",
-      "canonicalUrl": "https://www.livelaw.in/top-stories/can-the-supreme-court-transfer-writ-petitions-challenging-clat-ug-2027-to-itself-explained-563919",
-      "originalUrl": "https://www.livelaw.in/top-stories/can-the-supreme-court-transfer-writ-petitions-challenging-clat-ug-2027-to-itself-explained-563919",
-      "publishedAt": "2026-12-24T05:51:17.000Z",
+      "title": "MPSLSA Organises 'Beyond The Bench' Workshop For Judges Handling POCSO Cases",
+      "canonicalUrl": "https://www.livelaw.in/news-updates/mpslsa-organises-beyond-bench-workshop-judges-handling-pocso-cases-564011",
+      "originalUrl": "https://www.livelaw.in/news-updates/mpslsa-organises-beyond-bench-workshop-judges-handling-pocso-cases-564011",
+      "publishedAt": "2026-12-24T15:46:09.000Z",
       "language": "en",
       "summarySnippet": "",
       "categories": [
@@ -1766,13 +1729,13 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_55e0078cd935e56b",
+      "id": "art_ed98b56930c6dca8",
       "sourceId": "livelaw-all",
       "publisherName": "LiveLaw — Supreme Court & Courts",
-      "title": "Disability Certificates Must Conform To RPwD Act & Prescribed Guidelines: Karnataka High Court Warns Medical Boards Against Non-Compliance",
-      "canonicalUrl": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-warns-action-against-medical-boards-including-members-disability-certificates-563917",
-      "originalUrl": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-warns-action-against-medical-boards-including-members-disability-certificates-563917",
-      "publishedAt": "2026-12-24T05:50:29.000Z",
+      "title": "36th Kerala Law Academy Moot Court Competition 2027 [10th – 13th February, 2027]: Provisional Registration By 4th January, 2027",
+      "canonicalUrl": "https://www.livelaw.in/lawschool/competitions/36th-kerala-law-academy-moot-court-competition-2027-564006",
+      "originalUrl": "https://www.livelaw.in/lawschool/competitions/36th-kerala-law-academy-moot-court-competition-2027-564006",
+      "publishedAt": "2026-12-24T15:34:03.000Z",
       "language": "en",
       "summarySnippet": "",
       "categories": [
@@ -1784,13 +1747,13 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_3f11bc5f2079fe9a",
+      "id": "art_93f7d11f6ab1740f",
       "sourceId": "livelaw-all",
       "publisherName": "LiveLaw — Supreme Court & Courts",
-      "title": "76-Year-Old's Detention Under PITNDPS Act Was 'Product Of Bad Faith': J&K&L High Court Quashes Detention Order",
-      "canonicalUrl": "https://www.livelaw.in/high-court/jammu-kashmir/elderly-mans-drug-law-preventive-detention-was-product-of-bad-faith-jkl-high-court-finds-divisional-commissioner-acted-to-oblige-police-563888",
-      "originalUrl": "https://www.livelaw.in/high-court/jammu-kashmir/elderly-mans-drug-law-preventive-detention-was-product-of-bad-faith-jkl-high-court-finds-divisional-commissioner-acted-to-oblige-police-563888",
-      "publishedAt": "2026-12-24T05:40:28.000Z",
+      "title": "Criminal Accountability For AI-Enabled Crimes A 'Larger & Emerging Question Of Law': P&H High Court Urges Centre & States To Act",
+      "canonicalUrl": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-urges-union-states-to-act-criminal-accountability-for-ai-enabled-crimes-a-larger-and-emerging-question-of-law-564003",
+      "originalUrl": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-urges-union-states-to-act-criminal-accountability-for-ai-enabled-crimes-a-larger-and-emerging-question-of-law-564003",
+      "publishedAt": "2026-12-24T15:31:07.000Z",
       "language": "en",
       "summarySnippet": "",
       "categories": [
@@ -1802,13 +1765,13 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_f6cdfaaa94ea71e0",
+      "id": "art_2b818f40715d8376",
       "sourceId": "livelaw-all",
       "publisherName": "LiveLaw — Supreme Court & Courts",
-      "title": "Chinese Visa Scam: ED Moves Delhi High Court Against Discharge Of Congress MP Karti Chidambaram In Money Laundering Case",
-      "canonicalUrl": "https://www.livelaw.in/high-court/delhi-high-court/chinese-visa-scam-ed-moves-delhi-high-court-against-discharge-of-congress-mp-karti-chidambaram-in-money-laundering-case-563918",
-      "originalUrl": "https://www.livelaw.in/high-court/delhi-high-court/chinese-visa-scam-ed-moves-delhi-high-court-against-discharge-of-congress-mp-karti-chidambaram-in-money-laundering-case-563918",
-      "publishedAt": "2026-12-24T05:38:13.000Z",
+      "title": "MKPM RV Institute Of Legal Studies Announces 3rd All India Moot Court Competition, 2027 [March 11–13, 2027]; Registration Open",
+      "canonicalUrl": "https://www.livelaw.in/lawschool/competitions/mkpm-rv-institute-of-legal-studies-announces-3rd-all-india-moot-court-competition-564002",
+      "originalUrl": "https://www.livelaw.in/lawschool/competitions/mkpm-rv-institute-of-legal-studies-announces-3rd-all-india-moot-court-competition-564002",
+      "publishedAt": "2026-12-24T15:27:19.000Z",
       "language": "en",
       "summarySnippet": "",
       "categories": [
@@ -1820,13 +1783,13 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_df127f85a30e5972",
+      "id": "art_6facad34ab0d3c51",
       "sourceId": "livelaw-all",
       "publisherName": "LiveLaw — Supreme Court & Courts",
-      "title": "Kerala High Court Permits Last Two Remaining Foreign Crew Members Of MSC Elsa 3 To Return Home",
-      "canonicalUrl": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-foreign-crew-members-msc-elsa-3-return-home-563907",
-      "originalUrl": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-foreign-crew-members-msc-elsa-3-return-home-563907",
-      "publishedAt": "2026-12-24T05:30:56.000Z",
+      "title": "P&H High Court Seeks Reasons For Delay In Setting Up POCSO, CBI, NDPS & PMLA Courts",
+      "canonicalUrl": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-seeks-reasons-for-years-of-delay-on-pocso-cbi-ndps-courts-564000",
+      "originalUrl": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-seeks-reasons-for-years-of-delay-on-pocso-cbi-ndps-courts-564000",
+      "publishedAt": "2026-12-24T15:20:34.000Z",
       "language": "en",
       "summarySnippet": "",
       "categories": [
@@ -1838,13 +1801,13 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_c84a693aa37d5551",
+      "id": "art_ab897fa88cc39f79",
       "sourceId": "livelaw-all",
       "publisherName": "LiveLaw — Supreme Court & Courts",
-      "title": "Srinagar Court Restrains Amar Singh Club's Outgoing Managing Committee From Admitting Fresh Permanent Members After Tenure Expiry",
-      "canonicalUrl": "https://www.livelaw.in/high-court/jammu-kashmir/srinagar-court-restrains-historic-amar-singh-clubs-outgoing-committee-from-inducting-permanent-members-pending-suit-or-until-elected-successor-takes-charge-563777",
-      "originalUrl": "https://www.livelaw.in/high-court/jammu-kashmir/srinagar-court-restrains-historic-amar-singh-clubs-outgoing-committee-from-inducting-permanent-members-pending-suit-or-until-elected-successor-takes-charge-563777",
-      "publishedAt": "2026-12-24T05:21:55.000Z",
+      "title": "Judges Must Read Judgments In Full Before Relying On Precedents, Editorial Headnotes Only A Research Aid: Allahabad High Court",
+      "canonicalUrl": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-editorial-headnotes-treated-law-declared-court-563999",
+      "originalUrl": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-editorial-headnotes-treated-law-declared-court-563999",
+      "publishedAt": "2026-12-24T16:05:19.000Z",
       "language": "en",
       "summarySnippet": "",
       "categories": [
@@ -1856,13 +1819,13 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_1a685b3e562d421a",
+      "id": "art_8ac515673c4feef2",
       "sourceId": "livelaw-all",
       "publisherName": "LiveLaw — Supreme Court & Courts",
-      "title": "Over A Decade Of Continuous Service Shows Work Is Perennial: Gauhati High Court Directs ONGC To Regularise Contractual Healthcare Workers",
-      "canonicalUrl": "https://www.livelaw.in/high-court/gauhati-high-court/over-a-decade-of-continuous-service-shows-work-is-perennial-gauhati-high-court-directs-ongc-to-regularise-contractual-healthcare-workers-563905",
-      "originalUrl": "https://www.livelaw.in/high-court/gauhati-high-court/over-a-decade-of-continuous-service-shows-work-is-perennial-gauhati-high-court-directs-ongc-to-regularise-contractual-healthcare-workers-563905",
-      "publishedAt": "2026-12-24T05:10:24.000Z",
+      "title": "Those Managing Public Temple Can't Exclude Devotees From Worship On Grounds Of Caste Or Community: Madras High Court",
+      "canonicalUrl": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-temple-management-private-persons-no-right-exclude-devotees-worshipping-563998",
+      "originalUrl": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-temple-management-private-persons-no-right-exclude-devotees-worshipping-563998",
+      "publishedAt": "2026-12-24T14:45:31.000Z",
       "language": "en",
       "summarySnippet": "",
       "categories": [
@@ -1874,13 +1837,31 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_d7e3189c5b191c64",
+      "id": "art_6af0fa5c484d07f0",
       "sourceId": "livelaw-all",
       "publisherName": "LiveLaw — Supreme Court & Courts",
-      "title": "Talaq-e-Hasan Not Punishable Under Triple Talaq Law As Divorce Isn't Instantaneous & Irrevocable: Gauhati High Court",
-      "canonicalUrl": "https://www.livelaw.in/high-court/gauhati-high-court/talaq-e-hasan-not-punishable-under-triple-talaq-law-as-divorce-isnt-instantaneous-irrevocable-gauhati-high-court-563887",
-      "originalUrl": "https://www.livelaw.in/high-court/gauhati-high-court/talaq-e-hasan-not-punishable-under-triple-talaq-law-as-divorce-isnt-instantaneous-irrevocable-gauhati-high-court-563887",
-      "publishedAt": "2026-12-24T05:00:53.000Z",
+      "title": "Bombay High Court Full Bench Suo Motu Stays Single Judge's Directions Discouraging Lawyers From Seeking Pass Overs",
+      "canonicalUrl": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-full-bench-decide-stays-single-judge-adverse-order-563997",
+      "originalUrl": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-full-bench-decide-stays-single-judge-adverse-order-563997",
+      "publishedAt": "2026-12-24T14:36:20.000Z",
+      "language": "en",
+      "summarySnippet": "Passing over of proceedings is practiced since time immemorial and is integral to the very functioning of Court, the full bench said.",
+      "categories": [
+        "Supreme Court",
+        "Constitution"
+      ],
+      "isAndhraPradesh": false,
+      "apTopics": [],
+      "isOfficialDocument": false
+    },
+    {
+      "id": "art_40ea799d85984b24",
+      "sourceId": "livelaw-all",
+      "publisherName": "LiveLaw — Supreme Court & Courts",
+      "title": "Plea In Madras High Court Seeks Retired Supreme Court Judge-Led Panel To Curb 'Accused-Friendly' Policing In State",
+      "canonicalUrl": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-plea-committee-comprehensive-guidelines-regulate-police-563996",
+      "originalUrl": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-plea-committee-comprehensive-guidelines-regulate-police-563996",
+      "publishedAt": "2026-12-24T14:27:06.000Z",
       "language": "en",
       "summarySnippet": "",
       "categories": [
@@ -1892,15 +1873,15 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_ec6e0f5ffaae653e",
+      "id": "art_7b57a0c49fe2e2a4",
       "sourceId": "livelaw-all",
       "publisherName": "LiveLaw — Supreme Court & Courts",
-      "title": "Allahabad High Court Allows 'The Wire' Editor Siddharth Varadarajan To Travel Abroad Without Seeking Trial Court Permission",
-      "canonicalUrl": "https://www.livelaw.in/high-court/allahabad-high-court/siddharth-varadarajan-foreign-travel-bail-conditions-allahabad-high-court-563916",
-      "originalUrl": "https://www.livelaw.in/high-court/allahabad-high-court/siddharth-varadarajan-foreign-travel-bail-conditions-allahabad-high-court-563916",
-      "publishedAt": "2026-12-24T05:09:26.000Z",
+      "title": "UPPSC Quota Row | UP Reservation Law Permits Migration On Merit At Final Selection Only, Not At Prelims Or Mains: Allahabad High Court",
+      "canonicalUrl": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-uppsc-quota-migration-merit-final-selection-up-reservation-act-563995",
+      "originalUrl": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-uppsc-quota-migration-merit-final-selection-up-reservation-act-563995",
+      "publishedAt": "2026-12-24T14:24:02.000Z",
       "language": "en",
-      "summarySnippet": "'Six years dormancy cannot be vested upon the applicant': High Court relaxes Varadarajan's bail conditions.",
+      "summarySnippet": "Allahabad High Court holds merit-based migration to the unreserved category is permissible only at the final selection as per UP Reservation Act 1994.",
       "categories": [
         "Supreme Court",
         "Constitution"
@@ -1910,31 +1891,13 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_425b00b3fc3323a0",
+      "id": "art_adffe9192d1a5030",
       "sourceId": "livelaw-all",
       "publisherName": "LiveLaw — Supreme Court & Courts",
-      "title": "Suppression Of Existing Life Insurance Policy May Affect Risk Assessment; Insured Can't Plead Lack Of Intent To Deceive: Telangana High Court",
-      "canonicalUrl": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-nondisclosure-existing-life-policy-proposal-form-amounts-fraud-563886",
-      "originalUrl": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-nondisclosure-existing-life-policy-proposal-form-amounts-fraud-563886",
-      "publishedAt": "2026-12-24T04:50:51.000Z",
-      "language": "en",
-      "summarySnippet": "",
-      "categories": [
-        "Supreme Court",
-        "Constitution"
-      ],
-      "isAndhraPradesh": false,
-      "apTopics": [],
-      "isOfficialDocument": false
-    },
-    {
-      "id": "art_a117e6a8098f35b7",
-      "sourceId": "livelaw-all",
-      "publisherName": "LiveLaw — Supreme Court & Courts",
-      "title": "Muslim Father Must Pay Maintenance To Unmarried Daughters Till Their Marriage, Not Just Majority: Calcutta High Court",
-      "canonicalUrl": "https://www.livelaw.in/high-court/calcutta-high-court/muslim-father-must-pay-maintenance-to-unmarried-daughters-till-their-marriage-not-just-majority-calcutta-high-court-563895",
-      "originalUrl": "https://www.livelaw.in/high-court/calcutta-high-court/muslim-father-must-pay-maintenance-to-unmarried-daughters-till-their-marriage-not-just-majority-calcutta-high-court-563895",
-      "publishedAt": "2026-12-24T04:40:50.000Z",
+      "title": "NC Moves J&K High Court Challenging LG's Decision To Nominate 5 Members To Legislative Assembly",
+      "canonicalUrl": "https://www.livelaw.in/high-court/jammu-kashmir/five-nominated-seats-in-jk-assembly-nc-takes-lgs-decision-to-high-court-563993",
+      "originalUrl": "https://www.livelaw.in/high-court/jammu-kashmir/five-nominated-seats-in-jk-assembly-nc-takes-lgs-decision-to-high-court-563993",
+      "publishedAt": "2026-12-24T13:41:05.000Z",
       "language": "en",
       "summarySnippet": "",
       "categories": [
@@ -1946,13 +1909,13 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_433ecc5ed4f4424a",
+      "id": "art_ff3d5f403310bb04",
       "sourceId": "livelaw-all",
       "publisherName": "LiveLaw — Supreme Court & Courts",
-      "title": "Gauhati High Court Allows Student To Participate In NEET 2027 Counselling With 2025 Score After MCC Portal Error Cost Her Admission Chance",
-      "canonicalUrl": "https://www.livelaw.in/high-court/gauhati-high-court/gauhati-high-court-allows-student-to-participate-in-neet-2027-counselling-with-2025-score-after-mcc-portal-error-cost-her-admission-chance-563884",
-      "originalUrl": "https://www.livelaw.in/high-court/gauhati-high-court/gauhati-high-court-allows-student-to-participate-in-neet-2027-counselling-with-2025-score-after-mcc-portal-error-cost-her-admission-chance-563884",
-      "publishedAt": "2026-12-24T04:40:20.000Z",
+      "title": "Calcutta High Court Allows KMC Appeal Against Delisting Of Poet Michael Madhusudan Dutt's Former Residence As Heritage Building",
+      "canonicalUrl": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-allows-kmc-appeal-against-delisting-of-poet-michael-madhusudan-dutts-former-residence-as-heritage-building-563948",
+      "originalUrl": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-allows-kmc-appeal-against-delisting-of-poet-michael-madhusudan-dutts-former-residence-as-heritage-building-563948",
+      "publishedAt": "2026-12-24T13:30:22.000Z",
       "language": "en",
       "summarySnippet": "",
       "categories": [
@@ -1964,15 +1927,15 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_d380645da911d688",
+      "id": "art_a3839b1e0a91968e",
       "sourceId": "livelaw-all",
       "publisherName": "LiveLaw — Supreme Court & Courts",
-      "title": "PIL Jurisprudence Was Supreme Court's Attempt To Redeem Its Reputation & Moral Authority Lost During Emergency: Justice Nagarathna",
-      "canonicalUrl": "https://www.livelaw.in/top-stories/pil-jurisprudence-was-supreme-courts-attempt-to-redeem-its-reputation-moral-authority-lost-during-emergency-justice-nagarathna-563901",
-      "originalUrl": "https://www.livelaw.in/top-stories/pil-jurisprudence-was-supreme-courts-attempt-to-redeem-its-reputation-moral-authority-lost-during-emergency-justice-nagarathna-563901",
-      "publishedAt": "2026-12-24T04:36:20.000Z",
+      "title": "High Court Stays Punjab Govt's Women Financial Assistance Scheme, Notes State Was Citing Financial Crunch In Pension Matter",
+      "canonicalUrl": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-stays-punjabs-women-financial-assistance-scheme-563972",
+      "originalUrl": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-stays-punjabs-women-financial-assistance-scheme-563972",
+      "publishedAt": "2026-12-24T11:46:31.000Z",
       "language": "en",
-      "summarySnippet": "Justice Nagarathna recalled that Krishna Iyer's jurisprudence was concerned with making Constitutional protections effective in situations of unequal power.",
+      "summarySnippet": "The Court observed that the timely release of pension dues of employees was more important.",
       "categories": [
         "Supreme Court",
         "Constitution"
@@ -1982,55 +1945,35 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_9907ede4bfe5cb2e",
+      "id": "art_b3206135e4f175c1",
+      "sourceId": "gn-ap-policy",
+      "publisherName": "AP Pack — Governance, Budget & Polavaram",
+      "title": "Andhra govt speed up works for Polavaram project, targets year-end completion - DD News",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOckUwcUU4RndyclBUM1QwbzhDdzVOS3E4d2lhMkVCdWpNeUp4VG1YRWVJRHlCbVVWeHJRQmhJVUZXbFAxMnJTaFppS0VzY3hRbUtpT1ZhU3lhNW1OOWVtZEdTNDBkdXJPSjNIU1JRRDFDbGoxcnJlMENJS0pSbGF4YktmVlFPejk2ckJtVTF2M19UYXprN2dWNl9wc3V3cG9JZWljcw?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOckUwcUU4RndyclBUM1QwbzhDdzVOS3E4d2lhMkVCdWpNeUp4VG1YRWVJRHlCbVVWeHJRQmhJVUZXbFAxMnJTaFppS0VzY3hRbUtpT1ZhU3lhNW1OOWVtZEdTNDBkdXJPSjNIU1JRRDFDbGoxcnJlMENJS0pSbGF4YktmVlFPejk2ckJtVTF2M19UYXprN2dWNl9wc3V3cG9JZWljcw?oc=5",
+      "publishedAt": "2026-12-24T11:02:57.000Z",
+      "language": "en",
+      "summarySnippet": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOckUwcUU4RndyclBUM1QwbzhDdzVOS3E4d2lhMkVCdWpNeUp4VG1YRWVJRHlCbVVWeHJRQmhJVUZXbFAxMnJTaFppS0VzY3hRbUtpT1ZhU3lhNW1OOWVtZEdTNDBkdXJPSjNIU1JRRDFDbGoxcnJlMENJS0pSbGF4YktmVlFPejk2ckJtVTF2M19UYXprN2dWNl9wc3V3cG9JZWljcw?oc=5\" target=\"_blank\">Andhra govt speed up works for Polavaram project, targets year-end completion</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DD News</font>",
+      "categories": [
+        "Andhra Pradesh",
+        "AP Budget",
+        "Polavaram",
+        "Amaravati"
+      ],
+      "isAndhraPradesh": true,
+      "apTopics": [],
+      "isOfficialDocument": false
+    },
+    {
+      "id": "art_da869f832c61ce9f",
       "sourceId": "gn-ap-policy",
       "publisherName": "AP Pack — Governance, Budget & Polavaram",
       "title": "Andhra Pradesh government constitutes MDC for integrated township in Amaravati - ET Realty",
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVkFPVnZMbXdDWGF6UjE3RU1JekhKVVlRMHE5RlB6eFNkdlhJU2xKMGNFamtDMEtoZ1kxRUZvejdlWFdxNS1pRFFEWGdmakxqSTQxVUdwdzlLQlQ4VWY1d1ZZX3lkQlRrOUtrWjdWQU91S0d5eUctUnlnYl8yOTF0TDMzajQteWZ2WTBGTU5QMnF6Wjd4REROY0YyaXh1ZkJubHduT19YcG9nbzdWTUM1WDgwYnJfcjdFMURrV1JpcHNKeUg2SmtfcmFmaURKQVAtajM1RkRMbE11WTBVSWlYbFdGWEh6M3PSAewBQVVfeXFMT3B0ZXVuZXRFTXZ5VGZQeHhvckVkczZNNkUtLUMzNnZuSjdJbHVReEFtdHYzTDlqUEdkODZHa3l2Q3VrT25pTlVweEJuVkQ5bk9HRGhvQUhNMmtLaTBDNVgtVmFwOUZvd1lpOTc5OTZzbExIY1dVd2l1bXZjTk45T1hkbWFYdWd2cXhac1EyOTZiMUgwM0JJZWdJVXpQUWo0cXY0TWZuQTNwNkRWcGhzN1dIT2RpSW5fOEgzTWZHbjVveTMwNS13b1FINU5rdkpQcnF5dzFiY1d6QWlnSjEzMFgwMENBUkV2Nmh4eGg?oc=5",
-      "originalUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVkFPVnZMbXdDWGF6UjE3RU1JekhKVVlRMHE5RlB6eFNkdlhJU2xKMGNFamtDMEtoZ1kxRUZvejdlWFdxNS1pRFFEWGdmakxqSTQxVUdwdzlLQlQ4VWY1d1ZZX3lkQlRrOUtrWjdWQU91S0d5eUctUnlnYl8yOTF0TDMzajQteWZ2WTBGTU5QMnF6Wjd4REROY0YyaXh1ZkJubHduT19YcG9nbzdWTUM1WDgwYnJfcjdFMURrV1JpcHNKeUg2SmtfcmFmaURKQVAtajM1RkRMbE11WTBVSWlYbFdGWEh6M3PSAewBQVVfeXFMT3B0ZXVuZXRFTXZ5VGZQeHhvckVkczZNNkUtLUMzNnZuSjdJbHVReEFtdHYzTDlqUEdkODZHa3l2Q3VrT25pTlVweEJuVkQ5bk9HRGhvQUhNMmtLaTBDNVgtVmFwOUZvd1lpOTc5OTZzbExIY1dVd2l1bXZjTk45T1hkbWFYdWd2cXhac1EyOTZiMUgwM0JJZWdJVXpQUWo0cXY0TWZuQTNwNkRWcGhzN1dIT2RpSW5fOEgzTWZHbjVveTMwNS13b1FINU5rdkpQcnF5dzFiY1d6QWlnSjEzMFgwMENBUkV2Nmh4eGg?oc=5",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNWEtlbldrQTV6TkdHQkg4VE9xVjFHZDVCR0RUNnpwVjM1X3Y2bDNzankxQ2NjOUowRWtCU2hlOXV2ZXlZdTRZQW4tSk1ab21vMWxjaXlwZmlqNE9QQmJuUjdyVkJxRlNENngtLUstajFXMGdDdWpfYmF0eUFKSldFTzMwd3dFeW13TzBxal93N0M2S3FIaHBsbDVRTTRzcFJWMnVJZUo5cVlKeTJia0paWnUtVnkxZGJFN1UzbkZTREtEQmxYMURvV1kzS2ZoM1RsMFBjckJFeHhtRjVqOG5URXRORC03MGlnckF0dDd5Q0ZhcWlidmlnQ0J5c0l2WU5HLWpvOFltRUxzYlYwUUpzaTdBQ0wzZFhPeldfUHFiLXXSAewBQVVfeXFMT3B0ZXVuZXRFTXZ5VGZQeHhvckVkczZNNkUtLUMzNnZuSjdJbHVReEFtdHYzTDlqUEdkODZHa3l2Q3VrT25pTlVweEJuVkQ5bk9HRGhvQUhNMmtLaTBDNVgtVmFwOUZvd1lpOTc5OTZzbExIY1dVd2l1bXZjTk45T1hkbWFYdWd2cXhac1EyOTZiMUgwM0JJZWdJVXpQUWo0cXY0TWZuQTNwNkRWcGhzN1dIT2RpSW5fOEgzTWZHbjVveTMwNS13b1FINU5rdkpQcnF5dzFiY1d6QWlnSjEzMFgwMENBUkV2Nmh4eGg?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNWEtlbldrQTV6TkdHQkg4VE9xVjFHZDVCR0RUNnpwVjM1X3Y2bDNzankxQ2NjOUowRWtCU2hlOXV2ZXlZdTRZQW4tSk1ab21vMWxjaXlwZmlqNE9QQmJuUjdyVkJxRlNENngtLUstajFXMGdDdWpfYmF0eUFKSldFTzMwd3dFeW13TzBxal93N0M2S3FIaHBsbDVRTTRzcFJWMnVJZUo5cVlKeTJia0paWnUtVnkxZGJFN1UzbkZTREtEQmxYMURvV1kzS2ZoM1RsMFBjckJFeHhtRjVqOG5URXRORC03MGlnckF0dDd5Q0ZhcWlidmlnQ0J5c0l2WU5HLWpvOFltRUxzYlYwUUpzaTdBQ0wzZFhPeldfUHFiLXXSAewBQVVfeXFMT3B0ZXVuZXRFTXZ5VGZQeHhvckVkczZNNkUtLUMzNnZuSjdJbHVReEFtdHYzTDlqUEdkODZHa3l2Q3VrT25pTlVweEJuVkQ5bk9HRGhvQUhNMmtLaTBDNVgtVmFwOUZvd1lpOTc5OTZzbExIY1dVd2l1bXZjTk45T1hkbWFYdWd2cXhac1EyOTZiMUgwM0JJZWdJVXpQUWo0cXY0TWZuQTNwNkRWcGhzN1dIT2RpSW5fOEgzTWZHbjVveTMwNS13b1FINU5rdkpQcnF5dzFiY1d6QWlnSjEzMFgwMENBUkV2Nmh4eGg?oc=5",
       "publishedAt": "2026-12-24T04:49:12.000Z",
       "language": "en",
-      "summarySnippet": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVkFPVnZMbXdDWGF6UjE3RU1JekhKVVlRMHE5RlB6eFNkdlhJU2xKMGNFamtDMEtoZ1kxRUZvejdlWFdxNS1pRFFEWGdmakxqSTQxVUdwdzlLQlQ4VWY1d1ZZX3lkQlRrOUtrWjdWQU91S0d5eUctUnlnYl8yOTF0TDMzajQteWZ2WTBGTU5QMnF6Wjd4REROY0YyaXh1ZkJubHduT19YcG9nbzdWTUM1WDgwYnJfcjdFMURrV1JpcHNKeUg2SmtfcmFmaURKQVAtajM1RkRMbE11WTBVSWlYbFdGWEh6M3PSAewBQVVfeXFMT3B0ZXVuZXRFTXZ5VGZQeHhvckVkczZNNkUtLUMzNnZuSjdJbHVReEFtdHYzTDlqUEdkODZHa3l2Q3VrT25pTlVweEJuVkQ5bk9HRGhvQUhNMmtLaTBDNVgtVmFwOUZvd1lpOTc5OTZzbExIY1dVd2l1bXZjTk45T1hkbWFYdWd2cXhac1EyOTZiMUgwM0JJZWdJVXpQUWo0cXY0TWZuQTNwNkRWcGhzN1dIT2RpSW5fOEgzTWZHbjVveTMwNS13b1FINU5rdkpQcnF5dzFiY1d6QWlnSjEzMFgwMENBUkV2Nmh4eGg?oc=5\" target=\"_blank\">Andhra Pradesh government constitutes MDC for integrated township in Amaravati</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ET Realty</font>",
-      "categories": [
-        "Andhra Pradesh",
-        "AP Budget",
-        "Polavaram",
-        "Amaravati"
-      ],
-      "isAndhraPradesh": true,
-      "apTopics": [],
-      "isOfficialDocument": false
-    },
-    {
-      "id": "art_b287b522d97b55cd",
-      "sourceId": "gn-ap-policy",
-      "publisherName": "AP Pack — Governance, Budget & Polavaram",
-      "title": "Andhra Pradesh plans five-city economic region around Amaravati - Hyderabad Mail",
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVDNpUG54U3VKbE1ZNVBYR1UwbnNhaVduZGxhbHRlUmZLbVU4SDRjNDZ5RDZubktjeDg0bUhBblNMU1BaN0NGWDJScnZKaHpXTVJDRFVvbHdmcDZmMkVBQ25VT041dGt1SXoxZ0ljUWpQSTFWSk1wQnN4ZmlRQU9YSkRlSUJ2QXRjUUE?oc=5",
-      "originalUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVDNpUG54U3VKbE1ZNVBYR1UwbnNhaVduZGxhbHRlUmZLbVU4SDRjNDZ5RDZubktjeDg0bUhBblNMU1BaN0NGWDJScnZKaHpXTVJDRFVvbHdmcDZmMkVBQ25VT041dGt1SXoxZ0ljUWpQSTFWSk1wQnN4ZmlRQU9YSkRlSUJ2QXRjUUE?oc=5",
-      "publishedAt": "2026-12-24T05:45:06.000Z",
-      "language": "en",
-      "summarySnippet": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNVDNpUG54U3VKbE1ZNVBYR1UwbnNhaVduZGxhbHRlUmZLbVU4SDRjNDZ5RDZubktjeDg0bUhBblNMU1BaN0NGWDJScnZKaHpXTVJDRFVvbHdmcDZmMkVBQ25VT041dGt1SXoxZ0ljUWpQSTFWSk1wQnN4ZmlRQU9YSkRlSUJ2QXRjUUE?oc=5\" target=\"_blank\">Andhra Pradesh plans five-city economic region around Amaravati</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Hyderabad Mail</font>",
-      "categories": [
-        "Andhra Pradesh",
-        "AP Budget",
-        "Polavaram",
-        "Amaravati"
-      ],
-      "isAndhraPradesh": true,
-      "apTopics": [],
-      "isOfficialDocument": false
-    },
-    {
-      "id": "art_4a243173cd2621f0",
-      "sourceId": "gn-ap-policy",
-      "publisherName": "AP Pack — Governance, Budget & Polavaram",
-      "title": "Understanding Andhra Pradesh’s Revenue, Expenditure and Capital Outlay - Elets eGov",
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQanc1LWJEQzlNWEQ1djNSSHc1MUdsTW1TZW5PbW1iQW9qYnZObGZWZXpyM0ZDLTljVGlJY0hsOFRlWC00LXVBXzJ5NzFNUGhlUm1WbF9GMEZaZXhyX3A2YXpfSHFLNjZMS2NTMjdwdXpOS2xvbUplVi1WSWNyVWZuaE5lUmZqZVdsMl9QRjhIbWFuTTU1UXVuY29jZlNqZWFVOWJqLWQyaTZmUQ?oc=5",
-      "originalUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQanc1LWJEQzlNWEQ1djNSSHc1MUdsTW1TZW5PbW1iQW9qYnZObGZWZXpyM0ZDLTljVGlJY0hsOFRlWC00LXVBXzJ5NzFNUGhlUm1WbF9GMEZaZXhyX3A2YXpfSHFLNjZMS2NTMjdwdXpOS2xvbUplVi1WSWNyVWZuaE5lUmZqZVdsMl9QRjhIbWFuTTU1UXVuY29jZlNqZWFVOWJqLWQyaTZmUQ?oc=5",
-      "publishedAt": "2026-12-22T09:22:04.000Z",
-      "language": "en",
-      "summarySnippet": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQanc1LWJEQzlNWEQ1djNSSHc1MUdsTW1TZW5PbW1iQW9qYnZObGZWZXpyM0ZDLTljVGlJY0hsOFRlWC00LXVBXzJ5NzFNUGhlUm1WbF9GMEZaZXhyX3A2YXpfSHFLNjZMS2NTMjdwdXpOS2xvbUplVi1WSWNyVWZuaE5lUmZqZVdsMl9QRjhIbWFuTTU1UXVuY29jZlNqZWFVOWJqLWQyaTZmUQ?oc=5\" target=\"_blank\">Understanding Andhra Pradesh’s Revenue, Expenditure and Capital Outlay</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Elets eGov</font>",
+      "summarySnippet": "<a href=\"https://news.google.com/rss/articles/CBMioAJBVV95cUxNWEtlbldrQTV6TkdHQkg4VE9xVjFHZDVCR0RUNnpwVjM1X3Y2bDNzankxQ2NjOUowRWtCU2hlOXV2ZXlZdTRZQW4tSk1ab21vMWxjaXlwZmlqNE9QQmJuUjdyVkJxRlNENngtLUstajFXMGdDdWpfYmF0eUFKSldFTzMwd3dFeW13TzBxal93N0M2S3FIaHBsbDVRTTRzcFJWMnVJZUo5cVlKeTJia0paWnUtVnkxZGJFN1UzbkZTREtEQmxYMURvV1kzS2ZoM1RsMFBjckJFeHhtRjVqOG5URXRORC03MGlnckF0dDd5Q0ZhcWlidmlnQ0J5c0l2WU5HLWpvOFltRUxzYlYwUUpzaTdBQ0wzZFhPeldfUHFiLXXSAewBQVVfeXFMT3B0ZXVuZXRFTXZ5VGZQeHhvckVkczZNNkUtLUMzNnZuSjdJbHVReEFtdHYzTDlqUEdkODZHa3l2Q3VrT25pTlVweEJuVkQ5bk9HRGhvQUhNMmtLaTBDNVgtVmFwOUZvd1lpOTc5OTZzbExIY1dVd2l1bXZjTk45T1hkbWFYdWd2cXhac1EyOTZiMUgwM0JJZWdJVXpQUWo0cXY0TWZuQTNwNkRWcGhzN1dIT2RpSW5fOEgzTWZHbjVveTMwNS13b1FINU5rdkpQcnF5dzFiY1d6QWlnSjEzMFgwMENBUkV2Nmh4eGg?oc=5\" target=\"_blank\">Andhra Pradesh government constitutes MDC for integrated township in Amaravati</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ET Realty</font>",
       "categories": [
         "Andhra Pradesh",
         "AP Budget",
@@ -2051,26 +1994,6 @@
       "publishedAt": "2026-12-21T04:43:05.000Z",
       "language": "en",
       "summarySnippet": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQUm9lTUQ4RFlmVVB2NklDYTZsdTlfZy05M3dDeEg2OFM2Y1VDS3NmNXZWcm1yWHcwYjlBOE1CNWdESmdUR3Z2cVZ2NnBuZnV1NXdtVFhCUnBWeC1VVkNYVmV4bS1EdUxzOE9Ud1RpNnQ3UV84Yl9ndS13Sm85a2dQV3dySnJma0xpMGdadWo1LVF6Y0duUnNMM1hR?oc=5\" target=\"_blank\">Amaravati, the Grandiose Greenfield Capital Dream in Andhra Pradesh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The India Forum</font>",
-      "categories": [
-        "Andhra Pradesh",
-        "AP Budget",
-        "Polavaram",
-        "Amaravati"
-      ],
-      "isAndhraPradesh": true,
-      "apTopics": [],
-      "isOfficialDocument": false
-    },
-    {
-      "id": "art_01973d89438e0df7",
-      "sourceId": "gn-ap-policy",
-      "publisherName": "AP Pack — Governance, Budget & Polavaram",
-      "title": "Amaravati’s Quantum Valley: Andhra Pradesh Sets Its Sights on Global Quantum Technology Manufacturing. - CXO Digitalpulse",
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR0VRNS1GVmkya0hGOGtGaEJhTE1IaTlsN0d4TFYyRGJXYjdaLUlwTmpYeU96dm9iUDNaa3pJT0tMYVNBRklTV2sxT1ZMZ1FKU2RZSVRXVlBVd080YmRkOW15OVFsQlZpVHN5eEtreVc0SkdRWXdHTHVNa1lZMGVydDlodElDV1hnSDM5czZjUW5Udnc2Qzdob1NoR3Q0T2hIempzUWFpS0NOU1I3R3g4N3liRFp6QzVSQW9ubXEwWjZ5OUhzVE5YbEVZUVM?oc=5",
-      "originalUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR0VRNS1GVmkya0hGOGtGaEJhTE1IaTlsN0d4TFYyRGJXYjdaLUlwTmpYeU96dm9iUDNaa3pJT0tMYVNBRklTV2sxT1ZMZ1FKU2RZSVRXVlBVd080YmRkOW15OVFsQlZpVHN5eEtreVc0SkdRWXdHTHVNa1lZMGVydDlodElDV1hnSDM5czZjUW5Udnc2Qzdob1NoR3Q0T2hIempzUWFpS0NOU1I3R3g4N3liRFp6QzVSQW9ubXEwWjZ5OUhzVE5YbEVZUVM?oc=5",
-      "publishedAt": "2026-12-23T10:46:14.000Z",
-      "language": "en",
-      "summarySnippet": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQR0VRNS1GVmkya0hGOGtGaEJhTE1IaTlsN0d4TFYyRGJXYjdaLUlwTmpYeU96dm9iUDNaa3pJT0tMYVNBRklTV2sxT1ZMZ1FKU2RZSVRXVlBVd080YmRkOW15OVFsQlZpVHN5eEtreVc0SkdRWXdHTHVNa1lZMGVydDlodElDV1hnSDM5czZjUW5Udnc2Qzdob1NoR3Q0T2hIempzUWFpS0NOU1I3R3g4N3liRFp6QzVSQW9ubXEwWjZ5OUhzVE5YbEVZUVM?oc=5\" target=\"_blank\">Amaravati’s Quantum Valley: Andhra Pradesh Sets Its Sights on Global Quantum Technology Manufacturing.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CXO Digitalpulse</font>",
       "categories": [
         "Andhra Pradesh",
         "AP Budget",
@@ -2122,26 +2045,6 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_0800340ee8c90ef0",
-      "sourceId": "gn-ap-policy",
-      "publisherName": "AP Pack — Governance, Budget & Polavaram",
-      "title": "Andhra Pradesh news: How Chandrababu Naidu is betting on quantum tech for his Silicon Valley dream - India Today",
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxORFpyQXdVNWhSMUZydzAwNThxb2dJeU5CQlA2dV9qLV9QZjBQRGdoT1IwR1FLNkhDdk1DVUpNRW9TcklOYWFYaDZzN2lRQXZ1TlJvREdmMHB6Y0VFazVaa3lMcDQ5R3lwbThocXpmM21ib0lzZE5naHphMUh5WGRmSjVORHJRWWJQMnJvaE02ZjBpMnVWbTdPTE9rZHA2Rnpad3ZHZjhfWDZqRmlsY3BfT1hkMmNKcXpZTjFsZHVTdUZMR0xlVHh3R1dMcGlZdFJhaWNVWGpaUFlrZWxqdU9XenUzemxJT0ZGaThBOU1mS0hyQktFYzFnQw?oc=5",
-      "originalUrl": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxORFpyQXdVNWhSMUZydzAwNThxb2dJeU5CQlA2dV9qLV9QZjBQRGdoT1IwR1FLNkhDdk1DVUpNRW9TcklOYWFYaDZzN2lRQXZ1TlJvREdmMHB6Y0VFazVaa3lMcDQ5R3lwbThocXpmM21ib0lzZE5naHphMUh5WGRmSjVORHJRWWJQMnJvaE02ZjBpMnVWbTdPTE9rZHA2Rnpad3ZHZjhfWDZqRmlsY3BfT1hkMmNKcXpZTjFsZHVTdUZMR0xlVHh3R1dMcGlZdFJhaWNVWGpaUFlrZWxqdU9XenUzemxJT0ZGaThBOU1mS0hyQktFYzFnQw?oc=5",
-      "publishedAt": "2026-12-24T02:00:00.000Z",
-      "language": "en",
-      "summarySnippet": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxORFpyQXdVNWhSMUZydzAwNThxb2dJeU5CQlA2dV9qLV9QZjBQRGdoT1IwR1FLNkhDdk1DVUpNRW9TcklOYWFYaDZzN2lRQXZ1TlJvREdmMHB6Y0VFazVaa3lMcDQ5R3lwbThocXpmM21ib0lzZE5naHphMUh5WGRmSjVORHJRWWJQMnJvaE02ZjBpMnVWbTdPTE9rZHA2Rnpad3ZHZjhfWDZqRmlsY3BfT1hkMmNKcXpZTjFsZHVTdUZMR0xlVHh3R1dMcGlZdFJhaWNVWGpaUFlrZWxqdU9XenUzemxJT0ZGaThBOU1mS0hyQktFYzFnQw?oc=5\" target=\"_blank\">Andhra Pradesh news: How Chandrababu Naidu is betting on quantum tech for his Silicon Valley dream</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">India Today</font>",
-      "categories": [
-        "Andhra Pradesh",
-        "AP Budget",
-        "Polavaram",
-        "Amaravati"
-      ],
-      "isAndhraPradesh": true,
-      "apTopics": [],
-      "isOfficialDocument": false
-    },
-    {
       "id": "art_c89201a4faa50873",
       "sourceId": "gn-ap-policy",
       "publisherName": "AP Pack — Governance, Budget & Polavaram",
@@ -2151,66 +2054,6 @@
       "publishedAt": "2026-12-21T13:42:33.000Z",
       "language": "en",
       "summarySnippet": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWm1ZZW9vbUdxX1pyd05kT2hnUVhvSFhZMU8yN0lnZmF0aTlCZEFhZ0t2YUxPcnN6SkRWUlB6c01QNlhfWFctQ1RsUk1jVEhESnpGVklHWk9JYm5kZGNFNWg5WURaMzFBWVBTa1ZPUnJVYzFpRlVHQVh1YlFkaEVuRElmYUlhb2g2dFNwaHFqbGk0dEFOcW5iMHZLTE9lS1lNZGNPZ3lYRnFuTnNMOHZneUJyVXVkUFZKdWhjTGExMEdzbGpzT3BZQzdXeXN0MTZWemM4bDBROVI2b0JKNjdMQzM1QllXeko3TVdtX1hEWXlFd9IB9wFBVV95cUxQMlB2N3FJUDFZMGNUd2l5Wm5DM3QyU0V6YzVSdTJVZXFjMVc3NUY2UXBNTHZYOGtSZjFlTHRPR1MtSnc0cmhXcEl4OVdvdzFUc0FxRWFyZXJZbWFTSy1kV2htZGxQVTRzY2w2bzRPS3lCNUtsYTZkcXNpQ25FclJ0R2tzUDlDNC01N0U4LU1HTVRZdDJXVXpxT3B4X2JsM3VVaUlXZF9JWWphc3lKWnluNmY5THUzV29YWldUblZzY1YwVEF6MXdXWW1uSlE2V2tiN2dQM0hYTVU0N2ZVOVMxZU1ZQ2FGT1VZNDBibHVjdWE5Vmc5UjJZ?oc=5\" target=\"_blank\">Chandrababu Naidu unveils India's indigenous 10-qubit quantum processor as Andhra Pradesh pushes for quantu...</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Firstpost</font>",
-      "categories": [
-        "Andhra Pradesh",
-        "AP Budget",
-        "Polavaram",
-        "Amaravati"
-      ],
-      "isAndhraPradesh": true,
-      "apTopics": [],
-      "isOfficialDocument": false
-    },
-    {
-      "id": "art_38e72f354921b707",
-      "sourceId": "gn-ap-policy",
-      "publisherName": "AP Pack — Governance, Budget & Polavaram",
-      "title": "Amaravati Quantum Valley to emerge as India’s Silicon Valley: Andhra CM - DD News",
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZC1hWTB6U1l5VGx1c2ZHM3BfMkRxQzhoVmQtRnBSWWVKT01XTy11eHE5c2FodkRXeDFEZnJwbV9hUHl1NGpzbXhiWXh3YkZXVGFLMlJHOEtrSVNyUnBkekxhZ0x5dkFuX016Z1pqdFNoVHpnRkIzM0Z4aGg2OHFyandLT0dTTFMzc3kzZUZEWWxVUFQ1b2lGZjZKVQ?oc=5",
-      "originalUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZC1hWTB6U1l5VGx1c2ZHM3BfMkRxQzhoVmQtRnBSWWVKT01XTy11eHE5c2FodkRXeDFEZnJwbV9hUHl1NGpzbXhiWXh3YkZXVGFLMlJHOEtrSVNyUnBkekxhZ0x5dkFuX016Z1pqdFNoVHpnRkIzM0Z4aGg2OHFyandLT0dTTFMzc3kzZUZEWWxVUFQ1b2lGZjZKVQ?oc=5",
-      "publishedAt": "2026-12-22T07:43:00.000Z",
-      "language": "en",
-      "summarySnippet": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNZC1hWTB6U1l5VGx1c2ZHM3BfMkRxQzhoVmQtRnBSWWVKT01XTy11eHE5c2FodkRXeDFEZnJwbV9hUHl1NGpzbXhiWXh3YkZXVGFLMlJHOEtrSVNyUnBkekxhZ0x5dkFuX016Z1pqdFNoVHpnRkIzM0Z4aGg2OHFyandLT0dTTFMzc3kzZUZEWWxVUFQ1b2lGZjZKVQ?oc=5\" target=\"_blank\">Amaravati Quantum Valley to emerge as India’s Silicon Valley: Andhra CM</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DD News</font>",
-      "categories": [
-        "Andhra Pradesh",
-        "AP Budget",
-        "Polavaram",
-        "Amaravati"
-      ],
-      "isAndhraPradesh": true,
-      "apTopics": [],
-      "isOfficialDocument": false
-    },
-    {
-      "id": "art_2e09debcf906771e",
-      "sourceId": "gn-ap-policy",
-      "publisherName": "AP Pack — Governance, Budget & Polavaram",
-      "title": "Made in Amaravati: India's first quantum chip unveiled in Andhra Pradesh - CNBC TV18",
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeHJ0Sy1ueXM3QkZDUjJ6XzlBdzlWTVQ1LWMtNzFXVjB0c2lyQWJzX1VsNDVfWjc2SDBlcUtyRzIwVHNUUlhIbGI2aS10U3BxRDZIZGtneE54UkFldFhBM2hrTWN1eTBybzRyRVdyaGlETkl4V3BNeUgyOVpHYWs5ZDJzVGFmeGx5V2k1QUhfcXB4YlFPSVd2T2hYWFBXbXlZdy1RM3IxNXBDbkRiS0IycUxneXZPQjhjbkJocGNFR3dQQdIBxwFBVV95cUxPX3pWTjJGS1k3YlJzcWpCLWRDd25EX3NsR0JsQ1l0TkVkZ29qLUY4TjBtV21mc0Y3THJFa0lqdy1CeUx3UU5yODBqSWljRXdIb0FxWmZKRWkxTVNocUhGU2hOdzZXWlFfbWxfTTFiVE5yT0tON2Q2MWJBRFpuQmtQV29NSnVFaXhBNFE5QkdSSTlld05nYklUNXJLU3VRNDloVXllOGIwWVktUC1ZWXpManZ1RFNSMWVtQ2tya2E3UUhiekpnR0Vz?oc=5",
-      "originalUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeHJ0Sy1ueXM3QkZDUjJ6XzlBdzlWTVQ1LWMtNzFXVjB0c2lyQWJzX1VsNDVfWjc2SDBlcUtyRzIwVHNUUlhIbGI2aS10U3BxRDZIZGtneE54UkFldFhBM2hrTWN1eTBybzRyRVdyaGlETkl4V3BNeUgyOVpHYWs5ZDJzVGFmeGx5V2k1QUhfcXB4YlFPSVd2T2hYWFBXbXlZdy1RM3IxNXBDbkRiS0IycUxneXZPQjhjbkJocGNFR3dQQdIBxwFBVV95cUxPX3pWTjJGS1k3YlJzcWpCLWRDd25EX3NsR0JsQ1l0TkVkZ29qLUY4TjBtV21mc0Y3THJFa0lqdy1CeUx3UU5yODBqSWljRXdIb0FxWmZKRWkxTVNocUhGU2hOdzZXWlFfbWxfTTFiVE5yT0tON2Q2MWJBRFpuQmtQV29NSnVFaXhBNFE5QkdSSTlld05nYklUNXJLU3VRNDloVXllOGIwWVktUC1ZWXpManZ1RFNSMWVtQ2tya2E3UUhiekpnR0Vz?oc=5",
-      "publishedAt": "2026-12-21T04:40:53.000Z",
-      "language": "en",
-      "summarySnippet": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeHJ0Sy1ueXM3QkZDUjJ6XzlBdzlWTVQ1LWMtNzFXVjB0c2lyQWJzX1VsNDVfWjc2SDBlcUtyRzIwVHNUUlhIbGI2aS10U3BxRDZIZGtneE54UkFldFhBM2hrTWN1eTBybzRyRVdyaGlETkl4V3BNeUgyOVpHYWs5ZDJzVGFmeGx5V2k1QUhfcXB4YlFPSVd2T2hYWFBXbXlZdy1RM3IxNXBDbkRiS0IycUxneXZPQjhjbkJocGNFR3dQQdIBxwFBVV95cUxPX3pWTjJGS1k3YlJzcWpCLWRDd25EX3NsR0JsQ1l0TkVkZ29qLUY4TjBtV21mc0Y3THJFa0lqdy1CeUx3UU5yODBqSWljRXdIb0FxWmZKRWkxTVNocUhGU2hOdzZXWlFfbWxfTTFiVE5yT0tON2Q2MWJBRFpuQmtQV29NSnVFaXhBNFE5QkdSSTlld05nYklUNXJLU3VRNDloVXllOGIwWVktUC1ZWXpManZ1RFNSMWVtQ2tya2E3UUhiekpnR0Vz?oc=5\" target=\"_blank\">Made in Amaravati: India's first quantum chip unveiled in Andhra Pradesh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC TV18</font>",
-      "categories": [
-        "Andhra Pradesh",
-        "AP Budget",
-        "Polavaram",
-        "Amaravati"
-      ],
-      "isAndhraPradesh": true,
-      "apTopics": [],
-      "isOfficialDocument": false
-    },
-    {
-      "id": "art_88dd76f866009e9f",
-      "sourceId": "gn-ap-policy",
-      "publisherName": "AP Pack — Governance, Budget & Polavaram",
-      "title": "Leaders call for united agitation against Amaravati ORR land acquisition - The Hindu",
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRnBRbXNDOEtkelZ1WWlpZEg0cFdiWS05N1JwOGpmSTcxQ20wdXhBZnR2MDBaY0dJakR0T0FIazlCVk4wTVlhLUZha0M1c1cxQU0wNlM4ZzVrNW16N1FsVWw4dkhFS3lPZ0pRVWo0ZUU2WWJXWEMyTlJDWTNDQk5Lb0dEWDYxZHhsSVp2U1cwLTQwbGxfWjRRTzZ6bi1xRlJJQzBVRjNtcXpRaXRlTnpmaG9Ba0kxUHd2bFQwaXBHVkZsN3NJRWR4UnVXei1MbFlLNlNfRU5KUEhRRGhrVFJF0gHmAUFVX3lxTE5ZenVPTk14VDNQMTdqcE9xZy1FemNRZk1yNFNYNXFOTjl5NkQzT1k0a18zZk9vM3ozdWE1ekF5M1VyY0ZDaTVhMmR1ZjdoYWF6aE42eV9rbDZlcUlNOEVzVFJFVHpseThmY2ktbEhjZnpoaFFjT3lpdXRJN2l2RzlGQUx6bHBnRFlLWUgzVXhGeEpvMkZFWV9YcmV3cTktUVlUN0xPa2haV0I1TmdSZ3BBc3RsRUs5V3Ywa3FLN0lMRnJVOUNpY3Uxdy03bm9Nbmh2VU9oekhJRWtrZ3VtN2NZRi0tOGtn?oc=5",
-      "originalUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRnBRbXNDOEtkelZ1WWlpZEg0cFdiWS05N1JwOGpmSTcxQ20wdXhBZnR2MDBaY0dJakR0T0FIazlCVk4wTVlhLUZha0M1c1cxQU0wNlM4ZzVrNW16N1FsVWw4dkhFS3lPZ0pRVWo0ZUU2WWJXWEMyTlJDWTNDQk5Lb0dEWDYxZHhsSVp2U1cwLTQwbGxfWjRRTzZ6bi1xRlJJQzBVRjNtcXpRaXRlTnpmaG9Ba0kxUHd2bFQwaXBHVkZsN3NJRWR4UnVXei1MbFlLNlNfRU5KUEhRRGhrVFJF0gHmAUFVX3lxTE5ZenVPTk14VDNQMTdqcE9xZy1FemNRZk1yNFNYNXFOTjl5NkQzT1k0a18zZk9vM3ozdWE1ekF5M1VyY0ZDaTVhMmR1ZjdoYWF6aE42eV9rbDZlcUlNOEVzVFJFVHpseThmY2ktbEhjZnpoaFFjT3lpdXRJN2l2RzlGQUx6bHBnRFlLWUgzVXhGeEpvMkZFWV9YcmV3cTktUVlUN0xPa2haV0I1TmdSZ3BBc3RsRUs5V3Ywa3FLN0lMRnJVOUNpY3Uxdy03bm9Nbmh2VU9oekhJRWtrZ3VtN2NZRi0tOGtn?oc=5",
-      "publishedAt": "2026-12-23T14:53:05.000Z",
-      "language": "en",
-      "summarySnippet": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRnBRbXNDOEtkelZ1WWlpZEg0cFdiWS05N1JwOGpmSTcxQ20wdXhBZnR2MDBaY0dJakR0T0FIazlCVk4wTVlhLUZha0M1c1cxQU0wNlM4ZzVrNW16N1FsVWw4dkhFS3lPZ0pRVWo0ZUU2WWJXWEMyTlJDWTNDQk5Lb0dEWDYxZHhsSVp2U1cwLTQwbGxfWjRRTzZ6bi1xRlJJQzBVRjNtcXpRaXRlTnpmaG9Ba0kxUHd2bFQwaXBHVkZsN3NJRWR4UnVXei1MbFlLNlNfRU5KUEhRRGhrVFJF0gHmAUFVX3lxTE5ZenVPTk14VDNQMTdqcE9xZy1FemNRZk1yNFNYNXFOTjl5NkQzT1k0a18zZk9vM3ozdWE1ekF5M1VyY0ZDaTVhMmR1ZjdoYWF6aE42eV9rbDZlcUlNOEVzVFJFVHpseThmY2ktbEhjZnpoaFFjT3lpdXRJN2l2RzlGQUx6bHBnRFlLWUgzVXhGeEpvMkZFWV9YcmV3cTktUVlUN0xPa2haV0I1TmdSZ3BBc3RsRUs5V3Ywa3FLN0lMRnJVOUNpY3Uxdy03bm9Nbmh2VU9oekhJRWtrZ3VtN2NZRi0tOGtn?oc=5\" target=\"_blank\">Leaders call for united agitation against Amaravati ORR land acquisition</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hindu</font>",
       "categories": [
         "Andhra Pradesh",
         "AP Budget",
@@ -2242,6 +2085,126 @@
       "isOfficialDocument": false
     },
     {
+      "id": "art_75d72e5c5a0f0b23",
+      "sourceId": "gn-ap-policy",
+      "publisherName": "AP Pack — Governance, Budget & Polavaram",
+      "title": "Amaravati to Be Developed as a No-Pole City: CM - Deccan Chronicle",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNlNtZFpPci1FVm1ieEp0LTJibHlyODFLZHVkdlc5Z19FdVpmZW5LbXNxZnhoMld3dXhvMjRza01INlNMc3ZXb2swUkJJRWxPdkoxVldYd2JaVEVsRWYzR25VX0x2djhCTWZ2SmEwMW15WXBxa3ZHQTVWc1NOeU5iMjRwbnJQZF9mZzBPbDhjWUtCX1RYZEFuN0JENXlMbTFVc2h4T0tJbTlsbVV2bUdrbm0wSHl0aExE0gG-AUFVX3lxTE8wd2ZrY3haaGEyZHBCaGRubFZ0RUtTQURhTl96SFJRQ3U3SVZYejBRMVBDZUItTndvM1lYSllkdDBnZ2ZjaHhVRkdjTzRGYV9ZR2JQWVF6TVhKeWM4UHRJSmUyWXNOYnNURFRsSnlRYXg2Q1lKUUNqcWl5aU9sTklzbWRCUmlteDlDNTR0VEZ4Zzg2TVdvcnJXODJrXzgxY1hSU2VOVEFuNDFTd1R4NUFOWVRRUW9wbzFYUV9WaUE?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNlNtZFpPci1FVm1ieEp0LTJibHlyODFLZHVkdlc5Z19FdVpmZW5LbXNxZnhoMld3dXhvMjRza01INlNMc3ZXb2swUkJJRWxPdkoxVldYd2JaVEVsRWYzR25VX0x2djhCTWZ2SmEwMW15WXBxa3ZHQTVWc1NOeU5iMjRwbnJQZF9mZzBPbDhjWUtCX1RYZEFuN0JENXlMbTFVc2h4T0tJbTlsbVV2bUdrbm0wSHl0aExE0gG-AUFVX3lxTE8wd2ZrY3haaGEyZHBCaGRubFZ0RUtTQURhTl96SFJRQ3U3SVZYejBRMVBDZUItTndvM1lYSllkdDBnZ2ZjaHhVRkdjTzRGYV9ZR2JQWVF6TVhKeWM4UHRJSmUyWXNOYnNURFRsSnlRYXg2Q1lKUUNqcWl5aU9sTklzbWRCUmlteDlDNTR0VEZ4Zzg2TVdvcnJXODJrXzgxY1hSU2VOVEFuNDFTd1R4NUFOWVRRUW9wbzFYUV9WaUE?oc=5",
+      "publishedAt": "2026-12-24T17:45:45.000Z",
+      "language": "en",
+      "summarySnippet": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNlNtZFpPci1FVm1ieEp0LTJibHlyODFLZHVkdlc5Z19FdVpmZW5LbXNxZnhoMld3dXhvMjRza01INlNMc3ZXb2swUkJJRWxPdkoxVldYd2JaVEVsRWYzR25VX0x2djhCTWZ2SmEwMW15WXBxa3ZHQTVWc1NOeU5iMjRwbnJQZF9mZzBPbDhjWUtCX1RYZEFuN0JENXlMbTFVc2h4T0tJbTlsbVV2bUdrbm0wSHl0aExE0gG-AUFVX3lxTE8wd2ZrY3haaGEyZHBCaGRubFZ0RUtTQURhTl96SFJRQ3U3SVZYejBRMVBDZUItTndvM1lYSllkdDBnZ2ZjaHhVRkdjTzRGYV9ZR2JQWVF6TVhKeWM4UHRJSmUyWXNOYnNURFRsSnlRYXg2Q1lKUUNqcWl5aU9sTklzbWRCUmlteDlDNTR0VEZ4Zzg2TVdvcnJXODJrXzgxY1hSU2VOVEFuNDFTd1R4NUFOWVRRUW9wbzFYUV9WaUE?oc=5\" target=\"_blank\">Amaravati to Be Developed as a No-Pole City: CM</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Deccan Chronicle</font>",
+      "categories": [
+        "Andhra Pradesh",
+        "AP Budget",
+        "Polavaram",
+        "Amaravati"
+      ],
+      "isAndhraPradesh": true,
+      "apTopics": [],
+      "isOfficialDocument": false
+    },
+    {
+      "id": "art_b287b522d97b55cd",
+      "sourceId": "gn-ap-policy",
+      "publisherName": "AP Pack — Governance, Budget & Polavaram",
+      "title": "Andhra Pradesh plans five-city economic region around Amaravati - Hyderabad Mail",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVDNpUG54U3VKbE1ZNVBYR1UwbnNhaVduZGxhbHRlUmZLbVU4SDRjNDZ5RDZubktjeDg0bUhBblNMU1BaN0NGWDJScnZKaHpXTVJDRFVvbHdmcDZmMkVBQ25VT041dGt1SXoxZ0ljUWpQSTFWSk1wQnN4ZmlRQU9YSkRlSUJ2QXRjUUE?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVDNpUG54U3VKbE1ZNVBYR1UwbnNhaVduZGxhbHRlUmZLbVU4SDRjNDZ5RDZubktjeDg0bUhBblNMU1BaN0NGWDJScnZKaHpXTVJDRFVvbHdmcDZmMkVBQ25VT041dGt1SXoxZ0ljUWpQSTFWSk1wQnN4ZmlRQU9YSkRlSUJ2QXRjUUE?oc=5",
+      "publishedAt": "2026-12-24T05:57:05.000Z",
+      "language": "en",
+      "summarySnippet": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNVDNpUG54U3VKbE1ZNVBYR1UwbnNhaVduZGxhbHRlUmZLbVU4SDRjNDZ5RDZubktjeDg0bUhBblNMU1BaN0NGWDJScnZKaHpXTVJDRFVvbHdmcDZmMkVBQ25VT041dGt1SXoxZ0ljUWpQSTFWSk1wQnN4ZmlRQU9YSkRlSUJ2QXRjUUE?oc=5\" target=\"_blank\">Andhra Pradesh plans five-city economic region around Amaravati</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Hyderabad Mail</font>",
+      "categories": [
+        "Andhra Pradesh",
+        "AP Budget",
+        "Polavaram",
+        "Amaravati"
+      ],
+      "isAndhraPradesh": true,
+      "apTopics": [],
+      "isOfficialDocument": false
+    },
+    {
+      "id": "art_01973d89438e0df7",
+      "sourceId": "gn-ap-policy",
+      "publisherName": "AP Pack — Governance, Budget & Polavaram",
+      "title": "Amaravati’s Quantum Valley: Andhra Pradesh Sets Its Sights on Global Quantum Technology Manufacturing. - CXO Digitalpulse",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR0VRNS1GVmkya0hGOGtGaEJhTE1IaTlsN0d4TFYyRGJXYjdaLUlwTmpYeU96dm9iUDNaa3pJT0tMYVNBRklTV2sxT1ZMZ1FKU2RZSVRXVlBVd080YmRkOW15OVFsQlZpVHN5eEtreVc0SkdRWXdHTHVNa1lZMGVydDlodElDV1hnSDM5czZjUW5Udnc2Qzdob1NoR3Q0T2hIempzUWFpS0NOU1I3R3g4N3liRFp6QzVSQW9ubXEwWjZ5OUhzVE5YbEVZUVM?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR0VRNS1GVmkya0hGOGtGaEJhTE1IaTlsN0d4TFYyRGJXYjdaLUlwTmpYeU96dm9iUDNaa3pJT0tMYVNBRklTV2sxT1ZMZ1FKU2RZSVRXVlBVd080YmRkOW15OVFsQlZpVHN5eEtreVc0SkdRWXdHTHVNa1lZMGVydDlodElDV1hnSDM5czZjUW5Udnc2Qzdob1NoR3Q0T2hIempzUWFpS0NOU1I3R3g4N3liRFp6QzVSQW9ubXEwWjZ5OUhzVE5YbEVZUVM?oc=5",
+      "publishedAt": "2026-12-23T10:46:14.000Z",
+      "language": "en",
+      "summarySnippet": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQR0VRNS1GVmkya0hGOGtGaEJhTE1IaTlsN0d4TFYyRGJXYjdaLUlwTmpYeU96dm9iUDNaa3pJT0tMYVNBRklTV2sxT1ZMZ1FKU2RZSVRXVlBVd080YmRkOW15OVFsQlZpVHN5eEtreVc0SkdRWXdHTHVNa1lZMGVydDlodElDV1hnSDM5czZjUW5Udnc2Qzdob1NoR3Q0T2hIempzUWFpS0NOU1I3R3g4N3liRFp6QzVSQW9ubXEwWjZ5OUhzVE5YbEVZUVM?oc=5\" target=\"_blank\">Amaravati’s Quantum Valley: Andhra Pradesh Sets Its Sights on Global Quantum Technology Manufacturing.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CXO Digitalpulse</font>",
+      "categories": [
+        "Andhra Pradesh",
+        "AP Budget",
+        "Polavaram",
+        "Amaravati"
+      ],
+      "isAndhraPradesh": true,
+      "apTopics": [],
+      "isOfficialDocument": false
+    },
+    {
+      "id": "art_2e09debcf906771e",
+      "sourceId": "gn-ap-policy",
+      "publisherName": "AP Pack — Governance, Budget & Polavaram",
+      "title": "Made in Amaravati: India's first quantum chip unveiled in Andhra Pradesh - CNBC TV18",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeHJ0Sy1ueXM3QkZDUjJ6XzlBdzlWTVQ1LWMtNzFXVjB0c2lyQWJzX1VsNDVfWjc2SDBlcUtyRzIwVHNUUlhIbGI2aS10U3BxRDZIZGtneE54UkFldFhBM2hrTWN1eTBybzRyRVdyaGlETkl4V3BNeUgyOVpHYWs5ZDJzVGFmeGx5V2k1QUhfcXB4YlFPSVd2T2hYWFBXbXlZdy1RM3IxNXBDbkRiS0IycUxneXZPQjhjbkJocGNFR3dQQdIBxwFBVV95cUxPX3pWTjJGS1k3YlJzcWpCLWRDd25EX3NsR0JsQ1l0TkVkZ29qLUY4TjBtV21mc0Y3THJFa0lqdy1CeUx3UU5yODBqSWljRXdIb0FxWmZKRWkxTVNocUhGU2hOdzZXWlFfbWxfTTFiVE5yT0tON2Q2MWJBRFpuQmtQV29NSnVFaXhBNFE5QkdSSTlld05nYklUNXJLU3VRNDloVXllOGIwWVktUC1ZWXpManZ1RFNSMWVtQ2tya2E3UUhiekpnR0Vz?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeHJ0Sy1ueXM3QkZDUjJ6XzlBdzlWTVQ1LWMtNzFXVjB0c2lyQWJzX1VsNDVfWjc2SDBlcUtyRzIwVHNUUlhIbGI2aS10U3BxRDZIZGtneE54UkFldFhBM2hrTWN1eTBybzRyRVdyaGlETkl4V3BNeUgyOVpHYWs5ZDJzVGFmeGx5V2k1QUhfcXB4YlFPSVd2T2hYWFBXbXlZdy1RM3IxNXBDbkRiS0IycUxneXZPQjhjbkJocGNFR3dQQdIBxwFBVV95cUxPX3pWTjJGS1k3YlJzcWpCLWRDd25EX3NsR0JsQ1l0TkVkZ29qLUY4TjBtV21mc0Y3THJFa0lqdy1CeUx3UU5yODBqSWljRXdIb0FxWmZKRWkxTVNocUhGU2hOdzZXWlFfbWxfTTFiVE5yT0tON2Q2MWJBRFpuQmtQV29NSnVFaXhBNFE5QkdSSTlld05nYklUNXJLU3VRNDloVXllOGIwWVktUC1ZWXpManZ1RFNSMWVtQ2tya2E3UUhiekpnR0Vz?oc=5",
+      "publishedAt": "2026-12-21T04:40:53.000Z",
+      "language": "en",
+      "summarySnippet": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeHJ0Sy1ueXM3QkZDUjJ6XzlBdzlWTVQ1LWMtNzFXVjB0c2lyQWJzX1VsNDVfWjc2SDBlcUtyRzIwVHNUUlhIbGI2aS10U3BxRDZIZGtneE54UkFldFhBM2hrTWN1eTBybzRyRVdyaGlETkl4V3BNeUgyOVpHYWs5ZDJzVGFmeGx5V2k1QUhfcXB4YlFPSVd2T2hYWFBXbXlZdy1RM3IxNXBDbkRiS0IycUxneXZPQjhjbkJocGNFR3dQQdIBxwFBVV95cUxPX3pWTjJGS1k3YlJzcWpCLWRDd25EX3NsR0JsQ1l0TkVkZ29qLUY4TjBtV21mc0Y3THJFa0lqdy1CeUx3UU5yODBqSWljRXdIb0FxWmZKRWkxTVNocUhGU2hOdzZXWlFfbWxfTTFiVE5yT0tON2Q2MWJBRFpuQmtQV29NSnVFaXhBNFE5QkdSSTlld05nYklUNXJLU3VRNDloVXllOGIwWVktUC1ZWXpManZ1RFNSMWVtQ2tya2E3UUhiekpnR0Vz?oc=5\" target=\"_blank\">Made in Amaravati: India's first quantum chip unveiled in Andhra Pradesh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC TV18</font>",
+      "categories": [
+        "Andhra Pradesh",
+        "AP Budget",
+        "Polavaram",
+        "Amaravati"
+      ],
+      "isAndhraPradesh": true,
+      "apTopics": [],
+      "isOfficialDocument": false
+    },
+    {
+      "id": "art_68b7fd770b4d4438",
+      "sourceId": "gn-ap-policy",
+      "publisherName": "AP Pack — Governance, Budget & Polavaram",
+      "title": "Andhra Pradesh CM Naidu To Launch Indigenous High-Altitude Surveillance & Research Balloon Systems Friday - ETV Bharat",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVDIwX0F6SnhHZEtybU5RNWFiVzhFeUF0Sk9oaHVDaVVjVzhXOGhXb0Q2WVM5ekE3RDRDMXZoSVVhNXEwcnUyQkFsTnN2bjdhQnVuRlF4NFA5dzF1Ui1BLUpmYW5aSzZJZThKXzBVUVVOVEVXVDJNVzF0TTBHYlh3S2NzcE0zUnhEaHVrM2V3SVk4SUloYVFfbEpQWnFrNF9acmFKRE1WMHlkaDZlUXZoUjFuaDQzSThFd0pqcmFWandpZVQ1VjRMa0hRcWxKeGtRM1Y2Y1UzRlFmTGpXbEHSAeMBQVVfeXFMTm5BX2tyc2x2RTNoZEJJYkl0UEg4X2dfNndnM3AyaUNnRkRQNGE0SmZHVzNucHNmYXk0VXF2U1JIUEF6NTk5dmJCd2RZYWdVLVZBWEltVnMtcmxGTG1DanFGWVVGRExFcndxeFFQLWRKTGpHZTZUT0xUb3h1YTNQTE5xcWI5czBKRElPUWp5S2g0VTJOX0F4eUNXNVdPaHR4aF9CSFRwY2JOQTh0ZW5fdlYyTjlsMDVkUzRVVTU0aFRBbm9VZ3l6WjRxVWZuVThGMHlUU3p3bXpFVzhtTkVrRGRUMzA?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVDIwX0F6SnhHZEtybU5RNWFiVzhFeUF0Sk9oaHVDaVVjVzhXOGhXb0Q2WVM5ekE3RDRDMXZoSVVhNXEwcnUyQkFsTnN2bjdhQnVuRlF4NFA5dzF1Ui1BLUpmYW5aSzZJZThKXzBVUVVOVEVXVDJNVzF0TTBHYlh3S2NzcE0zUnhEaHVrM2V3SVk4SUloYVFfbEpQWnFrNF9acmFKRE1WMHlkaDZlUXZoUjFuaDQzSThFd0pqcmFWandpZVQ1VjRMa0hRcWxKeGtRM1Y2Y1UzRlFmTGpXbEHSAeMBQVVfeXFMTm5BX2tyc2x2RTNoZEJJYkl0UEg4X2dfNndnM3AyaUNnRkRQNGE0SmZHVzNucHNmYXk0VXF2U1JIUEF6NTk5dmJCd2RZYWdVLVZBWEltVnMtcmxGTG1DanFGWVVGRExFcndxeFFQLWRKTGpHZTZUT0xUb3h1YTNQTE5xcWI5czBKRElPUWp5S2g0VTJOX0F4eUNXNVdPaHR4aF9CSFRwY2JOQTh0ZW5fdlYyTjlsMDVkUzRVVTU0aFRBbm9VZ3l6WjRxVWZuVThGMHlUU3p3bXpFVzhtTkVrRGRUMzA?oc=5",
+      "publishedAt": "2026-12-24T07:57:08.000Z",
+      "language": "en",
+      "summarySnippet": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVDIwX0F6SnhHZEtybU5RNWFiVzhFeUF0Sk9oaHVDaVVjVzhXOGhXb0Q2WVM5ekE3RDRDMXZoSVVhNXEwcnUyQkFsTnN2bjdhQnVuRlF4NFA5dzF1Ui1BLUpmYW5aSzZJZThKXzBVUVVOVEVXVDJNVzF0TTBHYlh3S2NzcE0zUnhEaHVrM2V3SVk4SUloYVFfbEpQWnFrNF9acmFKRE1WMHlkaDZlUXZoUjFuaDQzSThFd0pqcmFWandpZVQ1VjRMa0hRcWxKeGtRM1Y2Y1UzRlFmTGpXbEHSAeMBQVVfeXFMTm5BX2tyc2x2RTNoZEJJYkl0UEg4X2dfNndnM3AyaUNnRkRQNGE0SmZHVzNucHNmYXk0VXF2U1JIUEF6NTk5dmJCd2RZYWdVLVZBWEltVnMtcmxGTG1DanFGWVVGRExFcndxeFFQLWRKTGpHZTZUT0xUb3h1YTNQTE5xcWI5czBKRElPUWp5S2g0VTJOX0F4eUNXNVdPaHR4aF9CSFRwY2JOQTh0ZW5fdlYyTjlsMDVkUzRVVTU0aFRBbm9VZ3l6WjRxVWZuVThGMHlUU3p3bXpFVzhtTkVrRGRUMzA?oc=5\" target=\"_blank\">Andhra Pradesh CM Naidu To Launch Indigenous High-Altitude Surveillance & Research Balloon Systems Friday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ETV Bharat</font>",
+      "categories": [
+        "Andhra Pradesh",
+        "AP Budget",
+        "Polavaram",
+        "Amaravati"
+      ],
+      "isAndhraPradesh": true,
+      "apTopics": [],
+      "isOfficialDocument": false
+    },
+    {
+      "id": "art_bbac9a9566cdcc5d",
+      "sourceId": "gn-ap-policy",
+      "publisherName": "AP Pack — Governance, Budget & Polavaram",
+      "title": "Ministers inspect massive concrete pouring work in Amaravati - The Hindu",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZXdjS29jQmg4RVk4YmpsWXItbEJyX2pjQ1U0U3BVRnQ3TmR0UFdnR3ZzZXFVUHBtZDNpb0NhVkRWZ0hmcVZ5ZktNVWNDTUxURUotU0R4am5ON183bFYzLTdwSTVhOHdHN1VzNGFDdF9ESVNPLXlwNDBUSVJiS2hUM3p0Q0Z6Vy1MSHd2ZVFvWUlOY1NPVWhISjI1MFFJUktENE5sQjh0QnFsTk82UWNVOW1QejRlNjRlazBRZWs2dzhqLTNpOVJveExNLWcyLTTSAdYBQVVfeXFMT3Fyby1VZFZ3R3hxVVhqcllRUUhXSkxvNFZyZFloNkk5SXJiM2Jhc3E2WlpWVE5DMDNya0hOMmUwQjVld2l1Tk5KY1ZjTjhGQ003WWRpUVozSDRSRVlRN1JFd0VCXzBqSlo0Nk5pZi1mRTNtQ2pDR2JrZWZvWTc0bHBGb2JUTV84MGlVSmdLWDV4MURRU01mczA2YlpiWE4tSFlUTEtwZDBjWHlTVGRJMl9xZzRPWWVKWV9ZRzh6TjVxTC11VXA5WXBWLXZ1SDhHZzI4ZXczdw?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZXdjS29jQmg4RVk4YmpsWXItbEJyX2pjQ1U0U3BVRnQ3TmR0UFdnR3ZzZXFVUHBtZDNpb0NhVkRWZ0hmcVZ5ZktNVWNDTUxURUotU0R4am5ON183bFYzLTdwSTVhOHdHN1VzNGFDdF9ESVNPLXlwNDBUSVJiS2hUM3p0Q0Z6Vy1MSHd2ZVFvWUlOY1NPVWhISjI1MFFJUktENE5sQjh0QnFsTk82UWNVOW1QejRlNjRlazBRZWs2dzhqLTNpOVJveExNLWcyLTTSAdYBQVVfeXFMT3Fyby1VZFZ3R3hxVVhqcllRUUhXSkxvNFZyZFloNkk5SXJiM2Jhc3E2WlpWVE5DMDNya0hOMmUwQjVld2l1Tk5KY1ZjTjhGQ003WWRpUVozSDRSRVlRN1JFd0VCXzBqSlo0Nk5pZi1mRTNtQ2pDR2JrZWZvWTc0bHBGb2JUTV84MGlVSmdLWDV4MURRU01mczA2YlpiWE4tSFlUTEtwZDBjWHlTVGRJMl9xZzRPWWVKWV9ZRzh6TjVxTC11VXA5WXBWLXZ1SDhHZzI4ZXczdw?oc=5",
+      "publishedAt": "2026-12-24T13:02:22.000Z",
+      "language": "en",
+      "summarySnippet": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQZXdjS29jQmg4RVk4YmpsWXItbEJyX2pjQ1U0U3BVRnQ3TmR0UFdnR3ZzZXFVUHBtZDNpb0NhVkRWZ0hmcVZ5ZktNVWNDTUxURUotU0R4am5ON183bFYzLTdwSTVhOHdHN1VzNGFDdF9ESVNPLXlwNDBUSVJiS2hUM3p0Q0Z6Vy1MSHd2ZVFvWUlOY1NPVWhISjI1MFFJUktENE5sQjh0QnFsTk82UWNVOW1QejRlNjRlazBRZWs2dzhqLTNpOVJveExNLWcyLTTSAdYBQVVfeXFMT3Fyby1VZFZ3R3hxVVhqcllRUUhXSkxvNFZyZFloNkk5SXJiM2Jhc3E2WlpWVE5DMDNya0hOMmUwQjVld2l1Tk5KY1ZjTjhGQ003WWRpUVozSDRSRVlRN1JFd0VCXzBqSlo0Nk5pZi1mRTNtQ2pDR2JrZWZvWTc0bHBGb2JUTV84MGlVSmdLWDV4MURRU01mczA2YlpiWE4tSFlUTEtwZDBjWHlTVGRJMl9xZzRPWWVKWV9ZRzh6TjVxTC11VXA5WXBWLXZ1SDhHZzI4ZXczdw?oc=5\" target=\"_blank\">Ministers inspect massive concrete pouring work in Amaravati</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hindu</font>",
+      "categories": [
+        "Andhra Pradesh",
+        "AP Budget",
+        "Polavaram",
+        "Amaravati"
+      ],
+      "isAndhraPradesh": true,
+      "apTopics": [],
+      "isOfficialDocument": false
+    },
+    {
       "id": "art_02cfbefff1a51b0b",
       "sourceId": "gn-ap-policy",
       "publisherName": "AP Pack — Governance, Budget & Polavaram",
@@ -2262,15 +2225,15 @@
       "isOfficialDocument": false
     },
     {
-      "id": "art_d44d8fae9e29e115",
+      "id": "art_ea2664cfb0271a0e",
       "sourceId": "gn-ap-policy",
       "publisherName": "AP Pack — Governance, Budget & Polavaram",
-      "title": "5-year plan, special funds, $1 billion investments: How Andhra hopes to build Amaravati Quantum Valley - The South First",
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeE13SDIzU0RtdHJaaWRjN0xoeDFHN1YzakpDRWZlbGdQc2tjaGYyRXMxWlhyT2t4ZEZGd05Bd2NPU1ZfcGF5M1dVWDZkRUtaWkg5MEdqZlNyZHBvOUtkblcyVGFFSXAyUGtDMERoTmxUODFQcU1YSnB0TmNITWtPYXczRkJKZzdVSGhNYlY4dTI0bFMtMWNSTUF2dGlQeDFESnZ3MHduNmkyLUk4RkpoNzdkdkVZSl9aR29QVXFrdEVBWmxlQ3drUUNLUkN6OHRo?oc=5",
-      "originalUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeE13SDIzU0RtdHJaaWRjN0xoeDFHN1YzakpDRWZlbGdQc2tjaGYyRXMxWlhyT2t4ZEZGd05Bd2NPU1ZfcGF5M1dVWDZkRUtaWkg5MEdqZlNyZHBvOUtkblcyVGFFSXAyUGtDMERoTmxUODFQcU1YSnB0TmNITWtPYXczRkJKZzdVSGhNYlY4dTI0bFMtMWNSTUF2dGlQeDFESnZ3MHduNmkyLUk4RkpoNzdkdkVZSl9aR29QVXFrdEVBWmxlQ3drUUNLUkN6OHRo?oc=5",
-      "publishedAt": "2026-12-23T14:37:10.000Z",
+      "title": "Andhra Pradesh seeks Union Budget 2027-28 funds to turn Amaravati into an open-access quantum research hub - EdexLive",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbHNWU2M4UGp6VEVlUlVMRXgwR08tbzloXzRkQlZJbjJVQ1ZqSzEzWVN5S3p2TDVDVTFVb1lLS2ltUVdja19vWVRjcy1tV1I3RERaU2xFNFlRZ2ZHc0UtUTF5RkJVVDlveWg1WWg0WU9KU1BzdnJWdkc1WlNmcEkwSjN0ai1ndGViZEtESWtfYzVzUnJDYkNUYVZLeHF6RHM5N3NZX3BveG9JYlBGeUk4Zzlud1BUbklOaDFpTVJZOFJQWDlVNXF3LUotQXNjZG5vYVHSAd8BQVVfeXFMTzI3UlJpUnRZSEh1SmF3TEJnSWdnWUdOMW8yTVQ4d0ZlRmlWd3dlR0VUcFV0VkNVMmxQcEROZ3F4enR5eDhxSHZ4M0N1dVdmRkpyZ1dyd3p0bHpyQ2VGYTlnS2M4UEZFdjhkWjQzWFI4NkVkSzRjSWtsQ1RGWHhWRG9KdVNBRWNnd3AzeDB4Ni1BLTVyekFZNkVTMDJMM0g3UDNmaE92Ry1PN01CQy1RaXpWZHZQZ01rb2hHdWNEZ0FFVmEtSDBtejFTUlI1Sk9tNGhFTkdfVk5xQTk4bkhDcw?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbHNWU2M4UGp6VEVlUlVMRXgwR08tbzloXzRkQlZJbjJVQ1ZqSzEzWVN5S3p2TDVDVTFVb1lLS2ltUVdja19vWVRjcy1tV1I3RERaU2xFNFlRZ2ZHc0UtUTF5RkJVVDlveWg1WWg0WU9KU1BzdnJWdkc1WlNmcEkwSjN0ai1ndGViZEtESWtfYzVzUnJDYkNUYVZLeHF6RHM5N3NZX3BveG9JYlBGeUk4Zzlud1BUbklOaDFpTVJZOFJQWDlVNXF3LUotQXNjZG5vYVHSAd8BQVVfeXFMTzI3UlJpUnRZSEh1SmF3TEJnSWdnWUdOMW8yTVQ4d0ZlRmlWd3dlR0VUcFV0VkNVMmxQcEROZ3F4enR5eDhxSHZ4M0N1dVdmRkpyZ1dyd3p0bHpyQ2VGYTlnS2M4UEZFdjhkWjQzWFI4NkVkSzRjSWtsQ1RGWHhWRG9KdVNBRWNnd3AzeDB4Ni1BLTVyekFZNkVTMDJMM0g3UDNmaE92Ry1PN01CQy1RaXpWZHZQZ01rb2hHdWNEZ0FFVmEtSDBtejFTUlI1Sk9tNGhFTkdfVk5xQTk4bkhDcw?oc=5",
+      "publishedAt": "2026-12-21T17:30:00.000Z",
       "language": "en",
-      "summarySnippet": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeE13SDIzU0RtdHJaaWRjN0xoeDFHN1YzakpDRWZlbGdQc2tjaGYyRXMxWlhyT2t4ZEZGd05Bd2NPU1ZfcGF5M1dVWDZkRUtaWkg5MEdqZlNyZHBvOUtkblcyVGFFSXAyUGtDMERoTmxUODFQcU1YSnB0TmNITWtPYXczRkJKZzdVSGhNYlY4dTI0bFMtMWNSTUF2dGlQeDFESnZ3MHduNmkyLUk4RkpoNzdkdkVZSl9aR29QVXFrdEVBWmxlQ3drUUNLUkN6OHRo?oc=5\" target=\"_blank\">5-year plan, special funds, $1 billion investments: How Andhra hopes to build Amaravati Quantum Valley</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The South First</font>",
+      "summarySnippet": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbHNWU2M4UGp6VEVlUlVMRXgwR08tbzloXzRkQlZJbjJVQ1ZqSzEzWVN5S3p2TDVDVTFVb1lLS2ltUVdja19vWVRjcy1tV1I3RERaU2xFNFlRZ2ZHc0UtUTF5RkJVVDlveWg1WWg0WU9KU1BzdnJWdkc1WlNmcEkwSjN0ai1ndGViZEtESWtfYzVzUnJDYkNUYVZLeHF6RHM5N3NZX3BveG9JYlBGeUk4Zzlud1BUbklOaDFpTVJZOFJQWDlVNXF3LUotQXNjZG5vYVHSAd8BQVVfeXFMTzI3UlJpUnRZSEh1SmF3TEJnSWdnWUdOMW8yTVQ4d0ZlRmlWd3dlR0VUcFV0VkNVMmxQcEROZ3F4enR5eDhxSHZ4M0N1dVdmRkpyZ1dyd3p0bHpyQ2VGYTlnS2M4UEZFdjhkWjQzWFI4NkVkSzRjSWtsQ1RGWHhWRG9KdVNBRWNnd3AzeDB4Ni1BLTVyekFZNkVTMDJMM0g3UDNmaE92Ry1PN01CQy1RaXpWZHZQZ01rb2hHdWNEZ0FFVmEtSDBtejFTUlI1Sk9tNGhFTkdfVk5xQTk4bkhDcw?oc=5\" target=\"_blank\">Andhra Pradesh seeks Union Budget 2027-28 funds to turn Amaravati into an open-access quantum research hub</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EdexLive</font>",
       "categories": [
         "Andhra Pradesh",
         "AP Budget",
@@ -2342,7 +2305,7 @@
       "sourceId": "dte-stories",
       "httpStatus": 200,
       "ok": true,
-      "itemCount": 1
+      "itemCount": 0
     },
     {
       "sourceId": "livelaw-all",
